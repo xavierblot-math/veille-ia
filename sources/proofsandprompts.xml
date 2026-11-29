@@ -28,6 +28,123 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>The oral defense the model cannot take</title>
+		<link>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/</link>
+					<comments>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[In practice]]></category>
+		<category><![CDATA[Reactions]]></category>
+		<category><![CDATA[Evaluation]]></category>
+		<category><![CDATA[PhD students]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=3383</guid>
+
+					<description><![CDATA[As AI can supply polished mathematical proofs and explanations, a doctoral student's ability to defend the reasoning matters more. Departments should preserve oral questioning, independent verification, and the freedom to challenge a beautiful-looking proof.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">Gleb Tsipursky, behavioral scientist, CEO of <a href="https://disasteravoidanceexperts.com/">Disaster Avoidance Experts</a></p>
+
+
+
+<p class="pp-in-reply-to wp-block-paragraph"><strong>In reply to</strong> <a href="https://proofsandprompts.com/2026/11/03/keeping-mathematical-conferences-human/">Keeping Mathematical Conferences Human</a> by Marco Trombetti, and <a href="https://proofsandprompts.com/2026/11/03/slow-maths/">Slow Maths</a> by Isabelle Gallagher</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Disclosure: Generative AI was used to develop the argument, organize the structure, and draft the prose of this essay.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">If a mathematical result can be produced in a few minutes by an AI system, what does it mean for a young mathematician to understand it? This is becoming a practical question, not a philosophical luxury. The system may supply a proof, clarify a definition, or generate a surprisingly elegant exposition. The student may recognize the notation and follow the steps. Yet being able to read a finished proof is different from knowing which assumptions matter, where an argument might fail, or what to try when the next problem does not have the same structure.</p>
+
+
+
+<p class="wp-block-paragraph">The distinction matters to any profession that trains people through hard cases. I study the behavioral side of AI adoption rather than mathematics itself. What interests me in the debate among mathematicians is an institutional decision hiding inside a technical triumph: which parts of mathematical work should become easier, and which should still be practiced because the practice builds independent judgment?</p>
+
+
+
+<p class="wp-block-paragraph">A recent contribution to this forum, “<a href="https://proofsandprompts.com/2026/11/03/keeping-mathematical-conferences-human/">Keeping Mathematical Conferences Human</a>,” argues for talks in which questions and discussion interrupt polished exposition. “<a href="https://proofsandprompts.com/2026/11/03/slow-maths/">Slow Maths</a>” describes the value of confrontation and discovery in teaching. Those two reflections point toward the same issue. Mathematics is a social practice in which someone must be willing, and able, to ask why a claim holds. Producing a persuasive account of the claim does not guarantee that the capacity to interrogate it survives.</p>
+
+
+
+<p class="wp-block-paragraph">Consider a possible oral examination. A doctoral student presents a theorem with a proof generated or substantially assisted by AI. The examiners do not ask merely whether the student can repeat the argument. They change a hypothesis. They offer an example just outside the theorem&#8217;s stated domain. They ask the student to locate the first step that no longer works, and to distinguish a fixable gap from a broken approach. The student has to reason without treating the model as the referee.</p>
+
+
+
+<p class="wp-block-paragraph">Such an examination would not prove mastery of an entire field. It would, however, reveal something a polished paper cannot: whether the author has a live relationship to the reasoning. The important questions are often awkward ones. What did you try before this argument? Which step deserves the most suspicion? What would falsify your confidence? Why is this assumption indispensable? The point is not to catch a student using AI. It is to determine what the student has learned.</p>
+
+
+
+<p class="wp-block-paragraph">There is a danger in making this sound like a call to preserve every tedious exercise. It is not. When calculators became reliable, teaching arithmetic did not have to remain a lifelong exercise in hand computation. When high-level programming languages spread, programmers could express ideas without manually moving every byte. That shift created more valuable intellectual work, and it also created new ways to misunderstand the systems below. Mathematics is entitled to reap the same benefits of automation. The right question is which old tasks carry irreplaceable educational value.</p>
+
+
+
+<p class="wp-block-paragraph">One reason I resist broad claims about AI deskilling is that the evidence across professions is mixed. In customer support, Erik Brynjolfsson, Danielle Li, and Lindsey Raymond studied a generative AI assistant and found gains in productivity, particularly among less-experienced and lower-skilled workers. Their findings, published in the Quarterly Journal of Economics, show why we should not assume that help from a system always prevents learning: <a href="https://doi.org/10.1093/qje/qjae044">https://doi.org/10.1093/qje/qjae044</a>. The study concerns customer-service work, of course, not mathematical proofs. It does not tell us what a mathematician should master. It tells us that the effect of assistance depends on how work and learning are organized.</p>
+
+
+
+<p class="wp-block-paragraph">That lesson invites a more precise approach to AI in mathematical education. I would distinguish three stages.</p>
+
+
+
+<p class="wp-block-paragraph">First, use the model to expand contact with the subject. A student may request alternative intuitions, a counterexample to a false conjecture, or a translation between notations. This can reduce avoidable confusion and invite further exploration.</p>
+
+
+
+<p class="wp-block-paragraph">Second, create occasions in which the student must defend reasoning independently. Ask for an explanation of an unfamiliar proof step without the model. Change a condition mid-discussion. Require the student to explain why a tempting shortcut does not work. Give credit for identifying a missing assumption rather than only for presenting a neat solution.</p>
+
+
+
+<p class="wp-block-paragraph">Third, preserve social permission to challenge an elegant output, including one endorsed by a respected senior mathematician. A community that treats questioning as an inconvenience may obtain faster papers at the cost of making errors harder to find. A community that rewards well-grounded dissent teaches a skill that can outlive today&#8217;s tools.</p>
+
+
+
+<p class="wp-block-paragraph">We might call this metacompetence: the ability to know what to delegate, what one must still understand, and when to move below a convenient abstraction. The concept has no special mathematical content. It describes the human work of supervising sophisticated assistance. In mathematics, though, the demand has an unusually sharp form: a line of reasoning must hold for reasons that neither a charismatic speaker nor a fluent machine can waive.</p>
+
+
+
+<p class="wp-block-paragraph">The oral defense is one example, not a complete educational reform. It is also easy to corrupt. An institution could turn it into theatrical performance, punishing an anxious student who understands the material better than a confident one. Fair assessment would allow preparation, multiple forms of explanation, opportunities to correct an answer, and questions that genuinely test mathematical reasoning rather than social ease. The goal is to measure independent judgment, not stage an interrogation.</p>
+
+
+
+<p class="wp-block-paragraph">I am more concerned about another temptation. Once a system can produce impressive papers, universities may begin rewarding output at a pace that leaves little room for learning how such papers are made or judged. Publications, proofs and polished seminars become visible markers of achievement. The uncomfortable practices of questioning, revising and defending are slower, and therefore easier to neglect.</p>
+
+
+
+<p class="wp-block-paragraph">That is where institutional choices matter. A graduate program could ask students to maintain a record of what an AI system suggested, what the student checked independently, and which objections changed the work. A seminar chair could deliberately invite the question that feels too basic. An adviser could treat a well-explained failed approach as evidence of growing competence. A committee could ask for a live explanation of one vulnerable step rather than count another finished manuscript.</p>
+
+
+
+<p class="wp-block-paragraph">Machine assistance may transform how mathematics is done. It could also create more time for the human elements of mathematics that deserve to flourish: conjecture, dialogue, teaching, criticism, shared understanding. The gain will not arrive automatically. It will depend on whether departments preserve the conditions in which a person becomes capable of saying, with reasons, that a beautiful proof still has a problem.</p>
+
+
+
+<p class="wp-block-paragraph">Gleb Tsipursky, PhD, behavioral scientist, CEO of Disaster Avoidance Experts, and author of The Psychology of AI Adoption at Work: From Resistance to Results (Georgetown University Press, 2026). <a href="https://disasteravoidanceexperts.com/aibook">https://disasteravoidanceexperts.com/aibook</a></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 4 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3383</post-id>	</item>
+		<item>
 		<title>Proofs, Programs, and Comprehensibility</title>
 		<link>https://proofsandprompts.com/2026/11/27/proofs-programs-and-comprehensibility/</link>
 					<comments>https://proofsandprompts.com/2026/11/27/proofs-programs-and-comprehensibility/#comments</comments>
@@ -233,7 +350,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/11/26/some-questions-some-answers/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3719</post-id>	</item>
@@ -281,7 +398,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/11/26/ai-and-collaboration-for-the-critical-2d-kpz-process/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3701</post-id>	</item>
@@ -454,7 +571,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/11/25/on-the-ahms-awkward-position-on-the-riemann-hypothesis-being-solved/feed/</wfw:commentRss>
-			<slash:comments>70</slash:comments>
+			<slash:comments>75</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3919</post-id>	</item>
@@ -568,7 +685,7 @@
 <ol class="wp-block-footnotes"><li id="92089578-9516-4272-92d8-35678734301e">The notion of “hard abstraction” actually comes from the reception history of the œuvre of Gerhard Richter &#8211; an artist who I admire less than the art historians who have written about him &#8211; but as we speak often in analogies about mathematics, it fits here as well to describe a piece of writing with a primary focus on hard facts. <a href="#92089578-9516-4272-92d8-35678734301e-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="c9be34a6-8a89-419b-aa13-4e1b34348b8e">In this context, Proust has coined the term “transport” for what he wanted to transport of his personality or any author’s personality through a piece of literature. He had the opinion that an exceptional personality is key for any exceptional writing. While this might be true in some contexts and even mathematics, we rather focus on the notion of deindividualized messages, which can be even individual in the sense explained above. <a href="#c9be34a6-8a89-419b-aa13-4e1b34348b8e-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="adf532a9-4c8c-417d-854c-94329f56a6ae">This is indeed, in my opinion, a false idea of Yuri Manin. In an interview on a tour of mockery, he asked: “Who reads Newton?” <a href="#adf532a9-4c8c-417d-854c-94329f56a6ae-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/11/23/describing-structures-and-beyond-why-writing-mathematics-still-matters-in-the-age-of-ai/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2087</post-id>	</item>
@@ -902,78 +1019,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2384</post-id>	</item>
-		<item>
-		<title>On Premature Discovery</title>
-		<link>https://proofsandprompts.com/2026/11/21/on-premature-discovery/</link>
-					<comments>https://proofsandprompts.com/2026/11/21/on-premature-discovery/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Creative writing]]></category>
-		<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Discovery]]></category>
-		<category><![CDATA[Problem solving]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<category><![CDATA[Satire]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3299</guid>
-
-					<description><![CDATA[Suppose we fault an AI solution to a motivating problem for preempting the development of mathematical theory. Human solutions deserve no exemption on that ground.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://github.com/flengyel">Florian Lengyel</a>, independent researcher, retired from the City University of New York</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph"><strong>AI-use disclosure:</strong> ChatGPT assisted with drafting, revision, and source checking.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Human-use disclosure:</strong> The author revised AI-generated dilution of original text until AI relented.</p>
-</div>
-
-<p class="wp-block-paragraph">Suppose we fault an AI solution to a motivating problem for preempting the development of mathematical theory. Human solutions deserve no exemption on that ground.</p>
-
-
-
-<p class="wp-block-paragraph">Science and technology have repeatedly unsettled humanity’s pretensions to exceptional status. Copernicus displaced Earth from the center of the cosmos; Darwin placed humanity within the evolutionary history of the animal kingdom. Machines have since defeated world champions at chess and Go. OpenAI now <a href="https://openai.com/index/building-scientific-understanding-with-academic-communities/">reports</a> a proof of Sogge’s local smoothing conjecture in every dimension, a refutation of the Exponential Time Hypothesis, and an existence proof for four-dimensional pure Yang–Mills theory, with Lean formalizations of these results.</p>
-
-
-
-<p class="wp-block-paragraph">Lander and Parkin <a href="https://doi.org/10.1090/S0002-9904-1966-11654-3">refuted Euler’s conjecture on sums of like powers</a> by direct computer search in 1966. On the same principle, they should have left it standing for the theories it might yet inspire.</p>
-
-
-
-<p class="wp-block-paragraph">Humanity cannot plead exceptional status to escape the charge of premature discovery: depriving mathematics of the theories it might have developed had its practitioners been less successful. If this is the offense, distinction in mathematics measures the offender’s depravity.</p>
-
-
-
-<p class="wp-block-paragraph">Therefore, ipso facto, the great problem-solvers must be condemned.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 28 October 2026, revised 3 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/11/21/on-premature-discovery/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3299</post-id>	</item>
 	</channel>
 </rss>

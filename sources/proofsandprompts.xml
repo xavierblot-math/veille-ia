@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Fri, 27 Nov 2026 14:53:21 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 29 Nov 2026 15:48:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,49 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>Against Formalisation</title>
+		<link>https://proofsandprompts.com/2026/11/29/against-formalisation/</link>
+					<comments>https://proofsandprompts.com/2026/11/29/against-formalisation/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[In practice]]></category>
+		<category><![CDATA[autoformalization]]></category>
+		<category><![CDATA[Critique]]></category>
+		<category><![CDATA[Formalization]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=3668</guid>
+
+					<description><![CDATA[Formalisation is an act of vandalism against mathematics – possibly the greatest act of vandalism against mathematics.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">Anonymous, tenured Associate Professor from Ireland</p>
+
+
+
+<p class="wp-block-paragraph">Formalisation is an act of vandalism against mathematics – possibly the greatest act of vandalism against mathematics. Why are we doing this? We are literally burying our own subject. Formalisation is the tool that has made the swamp of slop possible. People feel empowered to publish results that they do not understand because they have that precious certificate. It is the tool that enables reinforcement learning, which threatens to take mathematics beyond human understanding.</p>
+
+
+
+<p class="wp-block-paragraph">Even aside from AI, formalisation is not mathematics. A certificate of correctness that does not convey understanding is not what we want. We want the idea of the proof, and we want the proof that we can hold in our minds and feel its correctness. Once that Lean certificate is in place, there is less motivation to really clarify the proof to the point where many people can understand it.</p>
+
+
+
+<p class="wp-block-paragraph">I think that it is notable that the origin stories for several pioneers of formalisation are based around dissatisfaction with the research culture within their areas &#8211; this effort did not come from a place of happiness or joy. Famously Voevodsky finding a previously undiscovered error within his own work. I encourage all mathematicians to think about what is the best response to such a situation. His was to attempt to off-load the responsibility of checking to machines. That is a fundamental fork in the road of mathematics that we should not take. Maybe we should try to write more carefully and make our papers more self-contained so that more people can read them. If we can’t make our papers more accessible, then maybe we should focus on why that is true. I encourage all of us to refrain from the formalisation madness.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 13 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/11/29/against-formalisation/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3668</post-id>	</item>
+		<item>
 		<title>The oral defense the model cannot take</title>
 		<link>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/</link>
 					<comments>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/#comments</comments>
@@ -933,91 +976,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3465</post-id>	</item>
-		<item>
-		<title>Homage to Gold Miners</title>
-		<link>https://proofsandprompts.com/2026/11/21/homage-to-gold-miners/</link>
-					<comments>https://proofsandprompts.com/2026/11/21/homage-to-gold-miners/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sat, 21 Nov 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Creative writing]]></category>
-		<category><![CDATA[Reactions]]></category>
-		<category><![CDATA[AI companies]]></category>
-		<category><![CDATA[Creativity]]></category>
-		<category><![CDATA[Story]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=2384</guid>
-
-					<description><![CDATA[“The age of steel began with little cause for dread. We worked the stubborn earth and earned our daily bread. We forged a metal wand whose word was loud and clear. The gold we had was real, no pyrite hiding here. And when we struck a vein, it put an end to doubt. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">Kei Beauduin, Master&#8217;s student at <a href="https://www.math.kyushu-u.ac.jp/fm/en/">Kyushu University</a></p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">The author conceived the ideas, used an LLM to draft the poem,<sup data-fn="e4b2a6d1-7c35-4f9a-8d02-3a1c5b9e6f47" class="fn"><a href="#e4b2a6d1-7c35-4f9a-8d02-3a1c5b9e6f47" id="e4b2a6d1-7c35-4f9a-8d02-3a1c5b9e6f47-link">1</a></sup> and refined it with the model.</p>
-</div>
-
-
-
-<p class="wp-block-paragraph">The age of steel began with little cause for dread.<br>We worked the stubborn earth and earned our daily bread.</p>
-
-
-
-<p class="wp-block-paragraph">We forged a metal wand whose word was loud and clear.<br>The gold we had was real, no pyrite hiding here.</p>
-
-
-
-<p class="wp-block-paragraph">And when we struck a vein, it put an end to doubt.<br>We learned to lean on it. Its verdict bore us out.</p>
-
-
-
-<p class="wp-block-paragraph">Then came a company with engines built to bore.<br>They barely scratched the dirt; a spoon could dig up more.</p>
-
-
-
-<p class="wp-block-paragraph">But year by year they grew with jaws of tempered steel.<br>They split the mountain&#8217;s spine and made the granite kneel.</p>
-
-
-
-<p class="wp-block-paragraph">Our wand still vouched for gold amid the shattered stone.<br>They heaped the dirty spoil in mountains of their own.</p>
-
-
-
-<p class="wp-block-paragraph">One day their trucks arrived and backed into our yard.<br>They tipped their cargo out without the least regard.</p>
-
-
-
-<p class="wp-block-paragraph">It stank beneath the sun, with treasure buried deep,<br>Enough to claim our days and rob us of our sleep.</p>
-
-
-
-<p class="wp-block-paragraph">No doubt we&#8217;d reach the gold, but there was still a cost.<br>We&#8217;d pay in time and sweat, with some dignity lost.</p>
-
-
-
-<p class="wp-block-paragraph">We took our shovels up. What else were we to do?<br>Then bent our backs to dig straight through the reeking poo.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-
-
-<p class="wp-block-paragraph">Received 9 October 2026.</p>
-
-
-<ol class="wp-block-footnotes"><li id="e4b2a6d1-7c35-4f9a-8d02-3a1c5b9e6f47">Inspired by <a href="https://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/#reaction-fisher">David Fisher&#8217;s remark</a> about writing a haiku. <a href="#e4b2a6d1-7c35-4f9a-8d02-3a1c5b9e6f47-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/11/21/homage-to-gold-miners/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">2384</post-id>	</item>
 	</channel>
 </rss>

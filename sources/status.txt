@@ -1,4 +1,4 @@
-fetched_at: 2026-12-01 19:49 UTC
+fetched_at: 2026-12-02 04:42 UTC
 xena: ok (158145 bytes) https://xenaproject.wordpress.com/feed/
 gowers: ok (1023684 bytes) https://gowers.wordpress.com/feed/
 tao-blog: ok (711408 bytes) https://terrytao.wordpress.com/feed/

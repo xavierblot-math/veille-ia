@@ -6,7 +6,24 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 04:43:48 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:43:06 +0000</lastBuildDate>
+<item>
+<title>Digest — 2 December 2026 (1 new post)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-02</link>
+<guid isPermaLink="false">veille-ia-2026-12-02</guid>
+<pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
+<h3>Proofs and Prompts (The Physics and Prompts Team) — <a href="https://proofsandprompts.com/2026/12/01/an-invitation-to-the-physics-and-prompts-platform/">An Invitation to the Physics and Prompts Platform</a></h3>
+<ul>
+<li>Announces <em>Physics and Prompts</em>, a sister platform aimed at physicists: an open, indexed collection of community views on how AI should change the field's practices.</li>
+<li>Motivation: AI has become the default topic among physicists, with worries about publicity of results, scooping, compute-driven inequity, hiring, training students and what remains distinctively human in the work.</li>
+<li>Calls for solution-oriented contributions: reformed hiring and peer review, how arXiv should handle AI-generated papers, relations with AI companies, constructive uses of LLMs, and a possible declaration on authorship and publication standards.</li>
+<li>Posts will be published unedited in small batches, with explicit emphasis on giving junior researchers equal weight; the stated aim is to feed whatever bodies the community entrusts with institutional recommendations.</li>
+<li>👉 Relevant for mathematical physics colleagues; a parallel to the debates on Proofs and Prompts itself.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 1 December 2026 (3 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-01</link>
@@ -852,40 +869,6 @@
 <li>Topics: putting human-authored writing first, avoiding overreliance on AI, the ethics of AI use, and student wellbeing, with concrete steps for each. They are asking for feedback.</li>
 <li>👉 Directly relevant to PhD supervision.</li>
 </ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 2 November 2026 (3 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-02</link>
-<guid isPermaLink="false">veille-ia-2026-11-02</guid>
-<pubDate>Mon, 02 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao on Mastodon.</em></p>
-
-<h3>Terence Tao's blog (guest post by Frank Calegari) — <a href="https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/">Mathematics has changed. Let’s act like it</a></h3>
-<ul>
-<li>An optimistic response to the gloom after OpenAI's October 6 release of 700+ AI papers: those papers are badly written, often misattributed and sometimes wrong, but the community controls hiring, publishing and training, and should act there rather than lament.</li>
-<li>Draws on the classification of finite simple groups as a precedent: solving a field's "famous problem" can chill it, so the real work is revision, digestion and refusing to declare subjects finished (cites Duminil-Copin's reaction that all his open problems were claimed at once).</li>
-<li>Argues AI lowers the barrier to speculative, cross-field programs; his own example links compact arithmetic hyperbolic 3-manifolds of imaginary quadratic fields with a hoped-for integral Jacquet–Langlands / Kolyvagin-system picture.</li>
-<li>Concrete proposals: judge every paper as if AI-assisted (value only what a machine couldn't trivially produce), interview postdoc and PhD candidates in person, demand more of journals or abandon them, broaden graduate training, give context-first seminars, and "take ownership" of AI results on behalf of humanity.</li>
-<li>👉 Directly relevant to PhD supervision: he says the classic "problem in the overhang" thesis is now a button-press, so training must emphasise breadth and the ability to explain mathematics.</li>
-</ul>
-
-<h3>Proofs and Prompts (Alexander Van Werde) — <a href="https://proofsandprompts.com/2026/11/01/collaborative-work-groups-on-exposition-problems/">Collaborative work groups on exposition problems</a></h3>
-<ul>
-<li>Part of the publishing/credit series. Worry: AI makes first proofs cheap but expertise is still needed to digest and write them up, and a race to post the first acceptable exposition could replicate scooping pressure.</li>
-<li>Proposal: openly announced "collaborative work groups" (not necessarily led by the original author) that digest an AI-generated preprint, publish partial reports on a blog or Git repo, and aim for a human-written paper submittable to classical venues.</li>
-<li>Rationale: individual ownership feels odd for autonomous AI output, groups spread the ideas, and announcing protects a slow digestion process; he flags the risk of legitimising badly written preprints.</li>
-</ul>
-
-<h3>Proofs and Prompts (Andrew Ng, Bonn) — <a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/">A new system of accreditation</a></h3>
-<ul>
-<li>A PhD student proposes abolishing refereed journals (no refereeing for submissions after 1 January 2029) in favour of thesis-scale "publications" defended publicly once a year, administered centrally (e.g. by the IMU), with a named examiner and signed community reviews.</li>
-<li>arXiv results stay the author's to defend for two years, then become "folklore" usable by anyone who digests them — e.g. a cleaned-up rewrite of an AI company's 100-page preprint would earn the credit.</li>
-<li>Also argues for credit for outreach, public/open LLMs allocated like supercomputer time, and draws lessons from chess training; discusses drawbacks (subjectivity, burden on examiners, small results) and offers his own 2027 defence as a test run.</li>
-<li>👉 Mentions CNRS's reported €3M in 2025 publishing fees, a point for the French debate.</li>
-</ul>
-<p><em>Sources refreshed 2 November 2026, 04:42 UTC; all sources fetched successfully.</em></p>
 ]]></description>
 </item>
 </channel>

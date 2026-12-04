@@ -9,9 +9,29 @@
       <title>Terence Tao</title>
       <link>https://mathstodon.xyz/@tao</link>
     </image>
-    <lastBuildDate>Tue, 10 Nov 2026 18:02:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:02:15 +0000</lastBuildDate>
     <webfeeds:icon>https://media.mathstodon.xyz/accounts/avatars/109/378/244/433/513/115/original/e7134404c3103f9a.jpg</webfeeds:icon>
     <generator>Mastodon v4.7.7</generator>
+    <item>
+      <guid isPermaLink="true">https://mathstodon.xyz/@tao/117724632514727772</guid>
+      <link>https://mathstodon.xyz/@tao/117724632514727772</link>
+      <pubDate>Thu, 03 Dec 2026 22:02:15 +0000</pubDate>
+      <description>&lt;p&gt;While visiting the Linda Hall library today I came across an original version of Riemann&amp;#39;s memoir, presented without much ceremony (by Kummer) as part of an academy proceedings, and containing in particular the infamous hypothesis; see if you can spot it in the photos below.&lt;/p&gt;</description>
+      <media:content url="https://media.mathstodon.xyz/media_attachments/files/117/724/618/732/287/859/original/4b9c89c4fe8d14be.jpeg" type="image/jpeg" fileSize="868208" medium="image">
+        <media:rating scheme="urn:simple">nonadult</media:rating>
+        <media:description type="plain">The title page, though the famous title "Uber die Anzahl der Primzahlen..." is not prominently displayed as much as one might expect from modern papers.</media:description>
+      </media:content>
+      <media:content url="https://media.mathstodon.xyz/media_attachments/files/117/724/618/743/752/973/original/328afa9b84f6e45c.jpeg" type="image/jpeg" fileSize="948219" medium="image">
+        <media:rating scheme="urn:simple">nonadult</media:rating>
+        <media:description type="plain">Test your German skills and see if you can find where the Riemann hypothesis is stated!</media:description>
+      </media:content>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://mathstodon.xyz/@tao/117722803711982471</guid>
+      <link>https://mathstodon.xyz/@tao/117722803711982471</link>
+      <pubDate>Thu, 03 Dec 2026 14:17:09 +0000</pubDate>
+      <description>&lt;p&gt;Cryptocurrency may have the positive use case of serving as the “crumple zone” of the financial system, absorbing the brunt of the damage caused by increased cryptographic offense capabilities.&lt;/p&gt;&lt;p&gt;That said, I personally would have gladly traded all of the (astonishing) progress in mathematics in the past year for enough of a pause in such capabilities to allow for a carefully managed transition to more cryptographically secure infrastructure.&lt;/p&gt;</description>
+    </item>
     <item>
       <guid isPermaLink="true">https://mathstodon.xyz/@tao/117593458177772386</guid>
       <link>https://mathstodon.xyz/@tao/117593458177772386</link>
@@ -119,18 +139,6 @@
       <link>https://mathstodon.xyz/@tao/117237320796901560</link>
       <pubDate>Tue, 08 Sep 2026 20:32:28 +0000</pubDate>
       <description>&lt;p&gt;I wrote recently about how the collection of good, fruitful open problems is now being mined in a non-renewable fashion, leading to the potential scenario of these problems becoming scarce.  This may seem unintuitive at first, since the set of possible problems one could ask is infinite.  Perhaps the following analogy can help: a country or region can suffer a critical shortage of drinking water while simultaneously being surrounded by a massive ocean.&lt;/p&gt;&lt;p&gt;One can easily generate any number of open problems in mathematics at will, such as working out the 10^10^10th digit of pi.  But the vast majority of such problems are not worth focusing attention on: they show no particular propensity to reveal any further insights or connections to other questions, or may either be too easy or too impossible relative to known techniques to learn anything from the exercise.  (1/4)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://mathstodon.xyz/@tao/117234157753860650</guid>
-      <link>https://mathstodon.xyz/@tao/117234157753860650</link>
-      <pubDate>Tue, 08 Sep 2026 07:08:04 +0000</pubDate>
-      <description>&lt;p&gt;By sheer coincidence, another completely independent result on the Euler blowup question has just been released by Ganeshram, Duruisseaux, and Anandkumar &lt;a href="https://anima-ai.org/2026/09/07/stable-singularity-of-the-euler-equations-on-r3-without-forcing/" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;anima-ai.org/2026/09/07/stable&lt;/span&gt;&lt;span class="invisible"&gt;-singularity-of-the-euler-equations-on-r3-without-forcing/&lt;/span&gt;&lt;/a&gt;, relating to the more &amp;quot;mainstream&amp;quot; approach to finite time blowup for Euler or Navier-Stokes, in which one uses numerical simulation or machine learning methods (in this case, a physics-informed neural network, or PINN) to locate a suitable blowup ansatz, as I discussed recently in &lt;a href="https://mathstodon.xyz/@tao/117207849921390904" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;mathstodon.xyz/@tao/1172078499&lt;/span&gt;&lt;span class="invisible"&gt;21390904&lt;/span&gt;&lt;/a&gt;.  Here, they report on a promising candidate for such an ansatz, which appears to be numerically stable, though the actual rigorous demonstration of such stability is still lacking (and may still require enormous computational and theoretical effort).  However some partial formalization of the required properties has been carried out in Lean.  &lt;/p&gt;&lt;p&gt;This particular paper is relatively AI-light compared with other recent results, being restricted largely to secondary tasks such as literature review and Lean formalization.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://mathstodon.xyz/@tao/117233528517340774</guid>
-      <link>https://mathstodon.xyz/@tao/117233528517340774</link>
-      <pubDate>Tue, 08 Sep 2026 04:28:02 +0000</pubDate>
-      <description>&lt;p&gt;For the specific ansatz of perturbations chosen here, the amplitude-frequency dynamics turn out to be a remarkably simple ODE, at least for the model case of the Boussinesq equation, though there are still many technical details (involving spatial cutoffs etc.) that enlarge the size of that paper to 76 pages in length, even after the authors efforts to simplify the arguments.  &lt;/p&gt;&lt;p&gt;There does not seem to be anything in principle preventing the methods from extending all the way to Navier-Stokes, and there is even a non-negligible chance that the forcing term could be eliminated entirely, although there are an enormous number of technical difficulties that would ensue in implementing that program.  At this point, I would not be surprised if one could batter out such an extension by pouring an enormous amount of compute and AI assistance at such a task. But such an exercise does not particularly hold my interest; I am far more interested in digesting the proof methods and extracting out the key new insights uncovered by this approach.  I am still in the process of doing so, but the initial conversation with Tristan was extremely helpful, and the papers themselves, while still very much works in progress, do make a very good initial attempt at communicating the key ideas.  I will be definitely be looking forward to more talks and expositions by the authors on these results in the future! (2/2)&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

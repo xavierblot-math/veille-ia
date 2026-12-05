@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Thu, 03 Dec 2026 17:23:16 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 00:22:41 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -23,13 +23,108 @@
 <site xmlns="com-wordpress:feed-additions:1">817149</site><cloud domain='terrytao.wordpress.com' port='80' path='/?rsscloud=notify' registerProcedure='' protocol='http-post' />
 <source:cloud xmlns:source='https://source.scripting.com/'>https://terrytao.wordpress.com/?rsscloud=notify</source:cloud>
 <image>
-		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs0.wp.com%2Fi%2Fwebclip.png</url>
+		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs2.wp.com%2Fi%2Fwebclip.png</url>
 		<title>What&#039;s new</title>
 		<link>https://terrytao.wordpress.com</link>
 	</image>
 	<atom:link rel="search" type="application/opensearchdescription+xml" href="https://terrytao.wordpress.com/osd.xml" title="What&#039;s new" />
 	<atom:link rel='hub' href='https://terrytao.wordpress.com/?pushpress=hub'/>
 	<item>
+		<title>New SAIR competition: the Understanding challenge</title>
+		<link>https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/</link>
+					<comments>https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/#comments</comments>
+		
+		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 22:12:00 +0000</pubDate>
+				<category><![CDATA[advertising]]></category>
+		<category><![CDATA[math.GM]]></category>
+		<category><![CDATA[competition]]></category>
+		<category><![CDATA[SAIR]]></category>
+		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18793</guid>
+
+					<description><![CDATA[As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December 10, and co-organized and funded by Susquehanna and supported by Hugging Face. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">As part of its <a href="https://competition.sair.foundation/competitions">competition series</a>, the <a href="https://sair.foundation/">SAIR foundation</a> is launching a <a href="https://github.com/SAIRcompetition/understanding-challenge-season1">new online mathematics challenge</a>, opening for registration on December 10, and co-organized and funded by <a href="https://sig.com/">Susquehanna</a> and supported by <a href="https://huggingface.co/">Hugging Face</a>. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope to expand on it in future seasons. It is our first &#8220;understanding challenge&#8221;, in which the objective is to advance the understanding of an existing result, and using that understanding to explore further questions.</p>
+
+
+
+<p class="wp-block-paragraph">On January 10 we will publish a list of results whose proofs are currently not well understood. Teams of one to four people each choose one result from the list (at most five teams per result) and do two things:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Find the key idea that makes the result true, and explain why the hardest step works. A new proof is welcome if it shows better why the result is true.</li>
+
+
+
+<li>Find one question that grows out of that key idea, and take it as far as possible: answer it, prove a special case, or gather evidence such as computations.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Either the question or the progress on it must be new.</p>
+
+
+
+<p class="wp-block-paragraph">Each team presents both parts in a video of at most 15 minutes, narrated in the team&#8217;s own voices and aimed at a mathematician from another field. The video is accompanied by a written companion of at most 10 pages, in which every main claim carries a label saying how it is supported: proved, Lean-verified, computed, cited, heuristic, or conjectured.</p>
+
+
+
+<p class="wp-block-paragraph">Submissions will be judged both by human judges (including both domain experts, and mathematicians from other fields) and by a panel of AI models, with a rubric to score correctness, insight, and discovery.</p>
+
+
+
+<p class="wp-block-paragraph">The challenge is virtual, and anyone can enter. The main dates are:</p>
+
+
+
+<ul class="wp-block-list">
+<li>December 10, 2026: Registration opens for participants and judges.</li>
+
+
+
+<li>January 10, 2027: Registration closes, and the problem list is published.</li>
+
+
+
+<li>January 20, 2027: Teams and problem choices are final: submission opens.</li>
+
+
+
+<li>March 5 &#8211; March 26, 2027: Judges review the entries.</li>
+
+
+
+<li>Mar 31, 2027 &#8211; Results released.</li>
+
+
+
+<li>April 16, 2027: Final results ceremony.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Every team can apply for a team edition of <a href="https://www.openmathmodel.org/">Open Math OS</a>, which provides open models, scientific computing tools, and Lean with Mathlib.</p>
+
+
+
+<p class="wp-block-paragraph">The competition rules are in the <a href="https://github.com/SAIRcompetition/understanding-challenge-season1">GitHub repository</a>, and registration is on the <a href="https://competition.sair.foundation/competitions">SAIR competition platform</a>.<br /></p>
+
+
+
+<p class="wp-block-paragraph">Thanks again to Susquehanna for co-organizing this challenge with us. As usual, questions and comments are welcome below.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">18793</post-id>
+		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
+			<media:title type="html">Terry</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Who owns the embedding of your mathematics?</title>
 		<link>https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/</link>
 					<comments>https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/#comments</comments>
@@ -41,47 +136,47 @@
 		<category><![CDATA[AI]]></category>
 		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18809</guid>
 
-					<description><![CDATA[[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). &#8212; T.] &#8220;If you don&#8217;t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they&#8217;re going to say `Your cognition is the same as my embedding, and I can replace [&#8230;]]]></description>
+					<description><![CDATA[[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). This blog post was initially written in a different file format and converted using AI. Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be [&#8230;]]]></description>
 										<content:encoded><![CDATA[
 <p>
- <em>[This is a guest post by Paul-Olivier Dehaye (<a href="http://www.personaldata.io">PersonalData.IO</a>, <a href="http://data.foundation">Data.Foundation</a> and <a href="http://hestia.ai">Hestia.ai</a>). &#8212; T.]</em>
+ <em>[This is a guest post by Paul-Olivier Dehaye (<a href="http://www.personaldata.io">PersonalData.IO</a>, <a href="http://data.foundation">Data.Foundation</a> and <a href="http://hestia.ai">Hestia.ai</a>). This blog post was initially written in a different file format and converted using AI.  Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be asking for them. &#8212; T.]</em>
 </p><p>
-<blockquote> &#8220;If you don&#8217;t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they&#8217;re going to say `Your cognition is the same as my embedding, and I can replace you with it&#8217;.&#8221; &#8212; Barry O&#8217;Reilly, <a href="https://www.youtube.com/watch?v=kVOndhi7CI0">talk of 1 December 2026</a> </blockquote>
-</p><p>
+</p><blockquote> &#8220;If you don&#8217;t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they&#8217;re going to say `Your cognition is the same as my embedding, and I can replace you with it&#8217;.&#8221; &#8212; Barry O&#8217;Reilly, <a href="https://www.youtube.com/watch?v=kVOndhi7CI0">talk of 1 December 2026</a> </blockquote>
+<p></p><p>
 Barry O&#8217;Reilly said this two days ago, in a talk on the philosophy of software architecture. It is not surprising that a software architect got there first. After all, software is cognition made explicit: the reasoning of its authors, written down so that a machine can carry it out. I only heard his sentence this week, but it unlocked something: a way of retracing my own life, my actions and my perspective as a mathematician. That is what I want to share here, today, with an audience of mathematicians.
 </p><p>
-Today is 3 December 2026. Ten years ago to the day, the story that became the Cambridge Analytica&#8211;Facebook scandal broke (<a href="https://www.tagesanzeiger.ch/ausland/amerika/Diese-Firma-weiss-was-Sie-denken/story/25805157">original</a>, <a href="https://www.vice.com/en/article/mg9vvn/how-our-likes-helped-trump-win">English</a>). I had spent the year before researching it, it really exploded in March 2018, which led to a one day wipe off of over &#036;100 billion off Facebook&#8217;s market value after its second-quarter results of 2018. For years, I kept on chasing the evidence, much of it with <a href="https://blogs.newschool.edu/news/?p=23349">David Carroll</a>, who used European data protection law to demand his own profile from a company that had built one without asking; part of that quest ended up in a Netflix documentary, <em><a href="https://en.wikipedia.org/wiki/The_Great_Hack">The Great Hack</a></em>. In October 2026, a New Mexico court <a href="https://pbs.org/newshour/nation/meta-must-pay-new-mexico-25-billion-its-biggest-fine-ever-for-deceiving-users-about-facebook-privacy">ordered Meta to pay &#036;25 billion</a> in a case that traces straight back to it.
+Today is 3 December 2026. Ten years ago to the day, the story that became the Cambridge Analytica&#8211;Facebook scandal broke (<a href="https://www.tagesanzeiger.ch/ausland/amerika/Diese-Firma-weiss-was-Sie-denken/story/25805157">original</a>, <a href="https://www.vice.com/en/article/mg9vvn/how-our-likes-helped-trump-win">English</a>). I had spent the year before researching it, it really exploded in March 2018, which led to a one day wipe off of over $100 billion off Facebook&#8217;s market value after its second-quarter results of 2018. For years, I kept on chasing the evidence, much of it with <a href="https://blogs.newschool.edu/news/?p=23349">David Carroll</a>, who used European data protection law to demand his own profile from a company that had built one without asking; part of that quest ended up in a Netflix documentary, <em><a href="https://en.wikipedia.org/wiki/The_Great_Hack">The Great Hack</a></em>. In October 2026, a New Mexico court <a href="https://pbs.org/newshour/nation/meta-must-pay-new-mexico-25-billion-its-biggest-fine-ever-for-deceiving-users-about-facebook-privacy">ordered Meta to pay $25 billion</a> in a case that traces straight back to it.
 </p><p>
 I used to do number theory. I now spend my time helping people get their data back from platforms, through <a href="https://personaldata.io">PersonalData.IO</a>, a Swiss public-interest association for data protection rights that I founded: lately Uber drivers, whose data I use to reverse-engineer the algorithms that set their pay and their dismissals, feeding hundreds of labour lawsuits in France and class actions across Europe. Embeddings are not new to this work either. In 2021, during the <a href="https://www.sitra.fi/en/projects/digipower-investigation/">Digipower investigation</a> run with the Finnish innovation fund <a href="https://www.sitra.fi/en/">Sitra</a>, I explained to EU parliamentarians and data regulators what their embedding data was worth, and helped them request their &#8220;world2vec&#8221; data (see <a href="https://www.sitra.fi/en/publications/tracking-digipower/">Sitra&#8217;s final report</a>). The findings are in two technical reports (<a href="https://doi.org/10.5281/zenodo.6554178">one</a>, <a href="https://doi.org/10.5281/zenodo.6554155">two</a>; on world2vec, see <a href="https://zenodo.org/records/6554178">p. 119 of the case studies report</a>). Together these define what we call the Digipower methodology: coached access requests, technical audits and collective analysis of what comes back. This post is about why mathematicians, of all people, should start doing the same thing with the AI systems they now think with.
 </p><p>
 <span id="more-18809"></span>
 </p><p>
 
-</p><p align="center"><b> &mdash;  1. Seeing patterns, building scaffolds  &mdash; </b></p>
+</p><p align="center"><b> —  1. Seeing patterns, building scaffolds  — </b></p>
 
 
 <p>
-On 20 November, Levent Alp&ouml;ge announced a proof of the Riemann Hypothesis, and of GRH for Dirichlet <img src="https://s0.wp.com/latex.php?latex=%7BL%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7BL%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7BL%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{L}" class="latex" />-functions, found with Claude. It came as a Lean archive of about 17 million lines in 175,187 files and a <a href="https://alpo.ge/remark.pdf">four-page note</a>, not as a paper. The note is short enough that the most instructive thing in it is easy to miss: how the idea was built up.
+On 20 November, Levent Alpöge announced a proof of the Riemann Hypothesis, and of GRH for Dirichlet <img src="https://s0.wp.com/latex.php?latex=%7BL%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7BL%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7BL%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{L}" class="latex" />-functions, found with Claude. It came as a Lean archive of about 17 million lines in 175,187 files and a <a href="https://alpo.ge/remark.pdf">four-page note</a>, not as a paper. The note is short enough that the most instructive thing in it is easy to miss: how the idea was built up.
 </p><p>
-The architecture, as he tells it, is a descendant of Stepanov&#8217;s elementary proof of the Riemann Hypothesis for curves over finite fields. Stepanov builds an auxiliary polynomial vanishing to high order <img src="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{m}" class="latex" /> at every rational point; multiplicity is what turns a trivial bound into a square-root one. Over <img src="https://s0.wp.com/latex.php?latex=%7B%7B%5Cbf+Z%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7B%7B%5Cbf+Z%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7B%7B%5Cbf+Z%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{{&#92;bf Z}}" class="latex" /> there is no obvious notion of multiplicity &#8212; Alp&ouml;ge compares it to differentiating whole numbers. The replacement is a chain of theta lifts between totally definite unitary groups, <img src="https://s0.wp.com/latex.php?latex=%7BU%28X_0%29+%5Crightarrow+U%28X_1%29+%5Crightarrow+%5Cdots+%5Crightarrow+U%28X_m%29%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7BU%28X_0%29+%5Crightarrow+U%28X_1%29+%5Crightarrow+%5Cdots+%5Crightarrow+U%28X_m%29%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7BU%28X_0%29+%5Crightarrow+U%28X_1%29+%5Crightarrow+%5Cdots+%5Crightarrow+U%28X_m%29%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{U(X_0) &#92;rightarrow U(X_1) &#92;rightarrow &#92;dots &#92;rightarrow U(X_m)}" class="latex" />, each lift standing in for one unit of multiplicity, with <img src="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{m}" class="latex" /> of order <img src="https://s0.wp.com/latex.php?latex=%7B%5Csqrt%7BX%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7B%5Csqrt%7BX%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7B%5Csqrt%7BX%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{&#92;sqrt{X}}" class="latex" /> for a von Mangoldt sum of length <img src="https://s0.wp.com/latex.php?latex=%7BX%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7BX%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7BX%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{X}" class="latex" />.
+The architecture, as he tells it, is a descendant of Stepanov&#8217;s elementary proof of the Riemann Hypothesis for curves over finite fields. Stepanov builds an auxiliary polynomial vanishing to high order <img src="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{m}" class="latex" /> at every rational point; multiplicity is what turns a trivial bound into a square-root one. Over <img src="https://s0.wp.com/latex.php?latex=%7B%7B%5Cbf+Z%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7B%7B%5Cbf+Z%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7B%7B%5Cbf+Z%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{{&#92;bf Z}}" class="latex" /> there is no obvious notion of multiplicity &#8212; Alpöge compares it to differentiating whole numbers. The replacement is a chain of theta lifts between totally definite unitary groups, <img src="https://s0.wp.com/latex.php?latex=%7BU%28X_0%29+%5Crightarrow+U%28X_1%29+%5Crightarrow+%5Cdots+%5Crightarrow+U%28X_m%29%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7BU%28X_0%29+%5Crightarrow+U%28X_1%29+%5Crightarrow+%5Cdots+%5Crightarrow+U%28X_m%29%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7BU%28X_0%29+%5Crightarrow+U%28X_1%29+%5Crightarrow+%5Cdots+%5Crightarrow+U%28X_m%29%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{U(X_0) &#92;rightarrow U(X_1) &#92;rightarrow &#92;dots &#92;rightarrow U(X_m)}" class="latex" />, each lift standing in for one unit of multiplicity, with <img src="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7Bm%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{m}" class="latex" /> of order <img src="https://s0.wp.com/latex.php?latex=%7B%5Csqrt%7BX%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7B%5Csqrt%7BX%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7B%5Csqrt%7BX%7D%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{&#92;sqrt{X}}" class="latex" /> for a von Mangoldt sum of length <img src="https://s0.wp.com/latex.php?latex=%7BX%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7BX%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7BX%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{X}" class="latex" />.
 </p><p>
-Alp&ouml;ge built the argument progressively, drawing on his own knowledge, on Claude and on OpenAI&#8217;s published work. His route was to take two quite different ideas that both worked in a toy setting, most likely the function-field case, where Stepanov&#8217;s argument already settles the Riemann hypothesis, and combine them. He then steered the work to the situation over the integers that corresponds to that toy setting, and Claude did much of the work from there. One ingredient came from OpenAI&#8217;s Siegel-zero manuscript, which he saw as &#8220;Stepanov without multiplicity.&#8221; Over the integers the multiplicity has to come from somewhere else, and in his argument it builds up through a chain of theta lifts. A footnote in the same note sketches a short proof of Deligne&#8217;s bound for Frobenius eigenvalues, which others have since written out in full.
+Alpöge built the argument progressively, drawing on his own knowledge, on Claude and on OpenAI&#8217;s published work. His route was to take two quite different ideas that both worked in a toy setting, most likely the function-field case, where Stepanov&#8217;s argument already settles the Riemann hypothesis, and combine them. He then steered the work to the situation over the integers that corresponds to that toy setting, and Claude did much of the work from there. One ingredient came from OpenAI&#8217;s Siegel-zero manuscript, which he saw as &#8220;Stepanov without multiplicity.&#8221; Over the integers the multiplicity has to come from somewhere else, and in his argument it builds up through a chain of theta lifts. A footnote in the same note sketches a short proof of Deligne&#8217;s bound for Frobenius eigenvalues, which others have since written out in full.
 </p><p>
-So the proof was not one flash of insight. It came from seeing a pattern &#8212; Stepanov, in places where nobody had named him &#8212; and building a scaffold around it from whatever was at hand: his own background, Claude, OpenAI&#8217;s manuscripts. How much of it was inherited is now measurable: a <a href="https://arxiv.org/abs/2612.00887">preprint posted on 1 December</a> examined 58 steps of the Lean proof and found an earlier documented technique behind every one of them. In 48, an earlier argument already performs the whole inference. The scaffold was wasteful at first. Seventeen million lines of Lean is not an elegant object, and Alp&ouml;ge himself says he intends to explain and simplify it. But a scaffold does not need to be elegant to hold the building up while it is being built.
+So the proof was not one flash of insight. It came from seeing a pattern &#8212; Stepanov, in places where nobody had named him &#8212; and building a scaffold around it from whatever was at hand: his own background, Claude, OpenAI&#8217;s manuscripts. How much of it was inherited is now measurable: a <a href="https://arxiv.org/abs/2612.00887">preprint posted on 1 December</a> examined 58 steps of the Lean proof and found an earlier documented technique behind every one of them. In 48, an earlier argument already performs the whole inference. The scaffold was wasteful at first. Seventeen million lines of Lean is not an elegant object, and Alpöge himself says he intends to explain and simplify it. But a scaffold does not need to be elegant to hold the building up while it is being built.
 </p><p>
 
-</p><p align="center"><b> &mdash;  2. Reasoning about reasonings  &mdash; </b></p>
+</p><p align="center"><b> —  2. Reasoning about reasonings  — </b></p>
 
 
 <p>
-There is a level above this way of working, and I think it is the real lesson. Alp&ouml;ge was reasoning about reasonings: treating arguments themselves as objects that can be compared, classified and transported. That is exactly what Lean affords. Once proofs are data, you can search them, diff them, and ask which ones share a skeleton.
+There is a level above this way of working, and I think it is the real lesson. Alpöge was reasoning about reasonings: treating arguments themselves as objects that can be compared, classified and transported. That is exactly what Lean affords. Once proofs are data, you can search them, diff them, and ask which ones share a skeleton.
 </p><p>
 This mode of thinking is not new. Grothendieck&#8217;s whole programme was about seeing the same argument in different places. But it was rarely valued as such, and it had a practical precondition: access to the raw material. To notice that a Siegel-zero argument is Stepanov in disguise, you need to have the argument in front of you, in a form you can work with.
 </p><p>
 Getting that raw material has always meant fighting for it, usually without anyone being able to say in advance &#8220;this might be useful to you, or to me, later&#8221;. Preprints, seminar notes, correspondence, <a href="https://williamstein.org/talks/2017-02-09-wing-sage/slides.pdf">software</a>: mathematicians built institutions (arXiv among them) precisely to win that fight. The same fight is now starting again, one level down.
 </p><p>
 
-</p><p align="center"><b> &mdash;  3. Your conversations are now raw material  &mdash; </b></p>
+</p><p align="center"><b> —  3. Your conversations are now raw material  — </b></p>
 
 
 <p>
@@ -93,10 +188,10 @@ You could also hand that data to researchers in AI-and-mathematics. Pooled acros
 </p><p>
 This works well enough that Uber has noticed. Drivers&#8217; requests now come back without their geolocation data, although Uber still holds it. Those coordinates are, in effect, the first two dimensions of the embedding Uber keeps of each driver, and the most important ones for reverse-engineering. Withholding them is the platform&#8217;s own admission of what the data is worth. The next step goes further. A new class action, now being built, turns partly on how Uber&#8217;s use of algorithms collided with the internal model that drivers and passengers had of how Uber works. Making that case means modelling their cognition: what they understood the platform to be doing, set against what it actually did, and even what Uber should have explained to each platform side. O&#8217;Reilly&#8217;s question about who holds an opinion on our cognition is already on its way to court.
 </p><p>
-The fight has also had a price for Uber. With the French union FO-INV, I <a href="https://www.ictjournal.ch/news/2024-08-27/amende-infligee-a-uber-lassociation-genevoise-personaldataio-a-aide-les-plaignants">helped drivers file the access requests</a> that uncovered the conduct behind three fines from the Dutch data protection authority, which leads on Uber in Europe. The first, of &euro;10 million in December 2023, concerned drivers&#8217; access to their data. The second, of <a href="https://cnil.fr/en/node/166050">&euro;290 million in July 2024</a>, concerned transfers of drivers&#8217; data to the US. The third, of <a href="https://www.autoriteitpersoonsgegevens.nl/en/current/uber-fined-nearly-825-million-euros-for-automated-driver-blocking">&euro;825 million in August 2026</a>, concerned fully automated deactivations of drivers&#8217; accounts. In September FO-INV published a <a href="https://fo-inv.fr/communiques/fo-inv-soutient-les-mathematiciens-face-a-l-ia">statement of support to mathematicians</a>, offering to share the methods drivers forged against the platforms, and its leader Brahim Ben Ali told <em><a href="https://www.humanite.fr/social-et-economie/chercheurs/openai-sest-comporte-comme-un-gangster-comment-lia-a-depossede-des-chercheurs-de-leur-travail-pour-resoudre-une-equation-reputee-insurmontable">L&#8217;Humanit&eacute;</a></em> how the platforms&#8217; capture of drivers&#8217; data and know-how foreshadows what AI companies are now doing to mathematicians.
+The fight has also had a price for Uber. With the French union FO-INV, I <a href="https://www.ictjournal.ch/news/2024-08-27/amende-infligee-a-uber-lassociation-genevoise-personaldataio-a-aide-les-plaignants">helped drivers file the access requests</a> that uncovered the conduct behind three fines from the Dutch data protection authority, which leads on Uber in Europe. The first, of €10 million in December 2023, concerned drivers&#8217; access to their data. The second, of <a href="https://cnil.fr/en/node/166050">€290 million in July 2024</a>, concerned transfers of drivers&#8217; data to the US. The third, of <a href="https://www.autoriteitpersoonsgegevens.nl/en/current/uber-fined-nearly-825-million-euros-for-automated-driver-blocking">€825 million in August 2026</a>, concerned fully automated deactivations of drivers&#8217; accounts. In September FO-INV published a <a href="https://fo-inv.fr/communiques/fo-inv-soutient-les-mathematiciens-face-a-l-ia">statement of support to mathematicians</a>, offering to share the methods drivers forged against the platforms, and its leader Brahim Ben Ali told <em><a href="https://www.humanite.fr/social-et-economie/chercheurs/openai-sest-comporte-comme-un-gangster-comment-lia-a-depossede-des-chercheurs-de-leur-travail-pour-resoudre-une-equation-reputee-insurmontable">L&#8217;Humanité</a></em> how the platforms&#8217; capture of drivers&#8217; data and know-how foreshadows what AI companies are now doing to mathematicians.
 </p><p>
 
-</p><p align="center"><b> &mdash;  4. My own request  &mdash; </b></p>
+</p><p align="center"><b> —  4. My own request  — </b></p>
 
 
 <p>
@@ -104,10 +199,10 @@ Nothing prevents anyone from anticipating. On 9 September, the day after OpenAI 
 </p><p>
 I had a reason to care. Fifteen years ago my research was on partitions as a way to explain random matrix theory conjectures &#8212; joint moments of characteristic polynomials and their derivatives, which model moments of <img src="https://s0.wp.com/latex.php?latex=%7B%5Czeta%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002" srcset="https://s0.wp.com/latex.php?latex=%7B%5Czeta%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002 1x, https://s0.wp.com/latex.php?latex=%7B%5Czeta%7D&#038;bg=ffffff&#038;fg=000000&#038;s=0&#038;c=20201002&#038;zoom=4.5 4x" alt="{&#92;zeta}" class="latex" /> and its derivatives &#8212; and on peripheral questions linking partitions to other parts of number theory. Over the past six months I had returned to these ideas in conversations with ChatGPT and Codex. That is a small region of mathematics that is suddenly very close to the Riemann Hypothesis. I would like to know where, in their coordinates, my thinking sat.
 </p><p>
-What came back was a partial export. The one-month deadline passed on 9 October with no notice of an extension. My letter to OpenAI&#8217;s Data Protection Officer went unanswered for almost four weeks. On 4 November a reply arrived under a new case number: it summarised OpenAI&#8217;s privacy policy and addressed none of the gaps. No embeddings, no inferences, no settings history, no word on whether my conversations were used for training. I am not the only one asking. Since the summer, several mathematicians who shared their work with OpenAI&#8217;s tools have asked whether it fed the company&#8217;s announced results, and say their answers did not address training. Among them, Tristan Buckmaster has said OpenAI&#8217;s Navier&#8211;Stokes approach followed the line he and Alp&ouml;ge had been pursuing, partly in Codex sessions.
+What came back was a partial export. The one-month deadline passed on 9 October with no notice of an extension. My letter to OpenAI&#8217;s Data Protection Officer went unanswered for almost four weeks. On 4 November a reply arrived under a new case number: it summarised OpenAI&#8217;s privacy policy and addressed none of the gaps. No embeddings, no inferences, no settings history, no word on whether my conversations were used for training. I am not the only one asking. Since the summer, several mathematicians who shared their work with OpenAI&#8217;s tools have asked whether it fed the company&#8217;s announced results, and say their answers did not address training. Among them, Tristan Buckmaster has said OpenAI&#8217;s Navier&#8211;Stokes approach followed the line he and Alpöge had been pursuing, partly in Codex sessions.
 </p><p>
 
-</p><p align="center"><b> &mdash;  5. Why they should hand them over  &mdash; </b></p>
+</p><p align="center"><b> —  5. Why they should hand them over  — </b></p>
 
 
 <p>
@@ -115,17 +210,17 @@ Under Article 15 of the GDPR, anyone can ask a company for a copy of all persona
 </p><p>
 
 
-<ul> <li> <b>Inferences are personal data.</b> In <em><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0434">Nowak</a></em> (C-434/16, 2017), the Court of Justice held that information can relate to a person through its content, purpose or effect, including opinions and assessments about them. A numerical representation does not stop being personal data because it is hard to read. </li><li> <b>A copy means a usable copy.</b> In <em><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0487">CRIF</a></em> (C-487/21, 2023), the Court said the copy must be a faithful and intelligible reproduction of the data, if needed with extracts from databases. </li><li> <b>Trade secrets do not close the door.</b> In <em><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203">Dun &amp; Bradstreet Austria</a></em> (C-203/22, 2025), the Court held that trade-secret claims must be weighed by a court or authority, not decided by the company alone. </li><li> <b>Pooling is legitimate.</b> In April 2023 the <a href="https://wageindicator.org/ai/work/platform-economy/research/court-cases/ola-amsterdam/">Amsterdam Court of Appeal</a> rejected Uber&#8217;s and Ola&#8217;s argument that drivers abuse their access rights by pooling them in a data trust, and ordered disclosure of the profiles used to manage them. This is case law I helped build, helping Aslam et al. make the initial requests. 
+</p><ul> <li> <b>Inferences are personal data.</b> In <em><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0434">Nowak</a></em> (C-434/16, 2017), the Court of Justice held that information can relate to a person through its content, purpose or effect, including opinions and assessments about them. A numerical representation does not stop being personal data because it is hard to read. </li><li> <b>A copy means a usable copy.</b> In <em><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0487">CRIF</a></em> (C-487/21, 2023), the Court said the copy must be a faithful and intelligible reproduction of the data, if needed with extracts from databases. </li><li> <b>Trade secrets do not close the door.</b> In <em><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203">Dun &amp; Bradstreet Austria</a></em> (C-203/22, 2025), the Court held that trade-secret claims must be weighed by a court or authority, not decided by the company alone. </li><li> <b>Pooling is legitimate.</b> In April 2023 the <a href="https://wageindicator.org/ai/work/platform-economy/research/court-cases/ola-amsterdam/">Amsterdam Court of Appeal</a> rejected Uber&#8217;s and Ola&#8217;s argument that drivers abuse their access rights by pooling them in a data trust, and ordered disclosure of the profiles used to manage them. This is case law I helped build, helping Aslam et al. make the initial requests. 
 </li></ul>
 
 
-</p><p>
+<p></p><p>
 Outside Europe, California&#8217;s Attorney General has found that inferences a business generates internally about a consumer fall under the right to know (<a href="https://oag.ca.gov/system/files/opinions/pdfs/20-303.pdf">Opinion 20-303</a>). No authority has yet ordered an AI company to hand over raw embedding vectors. That is precisely what needs testing.
 </p><p>
 The embeddings exist, they are about me, and I asked for them. The burden is on the company to justify withholding them.
 </p><p>
 
-</p><p align="center"><b> &mdash;  6. Escalating, two ways  &mdash; </b></p>
+</p><p align="center"><b> —  6. Escalating, two ways  — </b></p>
 
 
 <p>
@@ -138,22 +233,24 @@ The second track is less obvious. I also sent a communication to the UN Special 
 This is not a Geneva insider&#8217;s move. <b>Special Procedures accept communications from any individual, group or organisation, anywhere, at no cost and without a lawyer.</b> A professional community &#8212; a society, a department, a group of colleagues working on the same problem &#8212; can file one too. The rapporteurs have already shown they are watching this exact question.
 </p><p>
 
-</p><p align="center"><b> &mdash;  7. Have an opinion on your own cognition  &mdash; </b></p>
+</p><p align="center"><b> —  7. Have an opinion on your own cognition  — </b></p>
 
 
 <p>
-Ten years ago, the lesson of Cambridge Analytica was that a profile built without you can be used to steer you. The profiles of 2026 are more intimate: they are maps of how you think, built while you do mathematics. Alp&ouml;ge&#8217;s proof shows how much can come from seeing reasonings side by side. Mathematicians are unusually well placed to understand what an embedding is, and unusually exposed to what it can do.
+Ten years ago, the lesson of Cambridge Analytica was that a profile built without you can be used to steer you. The profiles of 2026 are more intimate: they are maps of how you think, built while you do mathematics. Alpöge&#8217;s proof shows how much can come from seeing reasonings side by side. Mathematicians are unusually well placed to understand what an embedding is, and unusually exposed to what it can do.
 </p><p>
 So ask for yours. Send an access request to every AI provider you work with, and say plainly that you want the embeddings and other inferences derived from your conversations. Keep the replies. If they fall short, complain &#8212; locally, and if needed to the UN. If you would rather do this as a group, or want to pool what you get for research, PersonalData.IO&#8217;s Data4Scientists project applies the Digipower methodology to exactly that. It grew out of our work with Uber drivers and content moderators. We are now proposing to take Digipower international, as a <a href="https://forum.personaldata.io/t/geographic-applicability-of-the-digipower-methodology/798">citizen science experiment</a>: the same access request, with a common text you can adapt to your own jurisdiction, sent to OpenAI and Anthropic by people in many countries, so that we can compare what each company discloses, where and to whom. Your embeddings stay yours: we publish only the method, anonymised statistics and the correspondence participants agree to share.
 </p><p>
 If we do not form an opinion on our own cognition, someone else already has one.
 </p><p>
 <em>I told a longer version of this path, from Facebook to Uber to OpenAI, in a <a href="https://www.youtube.com/watch?v=zmWPObxeGT4">TEDxGeneva talk</a> a year ago.</em>
-</p><p>
-</p>]]></content:encoded>
+</p><p></p>
+
+
+]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>19</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18809</post-id>
@@ -223,7 +320,7 @@ If we do not form an opinion on our own cognition, someone else already has one.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18804</post-id>
@@ -273,7 +370,7 @@ Times of change can be unsettling, but they are also an <a href="https://terryta
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18787</post-id>
@@ -495,7 +592,7 @@ We end this blog post with a short remark on the physical intuition behind this 
 </p>]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>14</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18763</post-id>
@@ -689,121 +786,10 @@ We end this blog post with a short remark on the physical intuition behind this 
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/feed/</wfw:commentRss>
-			<slash:comments>141</slash:comments>
+			<slash:comments>142</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18727</post-id>
-		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
-			<media:title type="html">Terry</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Introducing MathHelm: A Place to discuss AI-generated papers</title>
-		<link>https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/</link>
-					<comments>https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/#comments</comments>
-		
-		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
-		<pubDate>Sat, 14 Nov 2026 03:19:00 +0000</pubDate>
-				<category><![CDATA[advertising]]></category>
-		<category><![CDATA[guest blog]]></category>
-		<category><![CDATA[math.GM]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Fan Zheng]]></category>
-		<category><![CDATA[Liang Xiao]]></category>
-		<category><![CDATA[Mathhelm]]></category>
-		<category><![CDATA[Ruixiang Zhang]]></category>
-		<category><![CDATA[Xiaoming Sun]]></category>
-		<category><![CDATA[Xinyi Yuan]]></category>
-		<category><![CDATA[Yi Ni]]></category>
-		<category><![CDATA[Yuan Yuan]]></category>
-		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18722</guid>
-
-					<description><![CDATA[[This is a guest post by the MathHelm scientific committee, whose membership is listed at the bottom of this post. -T.] Mathematics depends on our regular conversations with colleagues and with the wider public. They help us share ideas, deepen our collective understanding, see where the field stands, and decide what to explore next. They [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><em>[This is a guest post by the MathHelm scientific committee, whose membership is listed at the bottom of this post. -T.]</em></p>
-
-
-
-<p class="wp-block-paragraph">Mathematics depends on our regular conversations with colleagues and with the wider public. They help us share ideas, deepen our collective understanding, see where the field stands, and decide what to explore next. They also keep us connected. As technology changes rapidly, talking through uncertainty and supporting one another matter for our well-being and our shared effort to understand the universe.</p>
-
-
-
-<p class="wp-block-paragraph">On October 6, 2026, OpenAI released 722 mathematical manuscripts generated by an internal AI model, claiming significant results across many research areas. This release will undoubtedly bring significant changes to the mathematical community, even though most of these papers were not verified by us humans and among them, many results did not have a companion lean-verification.</p>
-
-
-
-<p class="wp-block-paragraph">Like many others, I was interested in several of these papers. I also found the whole collection intimidating. Their presentations often differ from the scholarly conventions I knew, and I could not quickly assess most of the arguments on my own. It was natural that I wanted to discuss with colleagues, but often felt hesitant to speak before I felt confident in my judgment. Sometimes I wasn’t even sure whom to discuss with. A few colleagues felt the same way. Together, we created <a href="https://mathhelm.org/">MathHelm</a>: a place for everyone to share comments, ask questions, and think together on massive AI-generated papers, including these 722 papers and any other similar paper.</p>
-
-
-
-<p class="wp-block-paragraph">Each of us only has the expertise to assess a small part of such a broad collection. Useful discussions were already appearing online: explanations of an idea, questions about a proof, or missed connections to earlier or ongoing work and related concerns. People&#8217;s comments are scattered and easy to miss. Bringing them together saves time for everyone and gives the community a clearer picture.</p>
-
-
-
-<p class="wp-block-paragraph">MathHelm is open to researchers worldwide, with discussions primarily in English. We invite mathematical researchers to register under their real names and discuss AI-generated papers and related mathematical questions. Comments can address correctness, readability, originality, main results, or key ideas. We hope everyone could be as objective and specific as possible, and include references where appropriate. You can also upload your own PDF notes.</p>
-
-
-
-<p class="wp-block-paragraph">The forum was founded by the scientific committee listed below and operates on a nonprofit basis to serve the mathematical community. It focuses on mathematical content and takes no predetermined position for or against AI. Our policy prohibits any organization from using forum content to train AI models.</p>
-
-
-
-<p class="wp-block-paragraph">Our guiding principle is simple:</p>
-
-
-
-<p class="wp-block-paragraph">Mathematicians have no obligation to check AI-generated papers. But if you happen to read part of one, your observations may be valuable to the whole community.</p>
-
-
-
-<p class="wp-block-paragraph">Even small comments such as a question about the proof method, an explanation of a single step, or a useful reference can help. You do not need a verdict on an entire paper to join the conversation.</p>
-
-
-
-<p class="wp-block-paragraph">Whatever tools we use, mathematics should remain a shared human pursuit: people should be able to understand its ideas, question its claims, and help shape its future. We hope MathHelm can offer a little steadiness in this age of rapid change, and a place to keep learning from one another.</p>
-
-
-
-<p class="wp-block-paragraph">MathHelm Scientific Committee</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://faculty.bicmr.pku.edu.cn/~yxy/">Xinyi Yuan</a> (Peking University), Chair</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://www.its.caltech.edu/~yini/">Yi Ni</a> (California Institute of Technology)</p>
-
-
-
-<p class="wp-block-paragraph"><a href="http://english.ict.cas.cn/people/scien/bln/202303/t20230315_328241.html">Xiaoming Sun</a> (Institute of Computing Technology, Chinese Academy of Sciences)</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://faculty.bicmr.pku.edu.cn/~lxiao/">Liang Xiao</a> (Peking University)</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://its.westlake.edu.cn/info/1108/2950.htm">Yuan Yuan</a> (Westlake University)</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://sites.google.com/view/ruixiang-zhang/home">Ruixiang Zhang</a> (University of California, Berkeley)</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://www.icmat.es/people/fan-zheng/">Fan Zheng</a> (ICMAT–CSIC, Spain)</p>
-
-
-
-<p class="wp-block-paragraph"></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">18722</post-id>
 		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
 			<media:title type="html">Terry</media:title>
 		</media:content>

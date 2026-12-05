@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Wed, 02 Dec 2026 13:05:16 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 13:05:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,240 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>Why I Started OpenMath: Making Unfinished Mathematics Public</title>
+		<link>https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/</link>
+					<comments>https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Initiatives]]></category>
+		<category><![CDATA[Initiative]]></category>
+		<category><![CDATA[Progress]]></category>
+		<category><![CDATA[The future of papers]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=3883</guid>
+
+					<description><![CDATA[I started OpenMath because I believe unfinished mathematics—conjectures, partial proofs, failed approaches, and decisive obstacles—should be shared and maintained as public knowledge. AI may help sustain ambitious, long-term theory-building, but only when claims remain inspectable, revisable, and open to scrutiny.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://dongkaicheng.github.io/">Kaicheng Dong</a>, recent graduate of the <a href="https://www.algant.eu/">ALGANT Master&#8217;s Programme</a></p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph">I used ChatGPT to assist with drafting, structuring, and editing this essay based on the ideas and positions I had previously developed and published in my OpenMath manifesto. The views expressed here and the OpenMath initiative are my own.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">I recently founded <a href="https://openmath-atlas.org/" target="_blank" rel="noopener">OpenMath</a>, an initiative devoted to open mathematical research and the systematic development of mathematical theories. It is inspired in part by the Stacks Project and the structural vision of Bourbaki, but I hope to go beyond organizing established knowledge and help create new mathematics through sustained collaboration.</p>
+
+
+
+<p class="wp-block-paragraph">One of my motivations is the belief that <strong>unfinished mathematical research is itself valuable knowledge</strong>. Mathematical papers usually present completed results, but the process leading to them is often just as interesting: the formulation of conjectures, partial proofs, promising approaches, unsuccessful attempts, and the identification of fundamental obstacles. Much of this work remains private or disappears when a project is abandoned.</p>
+
+
+
+<p class="wp-block-paragraph">I would like mathematical research to be more open. An important conjecture should not remain merely an isolated question. It can become the starting point of a developing theory, in which definitions, partial results, proof strategies, and unresolved difficulties are systematically organized, preserved, and improved by others.</p>
+
+
+
+<p class="wp-block-paragraph">I am also strongly optimistic about AI in mathematics. I believe its significance extends beyond proving individual theorems or accelerating mathematical writing. AI may fundamentally change which kinds of mathematical projects are feasible. Large-scale theory building, systematic comparison of different mathematical frameworks, and long-term exploration of difficult conjectures may become much more accessible.</p>
+
+
+
+<p class="wp-block-paragraph">Of course, this makes mathematical rigor and transparency especially important. AI-generated arguments can contain serious errors. We therefore need clear distinctions between conjectures, conditional results, proposed proofs, and independently reviewed theorems. OpenMath aims to maintain explicit logical dependencies, complete arguments where available, stable references, and transparent revision histories.</p>
+
+
+
+<p class="wp-block-paragraph">There is also a broader question about mathematical culture. I do not believe mathematics should be reduced to a competition over who publishes a result first. The desire for recognition is understandable, and authorship should be respected. But mathematical discovery also depends on sharing ideas, discussing unfinished arguments, and building upon one another&#8217;s work. Contributions such as identifying an obstruction, improving a proof, or discovering a connection between theories deserve recognition.</p>
+
+
+
+<p class="wp-block-paragraph">I have begun putting these ideas into practice through several research projects:</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://openmath-atlas.org/projects/bedford-taylor/" target="_blank" rel="noopener"><strong>Non-Archimedean Bedford–Taylor Theory</strong></a><strong>:</strong> A programme to develop a systematic pluripotential theory on Berkovich spaces, including intrinsic differential operations, positive currents, capacities, and Monge–Ampère theory.</li>
+
+
+
+<li><a href="https://openmath-atlas.org/projects/strong-green/" target="_blank" rel="noopener"><strong>Beilinson–Bloch Heights and the Strong Zero-Curvature Green Conjecture</strong></a><strong>:</strong> A programme exploring non-Archimedean Green forms, height pairings, and related questions in arithmetic geometry.</li>
+
+
+
+<li><a href="https://openmath-atlas.org/projects/foundations/" target="_blank" rel="noopener"><strong>Non-Archimedean Geometry Foundations</strong></a><strong>:</strong> An evolving effort to build a systematic mathematical reference with precise definitions, complete proofs, and explicit logical dependencies.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">These projects are ongoing. Their central questions are not presented as solved, and substantial work remains to be done.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>I warmly welcome other mathematicians to participate.</strong> Anyone interested can contribute ideas, propose mathematical questions, examine arguments, identify errors, suggest references, or help develop existing projects. We also welcome proposals for entirely new projects and applications from people interested in managing individual research programmes.</p>
+
+
+
+<p class="wp-block-paragraph">Information about participation is available at <a href="https://openmath-atlas.org/contribute/" target="_blank" rel="noopener">https://openmath-atlas.org/<wbr>contribute/</a>, and our public feedback system is at <a href="https://openmath-atlas.org/feedback/" target="_blank" rel="noopener">https://openmath-atlas.org/<wbr>feedback/</a>.</p>
+
+
+
+<p class="wp-block-paragraph">I hope OpenMath can eventually become a place where mathematical theories develop openly over many years, with contributions from researchers at different institutions and career stages.</p>
+
+
+
+<p class="wp-block-paragraph">The broader question I would like to raise is: <strong>Can AI help us make mathematics not only more productive, but also more open, collaborative, and intellectually ambitious?</strong></p>
+
+
+
+<p class="wp-block-paragraph">A fuller statement of my views is available in the <a href="https://openmath-atlas.org/manifesto/" target="_blank" rel="noopener">OpenMath Manifesto</a>.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 20 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/04/why-i-started-openmath-making-unfinished-mathematics-public/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3883</post-id>	</item>
+		<item>
+		<title>What AI can do for math: a deep clean-up and a big cultural change</title>
+		<link>https://proofsandprompts.com/2026/12/04/what-ai-can-do-for-math-a-deep-clean-up-and-a-big-cultural-change/</link>
+					<comments>https://proofsandprompts.com/2026/12/04/what-ai-can-do-for-math-a-deep-clean-up-and-a-big-cultural-change/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Critique]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=3711</guid>
+
+					<description><![CDATA[I’ve been hoping for change for decades; today, it’s becoming a reality thanks to the AI revolution, whether we like it or not. I’m a female mathematician from a family of immigrants. If you stop reading my post after this sentence, you’ll be proving my point: the field of mathematics needs a cultural shift.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://geometricgreenlearning.com/">Alice Barbora Tumpach</a>, senior researcher affiliated to <a href="https://www.univ-lille.fr/en/">Lille University</a> in France, working at <a href="https://www.wpi.ac.at/">Wolfgang Pauli Institut</a> in Austria</p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph">English is not my native language. For the well-being of my readers, I used a basic LLM to correct my grammar and language expressions.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph"><strong>Resources disclosure</strong>: Beside the AI disclosure paragraph, I believe each mathematical paper should have a resources disclosure paragraph, clearly specifying which resources the author had at their disposal to carry out their work. I add it here as well. I have a permanent position, but not in the country where my family lives; I hold a temporary position and support myself through a scholarship program based on competitive selection. Currently, I do not have access to a professional AI account.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">I’ve been hoping for change for decades; today, it’s becoming a reality thanks to the AI revolution, whether we like it or not. I’m a female mathematician from a family of immigrants. If you stop reading my post after this sentence, you’ll be proving my point: the field of mathematics needs a cultural shift.</p>
+
+
+
+<p class="wp-block-paragraph">Mathematical discoveries have always been linked to access to resources. At a time when companies specializing in AI are investing millions of dollars to solve mathematical problems with a $1 million prize, no one can dispute this fact anymore. The myth of the mathematician who needs nothing more than a pen and a blank sheet of paper has now been shattered. Globally, there have always been significant disparities in access to funding, positions, and students. The blindness of the inner group (whether genuine or feigned) has perpetuated the myth that, to pursue a career in academia, a mathematician need only be brilliant. The reality is quite different.</p>
+
+
+
+<p class="wp-block-paragraph">To pursue a career in academia, a mathematician today must possess (in order of importance):</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Resources:</strong> availability in terms of time and mental energy, financial stability, access to a computer, a stable Internet connection, access to a library, now also access to performant AI models, support of a communications team responsible for improving web pages and disseminating results, administrative staff responsible for assisting with the preparation of grant applications&#8230;</li>
+
+
+
+<li><strong>Reputation:</strong> since the time needed to read and understand complex papers is much longer than the time we have to make decisions, the reputation of a researcher has increasingly played a key role in the acceptance process of papers in journals and recruiting processes. Reputation is preferably built from young age to match the myth of early-age genius, or obtained through resources by a good marketing strategy.</li>
+
+
+
+<li><strong>Network:</strong> the network allows not only to get papers accepted, but also to influence recruitments and resources allocations. It can be built using 1) resources for instance by paying collaborators trips, or by 2) reputation using the halo effect.</li>
+
+
+
+<li><strong>Good ideas:</strong> 1) , 2) and 3) can make up for the lack of good ideas. Good ideas can be stolen from 3) Network, in an unnoticed fashion using 2) reputation, or generated through an army of students or AI agents using 1) resources.</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading">The big relief&#8230;and the other side of the story</h2>
+
+
+
+<p class="wp-block-paragraph">On October 6, 2026, when OpenAI published more than 700 AI-generated math papers, I felt an immense sense of relief. Now I’ll be able to take the time to think deeply again, because the number of publications won’t matter anymore. Unlike most of my colleagues, I wasn’t surprised by the capabilities of AI models, since I had trained some of them myself in late 2025. I was already blown away a year ago when I saw an AI model solve a niche math problem that I thought only three people in the world could solve. What people forget to mention is that these incredible models not only have access to the entire body of online literature (and pay little attention to licenses, as Yiannis Sakellaridis pointed out in <a href="https://proofsandprompts.com/2026/10/21/artificial-intelligence-and-the-mathematical-community/">post 118. Paralysis</a>), but they also have access to a vast, invisible source of knowledge provided by a multitude of mathematicians (how many? Millions?), most of whom are in precarious situations, who have trained these models on original problems. These extraordinary capabilities in AI are built on the precarious circumstances and financial needs of millions of mathematicians.</p>
+
+
+
+<h2 class="wp-block-heading">What can AI do for us concretely?</h2>
+
+
+
+<p class="wp-block-paragraph">I still sincerely believe that AI can bring about positive change. I&#8217;ve listed here a number of tasks for which AI can be truly useful (this list is not ranked by importance and is not exhaustive).</p>
+
+
+
+<p class="wp-block-paragraph"><strong>a) correct our mistakes:</strong> I recommend that every mathematician apply an AI model to their own papers and post a corrected version on their website. As mentioned by Pavel Etingof and Slava Gerovitch in <a href="https://proofsandprompts.com/2026/10/21/mathematics-of-the-future/">post 117. Mathematics of the Future</a>, Journals rarely publish errata, and we are not infallible. Instead of leaving it up to each reader to do so, let’s do it ourselves (it’s better for the planet anyway to do it just once).</p>
+
+
+
+<p class="wp-block-paragraph"><strong>b) correct the literature cited:</strong> Whether unconscious or deliberate, citation biases exist. Often to the detriment of underrepresented groups (those lacking 1) resources, 2) reputation, or 3) networks), they have a significant impact on careers, motivation, and mathematical development. AI models are particularly effective at (re)discovering related articles published in other communities, translating ideas into different languages, and comparing them.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>c) detect impostors:</strong> Not only does “impostor syndrome” exist, but actual impostors have also made their way into our academic systems. They have gone unnoticed because the time required to read and understand complex results exceeds by several orders of magnitude the time we have available to make decisions, and also because we tend to be easily fascinated by results we don&#8217;t understand. Some authors have adopted the strategy of peppering their abstracts and introductions with eye-catching results that are nowhere demonstrated in the body of their papers. An LLM instruction such as “compare the results stated in the abstract and introduction of [ArXiv URL] with the results actually demonstrated in this paper” will immediately expose this strategy.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>d) assist the reviewing process:</strong> As has already been demonstrated at numerous computer science conferences, AI models—when used and trained properly—can be very effective at reviewing papers, extracting their main contributions, and identifying gaps in the proofs. They can thus be a valuable aid both to authors in the final stages before submission and to reviewers, by making their work easier. AI models can, of course, exhibit biases, but in a different way than humans do; thus, combining AI-generated evaluations with human evaluations helps mitigate both biases related to the influence of authors’ reputations and those resulting from “mathematical bubbles” created by certain effective marketing strategies. An evaluation process that combines human and AI input can prove to be more effective and fairer.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>e) reveal groups of power and their influence:</strong> Because of the importance of 1) resources, 2) reputation, and 3) networks in mathematicians’ careers, influential groups have emerged. Although they sometimes work on very similar projects, they avoid citing one another in order to protect their turf. For newcomers, this situation is a real puzzle to decipher, and it can lead to the rejection of articles without any real scientific justification, the disregard of candidates who are otherwise perfectly suited for certain positions, as well as aggressive behavior at conferences aimed at damaging the reputation of rivals.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>f) track the history of ideas:</strong> We know that many theorems are not named after their authors. Perhaps the time has come to remedy this on a large scale and trace the emergence of new ideas? This could also counterbalance the negative effect of the influential groups mentioned in point e).</p>
+
+
+
+<p class="wp-block-paragraph"><strong>g) check the fundations of our fields:</strong> A major cleanup is needed! What seemed like an impossible task a few months ago now appears achievable. Collaborative projects—particularly those involving historians of science—could help build solid knowledge frameworks that combine fairness and rigor.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>h) make our profession more collaborative and less dominated by egos:</strong> since individual achievements have always been valued more highly than collaborative projects, the scientific community is rife with egos hungry for recognition. At a time when AI models are outperforming the greatest minds of our era, the time has come to rethink our value system and refocus it on the very purpose of our profession: scientific progress and its contribution to society.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 13 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/04/what-ai-can-do-for-math-a-deep-clean-up-and-a-big-cultural-change/feed/</wfw:commentRss>
+			<slash:comments>11</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3711</post-id>	</item>
+		<item>
 		<title>AI and the Doctor of Arts</title>
 		<link>https://proofsandprompts.com/2026/12/03/ai-and-the-doctor-of-arts/</link>
 					<comments>https://proofsandprompts.com/2026/12/03/ai-and-the-doctor-of-arts/#comments</comments>
@@ -85,7 +319,7 @@ this alternative may be the Doctor of Arts.]]></description>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/03/ai-and-the-doctor-of-arts/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3705</post-id>	</item>
@@ -234,7 +468,7 @@ recommendations for navigating the present crisis.]]></description>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/03/the-second-crisis-of-mathematics/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3672</post-id>	</item>
@@ -1003,200 +1237,9 @@ recommendations for navigating the present crisis.]]></description>
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/11/29/against-formalisation/feed/</wfw:commentRss>
-			<slash:comments>37</slash:comments>
+			<slash:comments>43</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3668</post-id>	</item>
-		<item>
-		<title>The oral defense the model cannot take</title>
-		<link>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/</link>
-					<comments>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[In practice]]></category>
-		<category><![CDATA[Reactions]]></category>
-		<category><![CDATA[Evaluation]]></category>
-		<category><![CDATA[PhD students]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3383</guid>
-
-					<description><![CDATA[As AI can supply polished mathematical proofs and explanations, a doctoral student's ability to defend the reasoning matters more. Departments should preserve oral questioning, independent verification, and the freedom to challenge a beautiful-looking proof.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">Gleb Tsipursky, behavioral scientist, CEO of <a href="https://disasteravoidanceexperts.com/">Disaster Avoidance Experts</a></p>
-
-
-
-<p class="pp-in-reply-to wp-block-paragraph"><strong>In reply to</strong> <a href="https://proofsandprompts.com/2026/11/03/keeping-mathematical-conferences-human/">Keeping Mathematical Conferences Human</a> by Marco Trombetti, and <a href="https://proofsandprompts.com/2026/11/03/slow-maths/">Slow Maths</a> by Isabelle Gallagher</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">Generative AI was used to develop the argument, organize the structure, and draft the prose of this essay.</p>
-</div>
-
-
-
-<p class="wp-block-paragraph">If a mathematical result can be produced in a few minutes by an AI system, what does it mean for a young mathematician to understand it? This is becoming a practical question, not a philosophical luxury. The system may supply a proof, clarify a definition, or generate a surprisingly elegant exposition. The student may recognize the notation and follow the steps. Yet being able to read a finished proof is different from knowing which assumptions matter, where an argument might fail, or what to try when the next problem does not have the same structure.</p>
-
-
-
-<p class="wp-block-paragraph">The distinction matters to any profession that trains people through hard cases. I study the behavioral side of AI adoption rather than mathematics itself. What interests me in the debate among mathematicians is an institutional decision hiding inside a technical triumph: which parts of mathematical work should become easier, and which should still be practiced because the practice builds independent judgment?</p>
-
-
-
-<p class="wp-block-paragraph">A recent contribution to this forum, “<a href="https://proofsandprompts.com/2026/11/03/keeping-mathematical-conferences-human/">Keeping Mathematical Conferences Human</a>,” argues for talks in which questions and discussion interrupt polished exposition. “<a href="https://proofsandprompts.com/2026/11/03/slow-maths/">Slow Maths</a>” describes the value of confrontation and discovery in teaching. Those two reflections point toward the same issue. Mathematics is a social practice in which someone must be willing, and able, to ask why a claim holds. Producing a persuasive account of the claim does not guarantee that the capacity to interrogate it survives.</p>
-
-
-
-<p class="wp-block-paragraph">Consider a possible oral examination. A doctoral student presents a theorem with a proof generated or substantially assisted by AI. The examiners do not ask merely whether the student can repeat the argument. They change a hypothesis. They offer an example just outside the theorem&#8217;s stated domain. They ask the student to locate the first step that no longer works, and to distinguish a fixable gap from a broken approach. The student has to reason without treating the model as the referee.</p>
-
-
-
-<p class="wp-block-paragraph">Such an examination would not prove mastery of an entire field. It would, however, reveal something a polished paper cannot: whether the author has a live relationship to the reasoning. The important questions are often awkward ones. What did you try before this argument? Which step deserves the most suspicion? What would falsify your confidence? Why is this assumption indispensable? The point is not to catch a student using AI. It is to determine what the student has learned.</p>
-
-
-
-<p class="wp-block-paragraph">There is a danger in making this sound like a call to preserve every tedious exercise. It is not. When calculators became reliable, teaching arithmetic did not have to remain a lifelong exercise in hand computation. When high-level programming languages spread, programmers could express ideas without manually moving every byte. That shift created more valuable intellectual work, and it also created new ways to misunderstand the systems below. Mathematics is entitled to reap the same benefits of automation. The right question is which old tasks carry irreplaceable educational value.</p>
-
-
-
-<p class="wp-block-paragraph">One reason I resist broad claims about AI deskilling is that the evidence across professions is mixed. In customer support, Erik Brynjolfsson, Danielle Li, and Lindsey Raymond studied a generative AI assistant and found gains in productivity, particularly among less-experienced and lower-skilled workers. Their findings, published in the Quarterly Journal of Economics, show why we should not assume that help from a system always prevents learning: <a href="https://doi.org/10.1093/qje/qjae044">https://doi.org/10.1093/qje/qjae044</a>. The study concerns customer-service work, of course, not mathematical proofs. It does not tell us what a mathematician should master. It tells us that the effect of assistance depends on how work and learning are organized.</p>
-
-
-
-<p class="wp-block-paragraph">That lesson invites a more precise approach to AI in mathematical education. I would distinguish three stages.</p>
-
-
-
-<p class="wp-block-paragraph">First, use the model to expand contact with the subject. A student may request alternative intuitions, a counterexample to a false conjecture, or a translation between notations. This can reduce avoidable confusion and invite further exploration.</p>
-
-
-
-<p class="wp-block-paragraph">Second, create occasions in which the student must defend reasoning independently. Ask for an explanation of an unfamiliar proof step without the model. Change a condition mid-discussion. Require the student to explain why a tempting shortcut does not work. Give credit for identifying a missing assumption rather than only for presenting a neat solution.</p>
-
-
-
-<p class="wp-block-paragraph">Third, preserve social permission to challenge an elegant output, including one endorsed by a respected senior mathematician. A community that treats questioning as an inconvenience may obtain faster papers at the cost of making errors harder to find. A community that rewards well-grounded dissent teaches a skill that can outlive today&#8217;s tools.</p>
-
-
-
-<p class="wp-block-paragraph">We might call this metacompetence: the ability to know what to delegate, what one must still understand, and when to move below a convenient abstraction. The concept has no special mathematical content. It describes the human work of supervising sophisticated assistance. In mathematics, though, the demand has an unusually sharp form: a line of reasoning must hold for reasons that neither a charismatic speaker nor a fluent machine can waive.</p>
-
-
-
-<p class="wp-block-paragraph">The oral defense is one example, not a complete educational reform. It is also easy to corrupt. An institution could turn it into theatrical performance, punishing an anxious student who understands the material better than a confident one. Fair assessment would allow preparation, multiple forms of explanation, opportunities to correct an answer, and questions that genuinely test mathematical reasoning rather than social ease. The goal is to measure independent judgment, not stage an interrogation.</p>
-
-
-
-<p class="wp-block-paragraph">I am more concerned about another temptation. Once a system can produce impressive papers, universities may begin rewarding output at a pace that leaves little room for learning how such papers are made or judged. Publications, proofs and polished seminars become visible markers of achievement. The uncomfortable practices of questioning, revising and defending are slower, and therefore easier to neglect.</p>
-
-
-
-<p class="wp-block-paragraph">That is where institutional choices matter. A graduate program could ask students to maintain a record of what an AI system suggested, what the student checked independently, and which objections changed the work. A seminar chair could deliberately invite the question that feels too basic. An adviser could treat a well-explained failed approach as evidence of growing competence. A committee could ask for a live explanation of one vulnerable step rather than count another finished manuscript.</p>
-
-
-
-<p class="wp-block-paragraph">Machine assistance may transform how mathematics is done. It could also create more time for the human elements of mathematics that deserve to flourish: conjecture, dialogue, teaching, criticism, shared understanding. The gain will not arrive automatically. It will depend on whether departments preserve the conditions in which a person becomes capable of saying, with reasons, that a beautiful proof still has a problem.</p>
-
-
-
-<p class="wp-block-paragraph">Gleb Tsipursky, PhD, behavioral scientist, CEO of Disaster Avoidance Experts, and author of The Psychology of AI Adoption at Work: From Resistance to Results (Georgetown University Press, 2026). <a href="https://disasteravoidanceexperts.com/aibook">https://disasteravoidanceexperts.com/aibook</a></p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 4 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3383</post-id>	</item>
-		<item>
-		<title>Proofs, Programs, and Comprehensibility</title>
-		<link>https://proofsandprompts.com/2026/11/27/proofs-programs-and-comprehensibility/</link>
-					<comments>https://proofsandprompts.com/2026/11/27/proofs-programs-and-comprehensibility/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Fri, 27 Nov 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Reactions]]></category>
-		<category><![CDATA[Computer Science]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3386</guid>
-
-					<description><![CDATA[“Reactions to the recent release of a bolus of proofs by OpenAI have included a concern that the proofs do not provide insight. I am not a mathematician, but I did an AI PhD thesis in the 80’s exploring what it might mean to automate program understanding. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">Stan Letovsky received a PhD in AI in 1988 and has since worked on bioinformatics and AI in both academic (assistant professor, <a href="https://www.hopkinsmedicine.org/">Johns Hopkins Medical Institutes</a>, adjunct at <a href="https://www.bu.edu/">Boston University</a>) and life science industry settings.</p>
-
-
-
-<p class="wp-block-paragraph">Reactions to the recent release of a bolus of proofs by OpenAI have included a concern that the proofs do not provide insight. I am not a mathematician, but I did an AI PhD <a href="https://dl.acm.org/doi/10.5555/916088">thesis</a> in the 80’s exploring what it might mean to automate program understanding. Given the deep <a href="https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence">links</a> between proofs and programs first identified by Curry and Howard, and the increasing convergence reflected in the adoption by mathematicians of formal proof verification languages like Lean, which can be viewed as programming languages, I am hoping that there might be some insights about comprehensibility that could transfer from software to mathematics. If these thoughts are obvious, or obviously wrong, I can only apologize for the intrusion.</p>
-
-
-
-<p class="wp-block-paragraph">The question I explored in my thesis was what it means to understand a program. Part of the work aimed at understanding cognitive processes in human programmers, based on analyses of transcripts of their spoken thoughts during software maintenance tasks. Another part focused on developing a computational model of motif recognition in programs. I opted to translate target programs into lambda calculus as a starting point, and then had a rewrite rule engine “recognize” motifs defined in a library by factoring them from the program, replacing them with what were effectively subroutine calls. (This anticipated a later technology now known as automated program refactoring.) My hope was that the rewritten program would be more concise and “understandable”, because expressed in terms of known motifs. The overall process could be thought of as ‘reverse computation’, in the sense that the usual beta reduction operation performed by lambda calculus interpreters was being performed in the opposite, lambda abstraction, direction. In general, a combination of both beta reduction and lambda abstraction might be needed to recognize a motif in a program, so motif recognition could in principle involve a search through a space of equivalence-preserving program transformations to find forms in which the motif occurrences would be apparent.</p>
-
-
-
-<p class="wp-block-paragraph">Fast forward 40-odd years. Transformer-based LLMs have become powerful aids for software engineering, exceeding the hopes of those early AI efforts, using an unexpectedly powerful approach relying on neural networks. Meanwhile mathematics has embraced formal representations of proofs via languages like Lean, overcoming the formalization burden using a combination of human teamwork, shared library development, LLM assistance, and now, LLM-based proof generation. And we see pushback on this last based on the argument of the incomprehensibility of AI proofs.</p>
-
-
-
-<p class="wp-block-paragraph">A sociological aside: this pushback is an example of the repeated phenomenon of Turing-test goalpost moving. As soon as some benchmark, originally proposed as a sign of intelligence, is achieved by a program, whether chess playing, natural language translation, or theorem proving, there is an inevitable reaction that “that isn’t real intelligence”. This is not to impugn either the original benchmark setters or the goalpost movers, but simply to observe the underlying dynamic that the Turing Test is a moving target, much like the polyhedrons of Lakatos’ classic “<a href="https://en.wikipedia.org/wiki/Proofs_and_Refutations">Proofs and Refutations</a>”. It works as an intuition pump, not a finish line.</p>
-
-
-
-<p class="wp-block-paragraph">If some of the OpenAI proofs fail to provide the hoped for “insight” that was expected from a proof of some conjecture, it begs the question of why. What makes one proof insightful and another not? Could it be that in the space of equivalence-preserving proof transformations, there exist equivalent, but more “comprehensible” versions of the proof than the one that the LLM found? What would count as more comprehensible?</p>
-
-
-
-<p class="wp-block-paragraph">One obvious possible criterion of comprehensibility is proof size, relative to a shared library of definitions, lemmas, theorems and conjectures. Expressing a proof in terms of known concepts such as groups, categories, modular forms, etc., moves the amount of Lean code necessary to specify these things from the proof to the library, making them effectively free of charge from a proof size perspective. A lot of people have an initial reaction that it can’t be as simple as size, and while there may be additional criteria out there waiting to be discovered, it is hard to dispute that size matters. Moreover, other frequently proposed criteria such as elegance, simplicity, symmetry, or abstraction often translate into size reduction.</p>
-
-
-
-<p class="wp-block-paragraph">Another way to compress a proof (or program) besides library-dependent factoring is via internal deduplication, to the extent that the same “motifs” may occur repeatedly within it. Conversely, an AI may make proofs less comprehensible, and certainly larger, by failing to introduce definitions that would enable such internal deduplication. Deduplication subsumes library-dependent factoring in the sense that deduplicating a library plus a target proof may automatically remove instances of library motifs from the target, since they are duplications of library definitions. (It can also revise the library in light of the target, which may or may not be desirable.) Also, deduplication can account for how motifs arise in the first place, which a purely library-dependent approach cannot.</p>
-
-
-
-<p class="wp-block-paragraph">These ideas represent the application of <a href="https://en.wikipedia.org/wiki/Minimum_description_length">minimum description length</a> principles to mathematics. The compression perspective may illuminate not just the comprehensibility of individual proofs, but the historical, and perhaps future, evolution of mathematics as a whole. What library could most effectively compress all of known mathematics? Our current “library” – the mathematical literature – is undoubtedly influenced by accidents of history, and not explicitly optimized by any objective criterion – though the work of mathematicians over the years may have approximated some such optimization process. Could the collection of mathematical knowledge (and conjectures) be subjected to a global compression analysis that would yield more optimal definitions? The March 2026 paper “<a href="https://arxiv.org/abs/2603.20396">Compression is all you need: Modeling Mathematics</a>” by Aksenov et al develops a theory of mathematics along these lines, noting that (in one library representation they consider) “interesting” lemmas and theorems are logarithmically scarce in the space of all possible theorems, and are distinguished by their utility for compressing the search space. Interestingly, their approach extends considerations of compressibility beyond the efficient representation of known results to the compression of the search space of as yet unproven theorems. Such compression can change the computation required to prove future results, making more of the proof search space accessible.</p>
-
-
-
-<p class="wp-block-paragraph">I have been somewhat loose in this post in using terms like comprehensibility and insightfulness interchangeably, but it may be that these are worth distinguishing more clearly, and that the critique of the OpenAI proofs bears more on the latter than the former. Perhaps insight is more related to the compression of the search space of potential future results than to the library of existing ones. Aksenov et al may provide some conceptual tools to clarify this distinction.</p>
-
-
-
-<p class="wp-block-paragraph">An opportunity to clarify the meaning of compressibility and insight in mathematics may be right at hand. Experts offended by proofs or expositions in the OpenAI corpus could experiment by prompting LLMs to rewrite the proofs and/or papers while improving certain criteria or metrics. The results of such experiments could lead to standardized meta-prompts that encode quality criteria. Organizations like AHM and AGMAI could help ensure that such standards do not benefit the AI companies at the expense of the mathematical community.</p>
-
-
-
-<p class="wp-block-paragraph">In summary, as the goalposts of the mathematical Turing test move from generation of any proofs to generation of comprehensible and insightful ones, explicit theories of the latter, grounded in ideas of minimal length encoding of the totality of mathematical knowledge, may have a role to play. I realize this perspective may provide little comfort to those whose careers and lives are being disrupted by this mathematical earthquake. I hope that, as the dust settles, these changes will create opportunities for mathematics—and for mathematicians—that are not yet easy to imagine.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 1 November 2026, revised 4 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/11/27/proofs-programs-and-comprehensibility/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3386</post-id>	</item>
 	</channel>
 </rss>

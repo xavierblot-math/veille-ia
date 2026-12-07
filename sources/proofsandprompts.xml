@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
 		<title>Discovering, knowing, inhabiting: the Realm of Mathematics after the Riemann Hypothesis</title>
 		<link>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/</link>
-					<comments>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/#respond</comments>
+					<comments>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/#comments</comments>
 		
 		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
 		<pubDate>Sun, 06 Dec 2026 15:00:00 +0000</pubDate>
@@ -109,7 +109,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4041</post-id>	</item>
@@ -583,7 +583,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/05/loss-of-openness-of-culture-in-mathematics/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3880</post-id>	</item>

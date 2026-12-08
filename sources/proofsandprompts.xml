@@ -28,6 +28,215 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>Two comments on understanding</title>
+		<link>https://proofsandprompts.com/2026/12/07/two-comments-on-understanding/</link>
+					<comments>https://proofsandprompts.com/2026/12/07/two-comments-on-understanding/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4027</guid>
+
+					<description><![CDATA[Currently, there is much talk of mathematical understanding, but what
+do we mean by it, and why should we emphasize its human character?
+Moreover, do reasoning models possess anything analogous to
+understanding? Here are some comments on these questions and more.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">A postdoc</p>
+
+
+
+<h2 class="wp-block-heading">Knowledge vs understanding</h2>
+
+
+
+<p class="wp-block-paragraph">Lately it has been stressed that mathematics is really about &#8220;mathematical understanding&#8221;. This sounds nice and I tend to agree, but it still seems somewhat incomplete and vague. Why not just say that what we want is &#8220;knowledge of mathematics&#8221;? Would you, for example, say that physics strives for &#8220;physical understanding&#8221; instead of &#8220;knowledge of the physical world&#8221;?</p>
+
+
+
+<p class="wp-block-paragraph">Let us use the classical definition of knowledge that one would hopefully encounter in some undergraduate course in philosophy.</p>
+
+
+
+<p class="wp-block-paragraph">First, note that knowing the meaning of a statement P and knowing P are clearly different things. Knowing a statement P means (to a first approximation) that</p>
+
+
+
+<ol class="wp-block-list">
+<li>P is true.</li>
+
+
+
+<li>One believes P.</li>
+
+
+
+<li>One has good grounds for believing P, or a justification for P.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The awareness of the existence of a Lean proof of P is not enough for knowing P. The existence gives us 1 and 2. Why not 3?</p>
+
+
+
+<p class="wp-block-paragraph">In the case of a mathematical statement P, I think we can safely say that 3 should be taken as &#8220;possessing an understanding of the proof&#8221;. And we could argue that being aware of a proof which is somewhere out there is not enough. Different statements P should have different justifications, so we need to be aware of a specific justification. We need to understand the proof.</p>
+
+
+
+<p class="wp-block-paragraph">Notice that this has the common-sense consequence that, if it happens that Lean accepts a proof of P, but no one has a justification of P yet, then we have not yet increased our knowledge in any substantive way. What we lack is the coveted understanding, since knowledge in this sense typically goes beyond the mere understanding of the meaning of the statement plus recognition of its truth.</p>
+
+
+
+<p class="wp-block-paragraph">Formulating the goal of mathematics as producing &#8220;mathematical knowledge&#8221; seems almost trivially uncontroversial. And one wonders why such a thing, or talk of the more specific notion of &#8220;understanding&#8221;, needs to be emphasized or even mentioned.</p>
+
+
+
+<p class="wp-block-paragraph">One answer lies in the somewhat perverse cultural incentives of academia, which are pointed out in <a href="https://proofsandprompts.com/2026/11/11/on-the-great-hypocrisy-behind-human-understanding/">this rather cynical post</a>. Anyway, maybe it would make more sense to speak of knowledge instead of merely speaking of the understanding it implies.</p>
+
+
+
+<h2 class="wp-block-heading">Human understanding, or being lazy and dumb</h2>
+
+
+
+<p class="wp-block-paragraph">Why emphasize &#8220;human understanding&#8221;?</p>
+
+
+
+<p class="wp-block-paragraph">Why is the &#8220;human&#8221; part of understanding central? Is there an analogue of understanding in LLMs? Can we say that an LLM understands or has knowledge? Or are we drastically anthropomorphizing LLMs when we speak in this way? If we cannot speak of LLMs as knowing something or having knowledge, then can we meaningfully say that an LLM is doing mathematics, rather than manipulating symbols or structures, like a calculator or a compiler?</p>
+
+
+
+<p class="wp-block-paragraph">At first glance, it now seems that LLMs are able to understand mathematics. One easily concludes that &#8220;Hey, they can prove the Riemann hypothesis – what else do you need? They are not stochastic parrots!&#8221; But let us argue for a contrarian position anyway.</p>
+
+
+
+<p class="wp-block-paragraph">Even before LLMs, we could easily imagine a process that yields true mathematical theorems which nobody has any idea how to prove, by letting a computer start with the Peano axioms and combine rules of deduction in a semi-random manner for days, thereby producing some random provable statement. The current reasoning models differ, of course, from this in the minor detail that they are able to find a counterexample to the Navier-Stokes problem and solve the Kakeya conjecture in any dimension, etc. In other words, they can prove specific statements. But it is not clear whether this process involves any easily identifiable analogue of &#8220;understanding&#8221; or &#8220;knowledge&#8221; on the part of the LLM, even though the output correlates with our understanding and can give us knowledge.</p>
+
+
+
+<p class="wp-block-paragraph">An interesting feature of &#8220;human understanding&#8221; seems to be the principle that things should not be too hard. We are lazy and dumb. Many of us cannot do more than a few pages of computations without starting to groan and err.</p>
+
+
+
+<p class="wp-block-paragraph">Would an LLM, for example, be incentivized to invent or prefer Arabic numerals over Roman ones, to take an elementary example? If it has superhuman computational abilities, could it not perform the computations just as easily using Roman numerals?</p>
+
+
+
+<p class="wp-block-paragraph">Or would an LLM be happy to speak of fluxions (i.e. Newton&#8217;s famous ghosts of departed quantities) and do calculus using Euclid&#8217;s <em>Elements</em>, as is done in the <em>Principia Mathematica</em>, without feeling any need to speak of these things in a more coherent manner, and thus miss out on a clearer formulation of differential calculus? It should be safe to say that we do not know!</p>
+
+
+
+<p class="wp-block-paragraph">It certainly is possible that reasoning models can already, or will be able to, do this independently thanks to some emergent phenomena. But as their capabilities become superhuman, it seems possible that they might dispense with constructions and concepts that humans value and require, because they have no need for them and brute force is enough.</p>
+
+
+
+<p class="wp-block-paragraph">For humans, however, a proof can simply be too long or too deductively complex to be of any direct value, and thus simplicity and abstraction matter.</p>
+
+
+
+<p class="wp-block-paragraph">So our understanding and the concepts and constructions it requires are determined by our constraints. And simplicity, clarity and usefulness should be valued more highly when evaluating mathematics. Can reasoning models provide this without matching our cognitive constraints?</p>
+
+
+
+<p class="wp-block-paragraph">What consequences would it have if reasoning models lacked any internal notion of understanding, or if that notion did not match human requirements? One possible answer is that mathematics becomes more like biology, in the sense that we are confronted with the marvelous creations and constructions of a blind watchmaker. These need to be understood and analyzed, and this requires the continuing development of mathematics at the human level.</p>
+
+
+
+<p class="wp-block-paragraph">Also, on a more mundane level, could a lack of awareness or understanding in LLM output help us pin down more precisely what we mean by &#8220;slop&#8221; in the context of mathematical proof? Unnecessarily convoluted deductions, a failure to use a suitable degree of abstraction, or misplaced precision? Is this a sign of a lack of human understanding, of a lack of any form of understanding, or of something else?</p>
+
+
+
+<p class="wp-block-paragraph">Maybe reasoning models are on their way to AGI (whatever that means), but this is far from clear at this point, even if they appear superhuman in many respects.</p>
+
+
+
+<p class="wp-block-paragraph">Time will tell.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 24 October 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/07/two-comments-on-understanding/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4027</post-id>	</item>
+		<item>
+		<title>On the OpenAI retractions</title>
+		<link>https://proofsandprompts.com/2026/12/07/on-the-openai-retractions/</link>
+					<comments>https://proofsandprompts.com/2026/12/07/on-the-openai-retractions/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Reactions]]></category>
+		<category><![CDATA[AI companies]]></category>
+		<category><![CDATA[Authorship]]></category>
+		<category><![CDATA[Critique]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4059</guid>
+
+					<description><![CDATA[OpenAI released 722 mathematical documents on October 6, three of which were withdrawn on the following day. All three claimed proofs of cases of the Hodge conjecture via the same approach, using homological mirror symmetry; and all three proofs broke down in exactly the same rather basic way.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://lekili.freemath.xyz">Yankı Lekili</a> and <a href="https://sites.google.com/view/nick-sheridan">Nick Sheridan</a>, Professors at Imperial College London and University of Edinburgh</p>
+
+
+
+<p class="wp-block-paragraph">OpenAI released 722 mathematical documents on <a href="https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers">October 6</a>, three of which were withdrawn on the following day. All three claimed proofs of cases of the Hodge conjecture via the same approach, using homological mirror symmetry; and all three proofs broke down in exactly the same rather basic way. We&#8217;ve written a <a href="https://arxiv.org/pdf/2610.30976">note</a> explaining the strategy of proof, the nature of the error, and why it can&#8217;t be repaired. In our opinion, this episode supports the view that the OpenAI documents should be treated more like experimental data, rather than analogous to mathematics authored and built by mathematicians. In particular, the absence of an author of the documents is fundamental.</p>
+
+
+
+<p class="wp-block-paragraph">Briefly, the nature of the error was as follows. They claimed that they could arrange that all self-intersection points of a Lagrangian were negative. They cited a result of Ekholm-Eliashberg-Murphy-Smith which says that one can arrange that there is one positive self-intersection point, and all other self-intersection points are of the same sign; but they used the opposite convention for positive/negative, so erroneously concluded that they could arrange for all self-intersection points to be negative. The one positive self-intersection point destroys their argument, for well-understood reasons. Moreover, we and others already suspected that the arguments couldn&#8217;t be correct before they were withdrawn, and before we had understood the precise nature of the error: they seemed to prove something too strong, going against some fundamental heuristics in symplectic topology.</p>
+
+
+
+<p class="wp-block-paragraph">In our opinion, if a mathematician had assumed authorship of these documents, their credibility would be seriously damaged. The documents made big claims &#8211; proofs of new cases of the Hodge conjecture &#8211; yet the argument looked immediately suspicious to experts, and then the proof fell down in a basic way, three times. Making such an error once would be enough to damage a mathematician&#8217;s reputation, and it is hard to imagine such an error propagating to two more papers by the same author with equally big claims.</p>
+
+
+
+<p class="wp-block-paragraph">It would also be counted against a hypothetical author that when they withdrew the papers, they did not attempt an analysis of the error such as the one that we undertook, to help the field understand its nature, and what one could reasonably hope to salvage. They identified a logical gap (calling it a &#8220;sign error&#8221;) and left it at that.<sup data-fn="b3f1c7a2-5d4e-5a86-9c1b-7e2f4a8d6c03" class="fn"><a href="#b3f1c7a2-5d4e-5a86-9c1b-7e2f4a8d6c03" id="b3f1c7a2-5d4e-5a86-9c1b-7e2f4a8d6c03-link">1</a></sup> It is also worth noting that if these documents were submitted to a reputable journal, the quality of writing would cause the editors to send them back to the author for improvement before sending to a referee.</p>
+
+
+
+<p class="wp-block-paragraph">It is notable that the three documents reproduce versions of the same lengthy argument, adapted to their respective settings (and with the same error), rather than writing one result with an appropriate level of generality, which could then be cited in the others. This is how a mathematician would have done it, for various reasons &#8211; firstly, because this is how one builds a coherent mathematical literature embodying understanding of mathematics, as opposed to a series of isolated solutions to problems; and secondly, because it is easier to understand what the argument is doing if it is set in the appropriate level of generality, hence more robust.</p>
+
+
+
+<p class="wp-block-paragraph">Setting the result in its appropriate level of generality would have made it clear how generally the argument worked (essentially implying that any homology class represented by a Lagrangian immersion is represented by an unobstructed one), which would have made it easier to notice how implausible it looked. Indeed, if you ask the free version of ChatGPT if such a general result is plausible, it says it would be &#8220;cautious&#8221;, and draws attention to relevant statements in the literature which suggest its implausibility. The AI&#8217;s failure to notice that the arguments proved something implausible was a failure of self-scepticism or curiosity (both about its own output, and the work of Ekholm et. al. which it cited as a black box).</p>
+
+
+
+<p class="wp-block-paragraph">Because they lack an author, the OpenAI documents seem fundamentally different to what mathematicians have hitherto called &#8220;preprints&#8221; or &#8220;papers&#8221; (which is why we refer to them as &#8220;documents&#8221;). If they are to be regarded as equivalent to mathematics produced by an author, then that author&#8217;s credibility should be regarded as seriously damaged. To us it seems more reasonable to think of AI, in its current state of development, as an experimental tool, and the OpenAI documents as experimental data to be analysed by mathematicians.</p>
+
+
+
+<p class="wp-block-paragraph">Like any tool, its performance depends on the way it is used &#8211; the AI could surely have found these errors before releasing the documents, and is presumably also capable of placing its results in an appropriate level of generality, perhaps even of organizing the literature it produces coherently, if prompted appropriately. In this case, the way in which it was prompted did not lead to outputs with these characteristics, and this contributed to their failure.</p>
+
+
+<ol class="wp-block-footnotes"><li id="b3f1c7a2-5d4e-5a86-9c1b-7e2f4a8d6c03">It appears likely that the gap was first reported to OpenAI by <a href="https://substack.com/@goodluckhavefun04/note/p-219309935?utm_source=notes-share-action&amp;utm_medium=web">Nathan Humphrey</a>, who has no formal mathematical training and found it using AI &#8211; although OpenAI have not acknowledged this or even replied to him. <a href="#b3f1c7a2-5d4e-5a86-9c1b-7e2f4a8d6c03-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 24 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/07/on-the-openai-retractions/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4059</post-id>	</item>
+		<item>
 		<title>Discovering, knowing, inhabiting: the Realm of Mathematics after the Riemann Hypothesis</title>
 		<link>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/</link>
 					<comments>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/#comments</comments>
@@ -109,7 +318,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4041</post-id>	</item>
@@ -583,7 +792,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/05/loss-of-openness-of-culture-in-mathematics/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3880</post-id>	</item>
@@ -817,7 +1026,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/04/what-ai-can-do-for-math-a-deep-clean-up-and-a-big-cultural-change/feed/</wfw:commentRss>
-			<slash:comments>22</slash:comments>
+			<slash:comments>24</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3711</post-id>	</item>
@@ -1032,285 +1241,5 @@ recommendations for navigating the present crisis.]]></description>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3672</post-id>	</item>
-		<item>
-		<title>Riemann’s hypothesis and AI, an open letter to society</title>
-		<link>https://proofsandprompts.com/2026/12/02/riemanns-hypothesis-and-ai-an-open-letter-to-society/</link>
-					<comments>https://proofsandprompts.com/2026/12/02/riemanns-hypothesis-and-ai-an-open-letter-to-society/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Initiatives]]></category>
-		<category><![CDATA[Grants]]></category>
-		<category><![CDATA[Open letter]]></category>
-		<category><![CDATA[Society]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4082</guid>
-
-					<description><![CDATA[“On 20 November, Dr. Levent Alpöge, a researcher at Anthropic, announced that he had proved (an even more general version of) the Riemann Hypothesis, arguably the most famous mathematical problem of our time. The proposed proof consists of more than 150,000 files of Lean code, produced with extensive and decisive use of #Claude. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://sites.google.com/view/giovannibrigati/home/">Giovanni Brigati</a>, Associate Professor at <a href="http://www.uha.fr">Université de Haute-Alsace</a></p>
-
-
-
-<p class="wp-block-paragraph">Dear all,</p>
-
-
-
-<p class="wp-block-paragraph">On 20 November, Dr. Levent Alpöge, a researcher at Anthropic, announced that he had proved (an even more general version of) the Riemann Hypothesis, arguably the most famous mathematical problem of our time. The proposed proof consists of more than 150,000 files of Lean code, produced with extensive and decisive use of #Claude.<br>Assuming there are no errors in the formalization or in the compilation, this is a historic moment. On the other hand, it will take an enormous amount of time for the scientific community to understand and absorb something of this magnitude.</p>
-
-
-
-<p class="wp-block-paragraph">This is not the first major result to come with an &#8220;artificial&#8221; proof. OpenAI, too, has published hundreds of papers (of varying correctness) in recent months, settling entire areas of mathematics.</p>
-
-
-
-<p class="wp-block-paragraph">The message is this: proving a theorem, from a textbook exercise to a conjecture of legendary stature, is no longer a human prerogative, nor is it a scarce resource. With a commercial AI model, one can produce a research paper that, until last year, would have deserved publication.</p>
-
-
-
-<p class="wp-block-paragraph">This is a scientific revolution that will reach far beyond mathematics. It will touch every human intellectual activity.</p>
-
-
-
-<p class="wp-block-paragraph">Within our community, every paradigm is in question: publication, research, teaching, our very raison d&#8217;être. Some colleagues are &#8220;paralysed&#8221;; others are founding clubs for purely human mathematics; still others are turning out new papers (more or less AI-assisted) every few weeks. Some argue that mathematics is about understanding, not about producing results. There is no answer yet. What we need is time, and funding for further research and understanding.</p>
-
-
-
-<p class="wp-block-paragraph">I am writing to ask for time, and to put in a word for science and for the public funding it requires, so that it may remain free, independent and a shared heritage.</p>
-
-
-
-<p class="wp-block-paragraph">Any hasty response to this crisis would risk turning it into a disaster. The mathematics on which AI and the entire tech industry are built is far simpler than the results AI itself now proves. The first ideas that eventually gave rise to computers, satellites and generative models were sketches two hundred years ago, and little more than curiosities a century ago. All AI models (which are private, but that is another matter) are heavily and critically trained on centuries of shared scientific contributions, useful and useless alike.</p>
-
-
-
-<p class="wp-block-paragraph">So give us a chance to come to terms with this revolution and to reorganise our science.<br>Support us, and keep funding our discoveries, and with them university positions for our students and for our colleagues on precarious contracts.</p>
-
-
-
-<p class="wp-block-paragraph">We may have a new opportunity to place ourselves at the service of the future. The challenges, theoretical and practical, are certainly not lacking.</p>
-
-
-
-<p class="wp-block-paragraph">Sincerely and forever yours,</p>
-
-
-
-<p class="wp-block-paragraph">Giovanni Brigati</p>
-
-
-
-<p class="wp-block-paragraph">It was originally written in Italian with no use of AI, and translated automatically to English for the sake of this submission.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 25 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/02/riemanns-hypothesis-and-ai-an-open-letter-to-society/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4082</post-id>	</item>
-		<item>
-		<title>Let us not become strangers to Mathematics</title>
-		<link>https://proofsandprompts.com/2026/12/02/let-us-not-become-strangers-to-mathematics/</link>
-					<comments>https://proofsandprompts.com/2026/12/02/let-us-not-become-strangers-to-mathematics/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Community]]></category>
-		<category><![CDATA[Discovery]]></category>
-		<category><![CDATA[Exposition]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3524</guid>
-
-					<description><![CDATA[AI may give us more mathematics while weakening the incentives to understand it. Drawing on my own experience of discovery and AI-assisted research, I argue that we must act now to preserve collective human understanding and give the next generation reasons to keep thinking.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://sites.google.com/view/arpan--sadhukhan">Arpan Sadhukhan</a>, National Postdoctoral Fellow (ANRF) at <a href="https://www.iitdh.ac.in/department-mathematics">Indian Institute of Technology Dharwad</a></p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">This essay draws on the author’s personal experiences and reflections. ChatGPT was used to assist with organizing the ideas, drafting, and refining the text.</p>
-</div>
-
-<p class="wp-block-paragraph"><em>Mathematics is the language of the universe. If we need a translator at every step, do we ever truly hear what it says?</em></p>
-
-
-
-<p class="wp-block-paragraph">I asked a version of this question on my homepage last July. It has become harder for me to set aside. I am excited by the mathematics that AI may bring within our reach. I am also afraid of a future in which brilliant results accumulate while fewer people have the motivation, opportunity, or ability to understand them.</p>
-
-
-
-<p class="wp-block-paragraph">I have always approached mathematics as a form of enjoyment. In spirit, I think of myself as a recreational mathematician: I follow whatever I find beautiful and challenging. I can enjoy discovering an idea for myself even when it is already known. But there is an additional happiness when the idea appears to be absent from the literature. It is a lovely feeling to think that something I have found might add, however modestly, to what we know.</p>
-
-
-
-<p class="wp-block-paragraph">I have used substantial AI assistance in few of my own papers, and I can feel the difference in the experience. The happiness has been far less than after struggling with a problem for months, or suddenly finding a beautiful idea myself. I can appreciate what the assistance makes possible and still miss something important about the journey. A finished paper does not tell the whole story of what it felt like to arrive there.</p>
-
-
-
-<p class="wp-block-paragraph">That difference troubles me, even though competition has never been my main reason for doing mathematics. It also makes me worry about something larger than my own enjoyment. If the reasons people have for entering mathematics begin to weaken, who will acquire the understanding needed to sustain it? Until we reach some imagined future in which humanity is happy and safe and everything is “sorted out”, I believe we must preserve and deepen our collective understanding. We need to create incentives for that work now.</p>
-
-
-
-<h2 class="wp-block-heading">Will the Next Generation Still Choose Mathematics?</h2>
-
-
-
-<p class="wp-block-paragraph">I have seen mathematicians around me whose ambitions are strongly connected to recognition, career progress, and making an original contribution. Those ambitions can coexist with a love of mathematical beauty, and they can sustain years of effort that lead to substantial advances. I would be concerned if those people lost their motivation. Telling them simply to enjoy learning seems an inadequate response to what they may be losing.</p>
-
-
-
-<p class="wp-block-paragraph">There have always been much stronger mathematicians. I can easily picture a brilliant mathematician solving the problems I struggle with should they choose to tackle them. But their time is limited. Even the strongest mathematicians cannot pursue every interesting question. That has left room for others to find a small piece of mathematics to contribute. Widely accessible AI could change the availability of that exceptional problem-solving ability.</p>
-
-
-
-<p class="wp-block-paragraph">AI need not solve every problem for this to matter. It could raise the difficulty of finding research in which a person’s own contribution remains substantial and identifiable. AI can make advanced mathematics easier to access while making it harder to find a problem where our own ideas add something new. These changes can happen together, even if the most demanding conceptual breakthroughs may remain beyond the models.</p>
-
-
-
-<p class="wp-block-paragraph">Mathematics already asks a great deal of someone beginning to learn it seriously. What do we say to a young person facing years of difficult study, when both the chance to make an original contribution and the prospect of a stable career seem increasingly uncertain? Some may feel liberated by AI and aim higher. Others may wonder whether to begin at all. I do not know how many will feel either way. I worry that young people may start to turn away from mathematics before we give them new reasons to pursue it.</p>
-
-
-
-<h2 class="wp-block-heading">When Proofs Outpace Understanding</h2>
-
-
-
-<p class="wp-block-paragraph">Suppose accessible systems eventually produce work comparable to papers we now associate with journals such as the <em>Annals of Mathematics</em>. A high school student might obtain such a paper while understanding almost none of it. The result could be valuable, while the publication revealed little about the student’s mathematical abilities. Producing a paper and developing the understanding behind it could become increasingly separate achievements.</p>
-
-
-
-<p class="wp-block-paragraph">Review would face similar pressures. Who would have the expertise, time, and incentive to examine a much larger supply of demanding work? AI may take on more of the reviewing and explaining, while systems such as Lean check formal arguments.</p>
-
-
-
-<p class="wp-block-paragraph">Even if much of this process becomes automated, a question remains: who among us will understand the mathematics? Our collective understanding lives in people who can follow arguments, see connections, explain difficult ideas, and teach others to do the same. It has to be renewed from one generation to the next.</p>
-
-
-
-<p class="wp-block-paragraph">If too few people continue to acquire deep expertise while the mathematical literature keeps expanding, some areas could lose the communities needed to read, question, teach, and develop their ideas. The papers might remain readily available while the human understanding behind them becomes harder to sustain. This is the possibility I find most disturbing.</p>
-
-
-
-<p class="wp-block-paragraph">We should begin changing the incentives before such a loss becomes obvious. Understanding takes time to acquire, and it needs people to pass it on. Rebuilding a weakened community of teachers and researchers would be much harder than supporting it while it is still strong. We cannot safely assume that enough people will always choose to undertake this work.</p>
-
-
-
-<h2 class="wp-block-heading">Until Everything is “Sorted Out”</h2>
-
-
-
-<p class="wp-block-paragraph">Why insist on human understanding if AI can supply the ideas and perhaps their applications as well? For me, the answer begins with the world we still inhabit. People are far from universally happy and safe. We face unresolved problems and situations we do not yet know how to handle. As long as that remains true, I want us to keep developing our collective capacity to understand and respond. Mathematics has an important place in that effort.</p>
-
-
-
-<p class="wp-block-paragraph">When brilliant ideas become available, we should try to absorb them. We cannot know in advance every way in which an argument, an unexpected connection, or a different way of seeing a problem might become useful. I do not expect every theorem to have a practical application. But I do want to leave room for the unusual ways in which people turn understanding into something new.</p>
-
-
-
-<p class="wp-block-paragraph">There is also the possibility that powerful AI becomes a source of danger, through misuse or behaviour that works against human interests. In a crisis involving these systems, we would need people capable of reasoning independently about what was happening. Mathematical understanding would be part of the scientific and practical competence needed for that response. I would feel less secure in a world where people had allowed those abilities to fade because the systems usually supplied the answers.</p>
-
-
-
-<p class="wp-block-paragraph">I think of this as a need to strengthen “offline” knowledge alongside “online” knowledge. By offline knowledge, I mean the understanding collectively held by human beings: what we can explain, question, and work with ourselves. By online knowledge, I mean the knowledge and capabilities available through AI and digital systems. A book, a screen, or an AI conversation can all help build the former. What matters is that the understanding becomes ours too.</p>
-
-
-
-<p class="wp-block-paragraph">No individual can hold all of mathematics in their head. The aim is a community in which different people understand different parts and can learn from one another. As the knowledge available through machines grows, we should work deliberately to sustain and enlarge that human community.</p>
-
-
-
-<h2 class="wp-block-heading">A Mathematical Life Worth Pursuing</h2>
-
-
-
-<p class="wp-block-paragraph">This is why I feel an urgency to change what mathematics rewards. We should give much greater professional credit to people who simplify difficult proofs, unify apparently unrelated ideas, and make important mathematics accessible. A clearer argument can save effort for generations of learners. A unifying account can let people enter subjects that previously seemed disconnected or out of reach. These contributions help preserve understanding while making its future growth more manageable.</p>
-
-
-
-<p class="wp-block-paragraph">The recognition must be substantial enough to shape careers, funding, and the time people can devote to this work. A young mathematician should be able to imagine a respected future in helping others understand important ideas. We need to make that future credible while people are deciding whether to enter the subject, rather than after we discover that too few have stayed.</p>
-
-
-
-<p class="wp-block-paragraph">I would welcome such work, with or without AI assistance. AI may itself excel at explanation and unification; what matters is that these advances deepen our collective understanding rather than merely expand the knowledge available through machines.</p>
-
-
-
-<p class="wp-block-paragraph">For many, including me, changing what the community rewards would not fully replace the satisfaction of discovering something genuinely new. However, it may help create a culture in which deep understanding, simplification, and the communication of ideas are themselves meaningful and rewarding pursuits. People must know that their thinking matters, that their work is useful, and that a mathematical life remains worth pursuing.</p>
-
-
-
-<h2 class="wp-block-heading">Keeping the Experience of Discovery Alive</h2>
-
-
-
-<p class="wp-block-paragraph">We also need to protect the experiences through which young people gain confidence in their own creativity. A balance between AI-assisted learning and independent exploration may be essential, but finding this balance will require continued guidance and careful evaluation by experienced mathematicians.</p>
-
-
-
-<p class="wp-block-paragraph">They should have time to choose a problem, make a conjecture, try an argument, get stuck, and find a way forward before receiving a solution. A thought can give a student the experience of discovery even when it is already in the literature. That experience matters, although it does not fully replace the hope of eventually contributing something new to the community.</p>
-
-
-
-<p class="wp-block-paragraph">AI can help the same student explore examples, compare approaches, or reach ideas that would otherwise remain inaccessible. Afterwards, I would want them to explain the central argument in their own words, examine its assumptions, or attempt a related question independently. The important question is whether the assistance has increased their own ability to think.</p>
-
-
-
-<p class="wp-block-paragraph">I would be sad to see a generation learn that every difficult moment is a signal to hand its thinking over to a machine. I would be glad to see young people use AI to become more curious, more capable, and more willing to attempt something unfamiliar. Education should give them room to experience both the help and the struggle.</p>
-
-
-
-<p class="wp-block-paragraph">I believe we now have a collective responsibility to focus a &#8220;little more&#8221; on the development of the younger generations. We should create more opportunities for mathematical discussion, exploration and collective problem-solving, and give greater weight to exposition and the reasoning behind a result. We must help students develop the capacity for sustained thought without routinely outsourcing the intellectual struggle to technology.</p>
-
-
-
-<p class="wp-block-paragraph">One experience particularly worth preserving for graduate students is living with a difficult problem for months. Students must learn to make judgments that a finished proof largely conceals: which ideas deserve pursuit, what an example reveals, why an approach fails, and whether to change the argument or the conjecture itself. Even when the problem remains unsolved, this process can develop the mathematical maturity needed to understand difficult theories: having encountered the obstacles themselves, students can better appreciate why particular definitions and techniques are needed. Coursework and reading are indispensable and can themselves involve deep investigation, but simply increasing their volume does not necessarily ensure that students practice these decisions. Preserving it is central to training mathematicians who can understand, question and extend mathematics independently. Students need opportunities to decide what to try when nobody has supplied the next step. Departments and mentors need to find their way so that the graduate students do not miss this experience. I strongly believe that this maturity will remain indispensable as AI’s role in mathematics grows</p>
-
-
-
-<h2 class="wp-block-heading">Final few words&#8230;</h2>
-
-
-
-<p class="wp-block-paragraph">In these uncertain times, we can hardly predict what mathematics will look like even a few years from now, or where, if anywhere, human creativity will continue to have an edge over AI. We may disagree about AI’s capabilities and about whether or how to use it. But the present risk to our community is real, it does not depend on AI mastering every field: even uneven advances can weaken the incentives that attract people to mathematics and sustain their commitment. We should unite around preserving and deepening collective human understanding, despite these disagreements. Until the world is truly “sorted out,” we owe one another that effort.</p>
-
-
-
-<p class="wp-block-paragraph">I want the next generation to inherit the pleasure of a beautiful thought, the confidence to question an answer, and the possibility of contributing ideas of their own. We need to give people reasons to keep that understanding alive. We cannot wait.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Remark on related discussions.</strong> In this essay I do not claim to say anything entirely new; these are simply my own thoughts, shaped by my experiences, on concerns that many others share. Some common concerns also appear on earlier essays in <em>Proofs and Prompts</em>. An <a href="https://proofsandprompts.com/2026/10/20/who-will-become-the-new-mathematicians-of-math-2-0/">anonymous PhD student</a> emphasizes the importance of independent struggle and discovery for developing mathematical judgment and sustaining motivation. <a href="https://proofsandprompts.com/2026/10/30/lets-stop-writing-papers/">Morris</a> calls for greater recognition of exposition and other work that advances human understanding. <a href="https://proofsandprompts.com/2026/10/24/ai-and-mathematics-public-good-credit-and-education/">Juhász</a> likewise stresses the need to preserve human mathematical expertise and agency, and argues for limiting AI use during learning to support students&#8217; independent thinking.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Acknowledgements.</strong> I would like to thank Annapurna Banik, Mark de Berg, Sagnik Sen, Sandeep R. B., Amlan K Barua, Jishnu Bose, Suman Chakraborty, Manish Pandey, Shivesh Roy, Rounak Ray, and my colleagues at IIT Dharwad for the many insightful discussions that have influenced my thoughts and perspectives on the issues discussed in this essay.</p>
-
-
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 5 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/02/let-us-not-become-strangers-to-mathematics/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3524</post-id>	</item>
 	</channel>
 </rss>

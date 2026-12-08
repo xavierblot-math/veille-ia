@@ -6,7 +6,31 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:43:05 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:42:47 +0000</lastBuildDate>
+<item>
+<title>Digest — 8 December 2026 (2 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-08</link>
+<guid isPermaLink="false">veille-ia-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from Xena (Buzzard), Gowers, Tao's blog or Tao on Mastodon.</em></p>
+<h3>Proofs and Prompts (an anonymous postdoc) — <a href="https://proofsandprompts.com/2026/12/07/two-comments-on-understanding/">Two comments on understanding</a></h3>
+<ul>
+<li>Suggests replacing the slogan "mathematics is about understanding" with the classical philosophical notion of knowledge (true, believed, justified): merely knowing that a Lean proof exists supplies truth and belief but not justification, which for a theorem means grasping a specific proof.</li>
+<li>Consequence: a statement certified by Lean but understood by nobody does not yet add substantive mathematical knowledge.</li>
+<li>Second part takes a contrarian line on LLMs: their outputs correlate with human understanding, but it is unclear whether anything like understanding happens inside them.</li>
+<li>Human concepts (Arabic numerals, a clean calculus instead of fluxions) arise because we are "lazy and dumb"; a superhuman prover might do without them and use brute force instead. Mathematics could then look like biology, with humans analysing the output of a "blind watchmaker". The author also proposes this as a way to pin down what proof "slop" means.</li>
+</ul>
+<h3>Proofs and Prompts (Yankı Lekili &amp; Nick Sheridan) — <a href="https://proofsandprompts.com/2026/12/07/on-the-openai-retractions/">On the OpenAI retractions</a></h3>
+<ul>
+<li>Looks back at three of the 722 OpenAI documents released on 6 October, withdrawn a day later, which claimed new cases of the Hodge conjecture via homological mirror symmetry. The authors have written a note on the strategy, the error and why it cannot be repaired.</li>
+<li>The error: the documents cite Ekholm–Eliashberg–Murphy–Smith (one positive self-intersection point, all others of one sign) but swap the sign convention, and so wrongly conclude that a Lagrangian immersion can have all self-intersections negative. The one remaining positive point kills the argument.</li>
+<li>Experts were already suspicious before the withdrawal: in effect, the argument would show that any homology class represented by a Lagrangian immersion is represented by an unobstructed one, which goes against basic heuristics in symplectic topology. Stating the result at its natural level of generality would have exposed this, but the documents instead repeated one long argument three times.</li>
+<li>Their thesis: documents with no author are not preprints. A human author would have lost credibility, so these should be treated as experimental data for mathematicians to analyse. The gap seems to have been found first, with AI help, by Nathan Humphrey, a non-mathematician whom OpenAI has not acknowledged.</li>
+<li>👉 Right at the heart of your field (mirror symmetry, Lagrangian Floer theory, Hodge). A precise expert dissection of an AI failure, and the linked note is worth reading in full.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 7 December 2026 (2 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-07</link>
@@ -822,28 +846,6 @@
 <li>A personal essay (University of Kashmir) recasting Camus' Sisyphus: mathematicians once formed a village whose stones stayed up; AI is a "sorcerer" (a golem we built) lifting ever-heavier stones.</li>
 <li>Past shocks (Gödel, the four-colour proof, the classification of finite simple groups) kept understanding with humans; the worry now, following Thurston, is whether anyone will be able to say why a theorem is true.</li>
 <li>He questions the usual reassurances (humans will choose the questions; maths as a hobby like chess) and names the new threat as superfluity rather than futility, ending on an honest "not proven".</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 8 November 2026 (2 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-08</link>
-<guid isPermaLink="false">veille-ia-2026-11-08</guid>
-<pubDate>Sun, 08 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from Xena (Kevin Buzzard), Timothy Gowers, Terence Tao's blog or Terence Tao on Mastodon.</em></p>
-<h3>Proofs and Prompts (Yifu Zhang) — <a href="https://proofsandprompts.com/2026/11/07/on-expositions-and-the-navier-stokes-generation-of-phd-students/">On Expositions, and the Navier–Stokes Generation of PhD Students</a></h3>
-<ul>
-<li>A first-year numerical analysis PhD student at Imperial describes starting a doctorate right after this year's Navier–Stokes episode, alongside AI results on the Crouzeix conjecture and on matrix-multiplication complexity, and the career anxieties that come with it.</li>
-<li>A small chart of blog posts by professional mathematicians suggests AI discussion has grown while expository writing has not, despite all the talk about the value of human understanding.</li>
-<li>Argues for promoting casual, quirky exposition, with Littlewood's <em>A Mathematician's Miscellany</em> as the model: it makes hard mathematics accessible to newcomers, points readers to good sources, supports outreach, and shows junior researchers the field is still alive beyond AI.</li>
-<li>👉 A useful view of how incoming PhD students feel this year; relevant to supervision.</li>
-</ul>
-<h3>Proofs and Prompts (Reuven Peleg) — <a href="https://proofsandprompts.com/2026/11/07/what-mathematicians-want/">What Mathematicians Want?</a></h3>
-<ul>
-<li>A Hebrew University CS master's student notes that the debate so far has been reactive (whether to work with the labs, how journals should treat AI papers) and asks instead what mathematicians actually want from AI.</li>
-<li>Sketches two camps: those who want AI limited to literature search, spellchecking and coding help, and those who welcome machine-discovered mathematics once reliability, attribution and responsibility are settled.</li>
-<li>Short post that ends with an open call for mathematicians to describe their ideal outcome, so that AI-for-math researchers build something useful.</li>
 </ul>
 ]]></description>
 </item>

@@ -1,9 +1,9 @@
-fetched_at: 2026-12-09 04:41 UTC
+fetched_at: 2026-12-09 15:23 UTC
 xena: ok (158145 bytes) https://xenaproject.wordpress.com/feed/
 gowers: ok (1023685 bytes) https://gowers.wordpress.com/feed/
-tao-blog: ok (179277 bytes) https://terrytao.wordpress.com/feed/
+tao-blog: ok (179278 bytes) https://terrytao.wordpress.com/feed/
 tao-mastodon: ok (24936 bytes) https://mathstodon.xyz/@tao.rss
-proofsandprompts: ok (112230 bytes) https://proofsandprompts.com/feed/
+proofsandprompts: ok (123348 bytes) https://proofsandprompts.com/feed/
 siliconreckoner: FAILED (HTTP 403) https://siliconreckoner.substack.com/feed
 siliconreckoner: FAILED (HTTP 403) https://siliconreckoner.substack.com/feed?format=rss
 siliconreckoner: FAILED (HTTP 403) https://siliconreckoner.substack.com/api/v1/archive?sort=new&limit=10

@@ -6,7 +6,39 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 04:42:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:42:49 +0000</lastBuildDate>
+<item>
+<title>Digest — 9 December 2026 (3 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-09</link>
+<guid isPermaLink="false">veille-ia-2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Kevin Buzzard (Xena), Timothy Gowers, Terence Tao (Mastodon).</em></p>
+
+<h3>Terence Tao's blog (guest post by Raghu Meka) — <a href="https://terrytao.wordpress.com/2026/12/08/anonymath-ai/">Anonymath.ai</a></h3>
+<ul>
+<li>Announces anonymath.ai, a new venue for publishing mathematical results anonymously, aimed at findings that are essentially entirely AI-generated.</li>
+<li>Motivation: let people share useful AI-found results (including ones stumbled on incidentally) without claiming personal credit for work they did not really do.</li>
+<li>Every submission is checked for correctness by a strong AI model before it goes online; the platform is meant to be fast and lightweight.</li>
+<li>Very short announcement; no details given on editorial oversight or human review.</li>
+</ul>
+
+<h3>Proofs and Prompts (Emmanuel Rauzy) — <a href="https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/">On awarding Levent Alpöge the Fields Medal</a></h3>
+<ul>
+<li>Argues against the view that Alpöge should get a Fields Medal for the (AI-assisted) proof of the Riemann Hypothesis, rejecting the "AI is just like Mathematica" analogy.</li>
+<li>Fairness point: the medal can reward doing better than others with the same tools, but nobody else had access to Anthropic's internal models and essentially unlimited tokens, so the comparison is impossible.</li>
+<li>Robot-fighting analogy: human boxing vs. piloted robots vs. autonomous robots. The medal fits the first, could survive as a "piloting contest" in the second, and should be retired in the third; AI acknowledgments in preprints don't reveal which regime applies.</li>
+<li>👉 By a maître de conférences at UPEC, and directly relevant to how the French community might assess AI-assisted results.</li>
+</ul>
+
+<h3>Proofs and Prompts (anonymous PhD student, USA) — <a href="https://proofsandprompts.com/2026/12/08/why-bother-thinking/">Why bother thinking?</a></h3>
+<ul>
+<li>A sarcastic, polemical essay against using chatbots in mathematics: delegating proofs, reading and writing amounts to giving up thought, imagination and the humility the craft teaches.</li>
+<li>Puts the mathematical question alongside AI's wider harms (environmental cost of data centres, mining, effects on young people, military uses), with epigraphs from Grothendieck, Arendt, Nietzsche and Huxley.</li>
+<li>A December 2 addendum uses Grothendieck's <em>Récoltes et Semailles</em> to argue that mathematics is both discovery and architecture (inventing a language for structures), and that a narrow focus on producing proofs hands both over to machines; cites the Weil conjectures and Connes's approach to RH as fruitful paths, even when they fail.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 8 December 2026 (2 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-08</link>
@@ -817,35 +849,6 @@
 <li>The authors highlight the questions on career outlook and research motivation as the most striking, and note that most responses predate 6 October, so opinion may have shifted since.</li>
 <li>They urge journals, hiring committees and faculty to take junior voices into account.</li>
 <li>👉 Relevant for PhD supervision: the post itself is short, but the linked results are the substance.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 9 November 2026 (3 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-09</link>
-<guid isPermaLink="false">veille-ia-2026-11-09</guid>
-<pubDate>Mon, 09 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from Xena (Kevin Buzzard), Timothy Gowers or Terence Tao on Mastodon.</em></p>
-<h3>Proofs and Prompts (Filippo A. E. Nuccio) — <a href="https://proofsandprompts.com/2026/11/08/formalisation-as-a-concrete-manifestation-of-mathematical-understanding/">Formalisation as a concrete manifestation of mathematical understanding</a></h3>
-<ul>
-<li>A Mathlib maintainer (Université Saint-Étienne) argues that formalising mathematics by hand is a way to turn the vague notion of "understanding" into a tangible, checkable scientific output, largely independent of AI.</li>
-<li>He draws a parallel with open access: blaming publishers (or AI companies) is a distraction when the community's own reward system (publication counts, rankings) undervalues time spent understanding.</li>
-<li>Formalising is not mechanical: it means recasting definitions and proofs into better-suited forms, a collective effort (Mathlib, ~2.5M lines, hundreds of contributors); he cites the aims of the Annals of Formalized Mathematics, which he co-founded with Rob Lewis.</li>
-<li>Autoformalisation by LLMs is to human-built libraries what bookbinding is to the printing press: it relies on Mathlib rather than replacing it. Refers to Gowers' recent text on the many purposes of mathematics.</li>
-<li>👉 French mathematical community voice (also active in MathOA and the French Committee for Open Science); relevant to how to frame PhD students' work.</li>
-</ul>
-<h3>Terence Tao (guest post: Jana Gevertz &amp; Steffen Marcus) — <a href="https://terrytao.wordpress.com/2026/11/08/what-should-we-teach-our-undergraduate-students/">What should we teach our (undergraduate) students?</a></h3>
-<ul>
-<li>Follow-up to Lozano-Robledo's "what should we tell our students?": two faculty at a New Jersey liberal arts college ask how undergraduate curricula should change now that AI turns advanced coursework into a push-button exercise.</li>
-<li>Core tension: understanding comes from productive struggle (e.g. finding the right substitution yourself), yet students must learn to check and interpret AI output; both "ban it" and "rebuild everything around it" are rejected.</li>
-<li>They pose open questions: more emphasis on conceptual reasoning and modelling (per the MAA statement on AI), critical evaluation of AI output, Lean in proof-based courses, fewer topics, coordination with other disciplines; and call for AMS/MAA leadership and federal grants.</li>
-</ul>
-<h3>Proofs and Prompts (Sajad Ahmad Sheikh) — <a href="https://proofsandprompts.com/2026/11/08/sisyphus-and-the-sorcerer-an-existential-meditation-at-the-chalkboard/">Sisyphus and the Sorcerer: An Existential Meditation at the Chalkboard</a></h3>
-<ul>
-<li>A personal essay (University of Kashmir) recasting Camus' Sisyphus: mathematicians once formed a village whose stones stayed up; AI is a "sorcerer" (a golem we built) lifting ever-heavier stones.</li>
-<li>Past shocks (Gödel, the four-colour proof, the classification of finite simple groups) kept understanding with humans; the worry now, following Thurston, is whether anyone will be able to say why a theorem is true.</li>
-<li>He questions the usual reassurances (humans will choose the questions; maths as a hobby like chess) and names the new threat as superfluity rather than futility, ending on an honest "not proven".</li>
 </ul>
 ]]></description>
 </item>

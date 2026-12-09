@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Sat, 05 Dec 2026 00:22:41 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 02:38:22 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -23,13 +23,52 @@
 <site xmlns="com-wordpress:feed-additions:1">817149</site><cloud domain='terrytao.wordpress.com' port='80' path='/?rsscloud=notify' registerProcedure='' protocol='http-post' />
 <source:cloud xmlns:source='https://source.scripting.com/'>https://terrytao.wordpress.com/?rsscloud=notify</source:cloud>
 <image>
-		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs2.wp.com%2Fi%2Fwebclip.png</url>
+		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs0.wp.com%2Fi%2Fwebclip.png</url>
 		<title>What&#039;s new</title>
 		<link>https://terrytao.wordpress.com</link>
 	</image>
 	<atom:link rel="search" type="application/opensearchdescription+xml" href="https://terrytao.wordpress.com/osd.xml" title="What&#039;s new" />
 	<atom:link rel='hub' href='https://terrytao.wordpress.com/?pushpress=hub'/>
 	<item>
+		<title>Anonymath.ai</title>
+		<link>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/</link>
+					<comments>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/#respond</comments>
+		
+		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 02:38:22 +0000</pubDate>
+				<category><![CDATA[advertising]]></category>
+		<category><![CDATA[guest blog]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Raghu Meka]]></category>
+		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18823</guid>
+
+					<description><![CDATA[[This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>[This is a guest post by <a href="https://hackmd.io/@raghum/index">Raghu Meka</a>. -T.]</em></p>
+
+
+
+<p class="wp-block-paragraph">This is to bring attention to a new publication venue <a href="http://anonymath.ai/" target="_blank">anonymath.ai</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to <a href="http://anonymath.ai/" target="_blank">anonymath.ai</a> lets you share valuable findings while avoiding the moral hazard of claiming credit for purely AI-driven breakthroughs—credit that ultimately belongs to all of us. Built to be fast and lightweight, the platform verifies every submission for correctness using a strong AI model before publication.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">18823</post-id>
+		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
+			<media:title type="html">Terry</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>More posts, letters, talks, petitions, resources</title>
 		<link>https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/</link>
 					<comments>https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/#comments</comments>
@@ -75,7 +114,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>23</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18754</post-id>
@@ -304,7 +343,7 @@ If we do not form an opinion on our own cognition, someone else already has one.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/feed/</wfw:commentRss>
-			<slash:comments>21</slash:comments>
+			<slash:comments>22</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18809</post-id>
@@ -424,7 +463,7 @@ Times of change can be unsettling, but they are also an <a href="https://terryta
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18787</post-id>
@@ -488,7 +527,7 @@ Times of change can be unsettling, but they are also an <a href="https://terryta
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/feed/</wfw:commentRss>
-			<slash:comments>65</slash:comments>
+			<slash:comments>66</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18775</post-id>
@@ -646,7 +685,7 @@ We end this blog post with a short remark on the physical intuition behind this 
 </p>]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>16</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18763</post-id>
@@ -740,60 +779,6 @@ We end this blog post with a short remark on the physical intuition behind this 
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18674</post-id>
-		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
-			<media:title type="html">Terry</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Postdoc positions at the Columbia Data Science Institute</title>
-		<link>https://terrytao.wordpress.com/2026/11/20/postdoc-positions-at-the-columbia-data-science-institute/</link>
-					<comments>https://terrytao.wordpress.com/2026/11/20/postdoc-positions-at-the-columbia-data-science-institute/#respond</comments>
-		
-		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
-		<pubDate>Fri, 20 Nov 2026 22:05:50 +0000</pubDate>
-				<category><![CDATA[advertising]]></category>
-		<category><![CDATA[guest blog]]></category>
-		<category><![CDATA[Ivan Corwin]]></category>
-		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18739</guid>
-
-					<description><![CDATA[[This is a guest post by Ivan Corwin &#8211; T.] Dear colleagues, I am writing to encourage applications to the Columbia Data Science Institute&#8217;s postdoc program, for those interested in being involved in Columbia&#8217;s AI and Mathematical Foundations research activities. See the (Fun)damental AI &#38;&#160;Math description here for some activity in spring 2026 and here [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><em>[This is a guest post by <a href="https://www.math.columbia.edu/~corwin/">Ivan Corwin</a> &#8211; T.]</em></p>
-
-
-
-<p class="wp-block-paragraph">Dear colleagues,</p>
-
-
-
-<p class="wp-block-paragraph">I am writing to encourage applications to the <a href="https://datascience.columbia.edu/research/postdoctoral-fellows-program" target="_blank" rel="noopener">Columbia Data Science Institute&#8217;s postdoc program</a>, for those interested in being involved in Columbia&#8217;s AI and Mathematical Foundations research activities. See the (Fun)damental AI &amp;&nbsp;Math description <a href="https://datascience.columbia.edu/research/frontiers-data-science-and-ai/thinkingmachines" target="_blank" rel="noopener">here</a> for some activity in spring 2026 and <a href="https://svenhirsch.com/ai/" target="_blank" rel="noopener">here</a> for activities&nbsp;in fall 2026.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>To apply, please click <a href="https://apply.interfolio.com/180076" target="_blank" rel="noopener">here</a> and follow the instructions. The deadline is December 1 for applications</strong>, though letters can arrive for up to two weeks afterwards.</p>
-
-
-
-<p class="wp-block-paragraph">DSI postdocs are&nbsp;two-year positions with no teaching. To ensure lots of activity, we have cohorts of 3 postdocs in each focus area for the year.&nbsp;The application asks that you identify a DSI research center (you should select the Foundations center) and some faculty you may want to interact with. There are many faculty at Columbia to choose from who work at this interface of AI and mathematical foundations, including in&nbsp;Mathematics (Ivan Corwin,&nbsp;Andrew Blumberg,&nbsp;Johan de Jong),&nbsp;Computer Science theory group (Daniel Hsu, Christos Papadimitriou,&nbsp;Rocco Servedio,&nbsp;Alex Andoni,&nbsp;Henry Yuen,&nbsp;Josh Alman, Micah Goldblum, Adam Block),&nbsp;Statistics (Cynthia Rush,&nbsp;Arian Maleki,&nbsp;Samory Kpotufe,&nbsp;Bodhi Sen,&nbsp;Marcel Nutz),&nbsp;Decision Risk and Optimization in the Business School (Hongseok Namkoong,&nbsp;Carrie Chan,&nbsp;Paul Glasserman,&nbsp;Yash Kanoria),&nbsp;Industrial Engineering and Operations Research (Rachel Cummings,&nbsp;Garud Iyengar,&nbsp;Anran Hu,&nbsp;Daniel Lacker,&nbsp;Wenpin Tang,&nbsp;Jay Sethuraman),&nbsp;Applied Physics and Applied Mathematics (Qiang Du,&nbsp;Michael Weinstein,&nbsp;Kui Ren,&nbsp;Liliana Borcea), and many others.</p>
-
-
-
-<p class="wp-block-paragraph">Should you have any questions, please feel free to reach out to me (Ivan Corwin <a href="mailto:ic2354@columbia.edu" target="_blank" rel="noopener">ic2354@columbia.edu</a>).</p>
-
-
-
-<p class="wp-block-paragraph">Best,</p>
-
-
-
-<p class="wp-block-paragraph">Ivan Corwin, Professor of Mathematics and Statistics&nbsp;@ Columbia University</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/20/postdoc-positions-at-the-columbia-data-science-institute/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">18739</post-id>
 		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
 			<media:title type="html">Terry</media:title>
 		</media:content>

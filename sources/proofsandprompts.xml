@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Thu, 03 Dec 2026 13:09:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Dec 2026 19:11:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,336 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>Out of artificial paradises</title>
+		<link>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/</link>
+					<comments>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Critique]]></category>
+		<category><![CDATA[Future]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4136</guid>
+
+					<description><![CDATA[Knowing him quite well, I think I would tell him that he may not find what he is looking for in the mathematics he knows, but could find something different and equally meaningful in more human-centered mathematics. Although I am among the lucky ones who have found abstract research deeply rewarding, the conditions that made this possible have changed.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://sites.google.com/view/antoinesong/home">Antoine Song</a>, Professor of Mathematics at <a href="https://www.pma.caltech.edu/people/antoine-song?back_url=%2Fpeople">Caltech</a></p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph">AI was used to find references and polish parts of the writing. Ideas and arguments are my own.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">In the past few months, I have often imagined what to say to my younger self if he asked me whether he should pursue an academic career in mathematics today<sup id="ref-1"><a href="#note-1">1</a></sup>. Knowing him quite well, I think I would tell him that he would not find what he is looking for in the mathematics he knows, but could find something different and equally meaningful in more human-centered mathematics. Although I am among the lucky ones who have found abstract research deeply rewarding, the conditions that made this possible have changed.</p>
+
+
+
+<p class="wp-block-paragraph">As a student, what attracted me to a career in mathematics was a combination of beliefs: the transcendent freedom of patiently cultivating mathematical ideas, the virtuous cycle of being inspired by others and then inspiring someone else to pursue their own ideas, the necessity of some kind of intangible creativity, and the assumption that academia should reward such creativity<sup id="ref-2"><a href="#note-2">2</a></sup>. At the same time, I was aware that the demanding freedom of mathematics was a double-edged sword: its impact on society is for the most part small and few people care about it, let alone enjoy its beauty. Although I had other interests outside of mathematics, I found this compromise sensible.</p>
+
+
+
+<p class="wp-block-paragraph">This changed sometime last summer, when it became clear to me that much of mathematical creativity is mechanizable. As an observer, I am genuinely curious about how far humans will push the frontiers of mathematical knowledge with the help of machines. At the same time, as a practitioner, I sense a loss of mystery which reminds me of a quote from the film director Herzog on psychoanalysis: “If you harshly light every last corner of a house, the house will be uninhabitable.” [Her23].</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Diluted authorship.</strong> Beyond this personal dismay, academia is facing a very prosaic impasse as a result of this evolution <a href="https://doomslide.substack.com/p/mathematics-is-effectively-dead">[Doo26]</a> <a href="https://proofsandprompts.com/2026/08/28/the-ai-assisted-mathematicians-dilemma/">[Wan26]</a>: it is becoming impossible to give fair credit to the mathematical creativity of researchers. This is not only a challenge for our evaluation system, but also deprives us of inspiring stories that have drawn many to the field, and weakens our already faint voice in public debate. It is one of the main sources of current anxieties, which have been worsened by the reassuring mantra that certain human cognitive feats have not been reproduced by AI. Several factors explain this conundrum. First, in all likelihood, the use of AI in math will become increasingly commonplace and diverse. Next, in the current paradigm where models train on users’ inputs, the technology itself obscures the origin of ideas. Moreover, mathematicians usually try to value substance over form, which further complicates the issue compared to the arts where the specific form of an artwork is not separable from its content. I am sure we will find good ways of assessing people’s ability to understand or explain mathematics, and even their curiosity. But what happens to creative merit when machines can think?</p>
+
+
+
+<p class="wp-block-paragraph">Perhaps the answer is simple: the community should stop giving credit based on the type of creativity most prized until now, since the opposite choice would lead to all kinds of unfairness. Instead, the system could recognize a holistic combination of other qualities, including the intrinsic significance or coherence of one’s research program independently of its creation process, and one’s depth of understanding and storytelling skills<sup id="ref-3"><a href="#note-3">3</a></sup>. As AI becomes stronger at generating ideas, the age of creativity is giving way to the age of responsibility. In other words, a researcher will be recognized by peers less for originating ideas, and more for being accountable for them. For the right temperaments, I believe this can be a truly fulfilling environment. However, I find responsibility more meaningful when it comes with real-world stakes, and in a scenario where inspirational feats of creativity play a limited role in academia, I would much prefer to be responsible for ideas relevant to real-world problems. Now, I am not implying that usefulness should be the main measure of mathematics, and I certainly agree with Duminil-Copin <a href="https://proofsandprompts.com/2026/08/30/care-for-a-little-more-ai/">[DC26]</a> when he asks to “not succumb to a purely utilitarian vision of our discipline”. It is just that, for me, responsibility is tied to the real world.<sup id="ref-4"><a href="#note-4">4</a></sup></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Algorithmic tastemakers.</strong> In “Les paradis artificiels ”, Baudelaire explores how drugs give poets the illusion of a creative utopia and strip them of their agency<sup id="ref-5"><a href="#note-5">5</a></sup>. I view it as an apt metaphor for parts of mathematics in the AI era. Research in abstract mathematics can be highly addictive due to the idealized conceptual frameworks in which it operates and the pleasure of understanding beautiful theories. It is also often self-referential because it rarely engages with the rest of society, and what counts as valuable is defined recursively. These concerns are not new: in “The Mathematician”, von Neumann famously cautions against the dangers faced by fields of mathematics when too far from their empirical roots<sup id="ref-6"><a href="#note-6">6</a></sup>. In the pre-AI era, I felt that most of these issues were not prohibitive. The slow pace of human research, the substantial commitment needed for each project, and the possibility to keep track of a field’s research production by hand (although this was getting difficult) gave us time to use our collective judgment and self-correct. Today, these warnings can no longer be ignored.</p>
+
+
+
+<p class="wp-block-paragraph">Let’s concretely imagine a near future where AI can reliably generate good ideas of all kinds. A constant deluge of AI-generated knowledge will force upon us countless subjective choices and algorithmic biases. By over-relying on AI tools needed to decide what to learn among the enormous amount of outputs, we might end up following the lines of least resistance for AI. Our attention being limited, research production might become optimized for engagement, and our tastes could be unintentionally influenced on a large scale. All of these problems are exacerbated by the persuasive abilities of modern AI. This form of disempowerment is different from those most commonly discussed like loss of motivation, loss of control over one’s research problems, loss of understanding (see e.g. <a href="https://proofsandprompts.com/2026/08/30/care-for-a-little-more-ai/">[DC26]</a><a href="https://proofsandprompts.com/2026/08/09/the-ai-dissenter-viewpoint/">[Chu26]</a>): indeed it is structural and would affect even motivated and capable researchers equipped with the best tools. If social media have taught us anything, it is that such systemic technological problems are extraordinarily hard for users to solve. Unfortunately, the development of AI systems most useful to mathematics will realistically depend on corporate interests for the foreseeable future, and the partial use of community-owned AI models does not resolve these issues. I would want my younger self to see this danger, that abstract mathematics might become an artificial paradise.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What can we do?</strong> So far I have described how AI threatens our autonomy as individual researchers and as a community. These are part of a more general threat that the breakneck development of AI poses to society at large, and it is in this broader context that we mathematicians should rethink what motivates our work.</p>
+
+
+
+<p class="wp-block-paragraph">Many responses to this crisis have been proposed. For instance, Kamgarpour <a href="https://proofsandprompts.com/2026/10/28/responsibility-of-mathematicians-in-the-age-of-ai/">[Kam26]</a> urges mathematicians to mobilize and find the right language to convince society to push for a slow-down of AI development. Loh <a href="https://poshenloh.com/posts/20260919-math-ai">[Loh26]</a> argues that every human industry committed to the principle of human flourishing will need human experts because of the multiplication of “control points” where people can steer AIs. I am sympathetic to these proposals and I agree with the urgent need for political actions. However in the longer term, why would society listen to mathematicians? I doubt that the traditional prestige of the field and a declaration of values are enough for mathematicians to play an active role. Nor do I think that AI being untrustworthy should be the justification for why society “needs” human mathematicians.</p>
+
+
+
+<p class="wp-block-paragraph">For my part, I believe that human autonomy is valuable in itself, even if AI could hypothetically make “better” decisions than humans, and that protecting this value requires work beyond immediate activism<sup id="ref-7"><a href="#note-7">7</a></sup>. A lasting way to do so is to actually build expertise on how to protect autonomy and other fundamental human interests like agency, privacy, or fairness. This is why I see a key role for human-centered mathematics, by which I mean mathematics that starts from human concerns and helps people decide what they ought to do. It is partly how mathematicians can become trusted voices whose expertise will count when decisions are made.</p>
+
+
+
+<p class="wp-block-paragraph">There is a long history of human-centered mathematics developed in economics, computer science, statistics and operations research. Here are some examples I wish I had learned about much earlier in my mathematical education. The National Resident Matching Program (NRMP) has matched medical graduate students to residency programs since the 1950s based on an algorithm that Gale and Shapley [GS62] and Roth [Rot84] showed to be game-theoretically stable. This result helped the NRMP be accepted as a transparent and fair decision-making procedure. Other examples are given by the impossibility theorems of Arrow <a href="https://doi.org/10.1086/256963">[Arr50]</a> and Gibbard-Satterthwaite [Gib73][Sat75] on voting systems: they show that essentially no ranked voting rule can avoid the ‘spoiler effect’ where a candidate destined to lose affects the election result simply by participating, and that voting systems can always be manipulated (see [Mos22] for modern extensions). Recent papers have studied the effect of districting on elections outcomes in the USA: random sampling among permissible maps is for instance proposed as a tool for detecting gerrymandering (see <a href="https://doi.org/10.1090/bull/1708">[Ell21]</a>). More generally, the modern field of computational social choice theory (see e.g.<a href="https://arxiv.org/abs/2602.20074">[BBB+26]</a>) studies how individual preferences can be combined into a collective decision. On a different subject, differential privacy [Dwo06] provides a formal framework for protecting the privacy of individuals when analyzing aggregate data. More recently, research <a href="https://arxiv.org/abs/1703.00056">[Cho17]</a> <a href="https://doi.org/10.4230/LIPIcs.ITCS.2017.43">[KMR17]</a> relevant to the debate over COMPAS, a risk-prediction tool used in US criminal justice, showed that no method could satisfy several natural fairness conditions simultaneously except in special cases. Finally, a topical example is AI safety, a recent interdisciplinary field aiming to mitigate AI harms. According to experts, many of its central concepts and problems still lack formal definitions. How to make mathematics impactful in this direction is a formidable and urgent challenge, but the earlier successes give hope.</p>
+
+
+
+<p class="wp-block-paragraph">The power of human-centered mathematics is to propose understandable rules which, when agreed upon, help society make decisions in complex situations. Then again, it may soon be possible to entirely produce and explain such results via AI. What would be the role of humans? How are any of the concerns above addressed? The main point is: human autonomy is a value that we need to protect, especially in today’s climate of techno-solutionism and concentration of power, and experts in human-centered mathematics are well placed to help defend it. As the impossibility theorems illustrate, many important societal decisions are trade-offs between different values, which are imperfectly captured by mathematical models. AI may explain these trade-offs, but pursuing our self-determination has to come from people who both care about and understand these issues. The role of such experts includes explaining to the public viable ways to counter AI domination, influencing policymakers from the level of small institutions to governments, teaching their insights to younger generations and recognizing the limits of mathematical rationality [Rec26]. In a way, many future mathematicians could move further along the chain towards policies, becoming more engaged in public life.</p>
+
+
+
+<p class="wp-block-paragraph">In short, human-centered mathematics is anchored in real-world problems with high-stakes, genuinely requires human accountability and provides a defense of our autonomy. Now, there is no panacea for all the worries I have mentioned: no scientific field is completely immune to losing its way, and the fact that AI’s outputs build on anonymous human data remains a major ethical issue for researchers. Still, the strong foundations of human-centered mathematics are for me a source of optimism for the future of our profession.</p>
+
+
+
+<p class="wp-block-paragraph">Our community needs to acknowledge the uncomfortable truth that for many junior researchers, the reasons that drew them to the field no longer hold. Seeing how things work on the other side of the desk, I worry about the slow pace at which universities and journals are responding. I am not suggesting that traditional topics of mathematics should be abandoned. On the contrary, I strongly believe in their role in nurturing much needed virtues like persistence, critical thinking and appreciation of beauty. However, I do think that our profession should broaden its horizons instead of settling for a narrow vision of its place in society, and ask more often a simple question: how does our research help or harm other people? In the past few decades, academic mathematics has been reluctant to consider new interdisciplinary avenues of research as “serious” or “central” mathematics, especially when they touched the social sciences and the humanities<sup id="ref-8"><a href="#note-8">8</a></sup>. To inspire younger generations to join our community, let’s change that.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Acknowledgments:</strong> I would like to thank many people for discussions on the topic, including in rough chronological order Merrick Hua, Ramon van Handel, Srivatsav Kunnawalkam Elayavalli, Amy Zheng, Dan Xu, Shiqi Song, Anna Song, Jean Feydy, Tancredi Schettini Gherardini, Song Sun, Bruce Kleiner, Luca Spolaor, Léonard Cadilhac, Zhizhang Xie, Chao Li, Yilin Wang, Jonathan Zhu, Yunhui Wu, Michel Talagrand, Xin Zhou, Luis Soldevilla Estrada, Tal Hershko, Elie Casbi, Aditya Kumar, Shengwen Wang.</p>
+
+
+
+<h3 class="wp-block-heading">Notes</h3>
+
+
+
+<p class="wp-block-paragraph"><span id="note-1" style="font-size:0.82em"><sup>1</sup> In this note, I will often use “mathematics” as a short hand for mathematics not motivated by technological applications, including “pure mathematics” (a term I dislike <a href="https://fomarchive.ugent.be/2017-May/020480.html">[Fri17]</a>). <a href="#ref-1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-2" style="font-size:0.82em"><sup>2</sup> On the other hand the idea that fundamental research could sometimes lead to impactful breakthroughs in real-life was not one of my personal motivations. <a href="#ref-2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-3" style="font-size:0.82em"><sup>3</sup> Concerning the future publication system, the new journal <a href="https://www.mathematicaldiscourse.org/">Mathematical Discourse</a>, which publishes high-quality talks, is a great start. Here is another idea: ‘podcasts’ with referees interviewing authors, and both parties receiving credit. <a href="#ref-3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-4" style="font-size:0.82em"><sup>4</sup> Besides, as pointed out by Marcolli <a href="https://www.its.caltech.edu/~matilde/AImathNew.pdf">[Mar26]</a>, the most prestigious part of mathematics has been remarkably utilitarian in its own way, obsessed as it is with solving named conjectures. My concern is that in abstract mathematics, AI will not only bring down the trophy economy, but also alternative value systems such as the one proposed in <a href="https://www.its.caltech.edu/~matilde/AImathNew.pdf">[Mar26]</a>, because there is little reason to think AI will be less capable in, say, connecting diverse ideas. <a href="#ref-4"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-5" style="font-size:0.82em"><sup>5</sup> He does give wine a free pass, unsurprisingly. <a href="#ref-5"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-6" style="font-size:0.82em"><sup>6</sup> “As a mathematical discipline travels far from its empirical source, or still more, if it is a second and third generation only indirectly inspired by ideas coming from “reality” it is beset with very grave dangers. [&#8230;] In other words, at a great distance from its empirical source, or after much “abstract” inbreeding, a mathematical subject is in danger of degeneration.” [vN47] <a href="#ref-6"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-7" style="font-size:0.82em"><sup>7</sup> The historian Devereaux <a href="https://acoup.blog/2022/01/21/fireside-friday-january-21-2022-on-public-scholarship/">[Dev22]</a> describes the difference between activism and public engagement as follows: “Public engagement is how you build support for the field; activism is how you spend support for the field.” <a href="#ref-7"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span id="note-8" style="font-size:0.82em"><sup>8</sup> Concretely, hiring committees and prestigious journals should be more open to experimental and interdisciplinary research that may not fall into traditional categories of mathematics. <a href="#ref-8"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a></span></p>
+
+
+
+<h3 class="wp-block-heading">References</h3>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Arr50] Kenneth J. Arrow. A difficulty in the concept of social welfare. Journal of Political Economy, 58(4):328–346, 1950. <a href="https://doi.org/10.1086/256963">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[BBB+26] Dorothea Baumeister, Ratip Emin Berker, Niclas Boehmer, Sylvain Bouveret, Andreas Darmann, Piotr Faliszewski, Martin Lackner, Jérôme Lang, Nicholas Mattei, and Arianna Novaro. Computational Social Choice: Research &amp; Development. arXiv:2602.20074, 23 Feb. 2026. <a href="https://arxiv.org/abs/2602.20074">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Cho17] Alexandra Chouldechova. Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. Big Data, 5(2):153–163, 2017. <a href="https://arxiv.org/abs/1703.00056">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Chu26] Tasmin Chu. The AI dissenter viewpoint. Proofs and Prompts, 9 Aug. 2026. <a href="https://proofsandprompts.com/2026/08/09/the-ai-dissenter-viewpoint/">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Dev22] Bret Devereaux. Fireside Friday, January 21, 2022 (On public scholarship). A Collection of Unmitigated Pedantry, 21 Jan. 2022. <a href="https://acoup.blog/2022/01/21/fireside-friday-january-21-2022-on-public-scholarship/">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Doo26] doomslide. Mathematics is effectively dead. Substack, Sept. 2026. <a href="https://doomslide.substack.com/p/mathematics-is-effectively-dead">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[DC26] Hugo Duminil-Copin. Care for a little more AI? Proofs and Prompts, 30 Aug. 2026. <a href="https://proofsandprompts.com/2026/08/30/care-for-a-little-more-ai/">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Dwo06] Cynthia Dwork, Frank McSherry, Kobbi Nissim, and Adam Smith. Calibrating Noise to Sensitivity in Private Data Analysis. Theory of Cryptography Conference (TCC), LNCS 3876, 2006, pp. 265–284.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Ell21] Jordan S. Ellenberg. Geometry, inference, complexity, and democracy. Bulletin of the AMS, 58(1):57–77, 2021. <a href="https://doi.org/10.1090/bull/1708">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Fri17] Harvey Friedman. [FOM] informal poll special terms in logic. FOM Archive, 8 May 2017. <a href="https://fomarchive.ugent.be/2017-May/020480.html">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[GS62] David Gale and Lloyd S. Shapley. College admissions and the stability of marriage. American Mathematical Monthly, 69(1):9–15, 1962.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Gib73] Allan Gibbard. Manipulation of Voting Schemes: A General Result. Econometrica, 41(4), 1973, pp. 587–601.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Her23] Werner Herzog. Every Man for Himself and God Against All: A Memoir. Translated by Michael Hofmann. Penguin Press, New York, 2023.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Kam26] Masoud Kamgarpour. Responsibility of mathematicians in the age of AI. Proofs and Prompts, 28 Oct. 2026. <a href="https://proofsandprompts.com/2026/10/28/responsibility-of-mathematicians-in-the-age-of-ai/">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[KMR17] Jon Kleinberg, Sendhil Mullainathan, and Manish Raghavan. Inherent trade-offs in the fair determination of risk scores. ITCS 2017, LIPIcs 67, pp. 43:1–43:23. <a href="https://doi.org/10.4230/LIPIcs.ITCS.2017.43">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Loh26] Po-Shen Loh. Why do we need human mathematicians anymore? Blog post, 19 Sept. 2026. <a href="https://poshenloh.com/posts/20260919-math-ai">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Mar26] Matilde Marcolli. Duet for the end of math. To appear in Newsletter of the London Mathematical Society, 2026. <a href="https://www.its.caltech.edu/~matilde/AImathNew.pdf">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Mos22] Elchanan Mossel. Probabilistic view of voting, paradoxes, and manipulation. Bulletin of the AMS, 59(3):297–330, 2022.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Rec26] Benjamin Recht. The Irrational Decision: How We Gave Computers the Power to Choose for Us. Princeton University Press, 2026.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Rot84] Alvin E. Roth. The evolution of the labor market for medical interns and residents: a case study in game theory. Journal of Political Economy, 92(6):991–1016, 1984.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Rya20] Mark Ryan. In AI we trust: ethics, artificial intelligence, and reliability. Science and Engineering Ethics, 26:2749–2767, 2020.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Sat75] Mark A. Satterthwaite. Strategy-proofness and Arrow’s Conditions: Existence and Correspondence Theorems for Voting Procedures and Social Welfare Functions. Journal of Economic Theory, 10(2), 1975, pp. 187–217.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Tao26] Terence Tao. Mathematics in the age of AI. Preprint arXiv:2608.16753, 2026; to appear in Proceedings of the ICM 2026. <a href="https://arxiv.org/abs/2608.16753">Source</a></span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[vN47] John von Neumann. The Mathematician. In R. B. Heywood (ed.), The Works of the Mind, pp. 180–196. University of Chicago Press, Chicago, 1947.</span></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-size:0.82em">[Wan26] Ruodu Wang. The AI-assisted mathematician’s dilemma. Proofs and Prompts, 28 Aug. 2026. <a href="https://proofsandprompts.com/2026/08/28/the-ai-assisted-mathematicians-dilemma/">Source</a></span></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 21 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4136</post-id>	</item>
+		<item>
+		<title>plAIgirism announcement</title>
+		<link>https://proofsandprompts.com/2026/12/10/plaigirism-announcement/</link>
+					<comments>https://proofsandprompts.com/2026/12/10/plaigirism-announcement/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Initiatives]]></category>
+		<category><![CDATA[AI companies]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Initiative]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4172</guid>
+
+					<description><![CDATA[Announcement of the page "plAIgirism"]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">Andrew Barsky and Leonora Krajina, PhD students at <a href="https://im.uj.edu.pl/en_GB/start-en">Jagiellonian University</a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://plaigirism.neocities.org/">https://plaigirism.neocities.org/</a></p>
+
+
+
+<p class="wp-block-paragraph">Recently, there has been spirited discussion around the notion that LLMs, also referred to as &#8220;AI&#8221;, are capable of producing mathematics of equal or superior quality to (human) mathematicians. In departments throughout the world, people are wondering whether to celebrate or despair these accomplishments, and what the future role of human mathematicians in this world will be. This narrative, of course, is also being used to significantly increase the stock valuations of the companies responsible for creating and distributing LLMs.</p>
+
+
+
+<p class="wp-block-paragraph">We wish to present a different potential for what LLMs have been doing in mathematics. Specifically, we leave open the possibility that LLM companies are engaging in the single largest academic mishonesty scandal in the history of mathematics. That is to say; we are aware of several allegations of plagiarism and similar misconduct, any one of which would be career-ruining for a mathematician. The notion that LLM-based-plagiarism may be widespread aligns significantly with our understanding of how the technology works. We outline a general mechanism for how this may occur:</p>
+
+
+
+<p class="wp-block-paragraph">Alice is working on problem X. She makes significant headway, and decides to put the work that she has done into an LLM; either to verify its correctness, to clean up the exposition, or for some other reason. The conversation that she has with the LLM is saved, and is then used by the LLM-company to train its next model. This is an internal development model used by the company. Bob, who works for the LLM-company, decides to test the capabilities of the new LLM by seeing whether it is capable of solving problem X. Bob prompts the LLM, and because Alice&#8217;s previous work is in its training data, it returns that information. Because Alice has not yet published her results, Bob believes that the LLM has independently produced this mathematics. Bob, and the rest of the mathematical team at the LLM-company, devote time and effort to finishing Alice&#8217;s work. The LLM company, seeking to make a profit, downplays the human contributions of Bob to completing the problem in their press release; and is unable to credit Alice. Hence, the claim of a novel result produced by an LLM.</p>
+
+
+
+<p class="wp-block-paragraph">In the event that this is happening a significant portion of the time, it is our belief that the LLM companies ought be held accountable for this. In order to determine whether this is the case, we have taken it upon ourselves to collate a list of these allegations of academic misconduct by the LLM companies; where they have publicly claimed significant results but in actuality there is a possibility that they have done very little.</p>
+
+
+
+<p class="wp-block-paragraph">This website represents our best-faith effort to find and list public statements alleging one of the following things:</p>
+
+
+
+<ul class="wp-block-list">
+<li>An LLM company used another mathematician&#8217;s results as training data, and said that the LLM generated the relevant mathematics.</li>
+
+
+
+<li>An LLM company used methods already in the literature, perhaps combined with large amounts of compute, to get improvements on known bounds or similar results, without citing the prior work done.</li>
+
+
+
+<li>An LLM company otherwise generated a result based on substantial previous human work, without properly crediting or citing said previous work.</li>
+
+
+
+<li>An LLM company exerted pressure, somehow, on human mathematicians, in a way that would be considered broadly unethical if a different human had done so.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">These would, if done by human mathematicians, generally be considered to be an act of gross academic misconduct, potentially plagiarism. The first three points in particular would give the impression of an LLM more capable at producing original mathematics than it is in reality. Nobody benefits in the long-term from such a false impression: a pro-LLM mathematician would want to know what the real limitations of the technology are, so that it may be improved, and an anti-LLM mathematician would want the truth of such matters publicly revealed.</p>
+
+
+
+<p class="wp-block-paragraph">We also seek to restrict ourselves to analyzing the work produced by the LLM-companies; or else other work where it is essentially claimed that the LLM did all of the work. Notably, this does not include work (allegedly) produced by human-LLM collaboration, or primarily by humans utilizing LLM tools. There are several purposes for this: We do not seek to cause strife within the mathematical community, yet we think that the companies now producing mathematics should be held to the same standards we hold ourselves to. In an event where some of these happened and a human author was primarily responsible for the work using an LLM tool, it is not possible for us to determine whether it is a failure in the LLM technology or a failure in the human mathematician&#8217;s personal ethics, or both, or neither. For that reason we do not wish to comment, or list instances of such matter.</p>
+
+
+
+<p class="wp-block-paragraph">We also do not independently assert the truth of any of the claims that we list. We seek merely to catalogue such claims, so that they may be more easily kept track of. It is possible that some may be true and some may be false.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 25 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/10/plaigirism-announcement/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4172</post-id>	</item>
+		<item>
 		<title>Discussion yes, but action too!</title>
 		<link>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/</link>
 					<comments>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/#comments</comments>
@@ -223,7 +553,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4089</post-id>	</item>
@@ -307,7 +637,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/a-little-representation/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3936</post-id>	</item>
@@ -414,7 +744,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/why-bother-thinking/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
+			<slash:comments>26</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4085</post-id>	</item>
@@ -544,7 +874,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/feed/</wfw:commentRss>
-			<slash:comments>37</slash:comments>
+			<slash:comments>40</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4078</post-id>	</item>
@@ -922,400 +1252,5 @@ understanding? Here are some comments on these questions and more.]]></descripti
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3953</post-id>	</item>
-		<item>
-		<title>A living scientific record</title>
-		<link>https://proofsandprompts.com/2026/12/05/a-living-scientific-record/</link>
-					<comments>https://proofsandprompts.com/2026/12/05/a-living-scientific-record/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Reactions]]></category>
-		<category><![CDATA[Future]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<category><![CDATA[The future of papers]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3834</guid>
-
-					<description><![CDATA[Journals tie publication, review, selection and credit to a single event, and machines now produce plausible text at almost no cost. I argue for a record in which results, reviews, comparisons and distillations stay connected, guided by attention, care and responsibility, where mathematics is what its name says: things learned from one another.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://mgubi.org/">Massimiliano Gubinelli</a>, Professor of Mathematics at the <a href="https://www.maths.ox.ac.uk/people/massimiliano.gubinelli">Mathematical Institute, University of Oxford</a></p>
-
-
-
-<p class="pp-in-reply-to wp-block-paragraph"><strong>In reply to</strong> <a href="https://proofsandprompts.com/2026/11/09/the-shape-of-mathematical-knowledge/">The shape of mathematical knowledge</a> by Antonio Lerario</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">Claude (Anthropic) was used for language editing, for repeated critical reviews of the drafts, for checking links and references, and for drafting some sentences and reading notes, which I then revised. The ideas, arguments and positions are my own.</p>
-</div>
-
-
-
-<p class="wp-block-paragraph">The journal system was built to circulate and certify papers. It is strained by its own incentives, and now by machines that produce plausible text at almost no cost. This essay argues for recentering scholarly communication on the sharing of meaning: a record in which original results, reviews, comments, comparisons and distillations remain connected, and in which journals are one way among several of selecting and consolidating them. Its guiding values are attention, care and responsibility: noticing what matters, looking after it, and answering for it. In mathematics especially, the important work is moving from establishing facts to distilling them into concepts that can be understood and shared.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>Le storie che possiamo raccontare sono contrassegnate da una parte dal senso dell&#8217;ignoto e dall&#8217;altra da un bisogno di costruzione, di linee tracciate con esattezza, d&#8217;armonia e geometria.</em></p>
-
-
-
-<p class="wp-block-paragraph">The stories we can tell are marked on one side by the sense of the unknown and on the other by a need for construction, for lines drawn with exactness, for harmony and geometry.</p>
-<cite>Italo Calvino, <em>Saggi 1945–1985</em>, vol. 2, p. 1867</cite></blockquote>
-
-
-
-<h2 class="wp-block-heading">A system under strain</h2>
-
-
-
-<p class="wp-block-paragraph">Scientific journals were created to circulate results and to keep a record of who found what. Over time they have come to carry much more: editorial judgment, peer review, selection, preservation, and the prestige on which careers and funding depend.</p>
-
-
-
-<p class="wp-block-paragraph">The strain was visible before the recent advances in artificial intelligence: more papers than anyone can read, reviewers asked too often, corrections that reach only some of the readers of the original. Language models change the scale of the problem. A plausible paper, a plausible referee report or a plausible reply can now be produced at almost no cost, while checking a reference, finding a hidden assumption or understanding what a result is good for takes as long as it ever did. A system that counts papers and citations rewards the cheap part. The exchange of article, report and reply can then run its course without anyone checking that the words match the work.</p>
-
-
-
-<p class="wp-block-paragraph">The question is not whether a text was written with machine assistance. A model can help produce a useful conjecture, a translation or a checked proof; on the other hand, human writing is sometimes just empty. Disclosure helps us interpret a contribution, but cannot measure the attention it receives. What matters is what someone has answered for: <em>responsibility</em>, <em>care</em> and <em>attention</em> are the keywords. The record should show who examined what, and on what evidence.</p>
-
-
-
-<h2 class="wp-block-heading">Recentering on meaning</h2>
-
-
-
-<p class="wp-block-paragraph">The crisis is also an occasion to ask what a scientific record is for. By <em>record</em> I mean the scholarly record in the usual sense, made of papers, computations, simulations and experiments; the question is less what it stores than what it lets us carry on. A result matters through what it allows others to <em>understand</em>: the problems it resolves, the examples that illuminate it, the questions it leaves open, the way it changes how a field sees itself. Science is a collective work of communication, of sharing meaning between people who do not see the same things, across disciplines and generations. What it produces is less a pile of papers than an intellectual heritage, coherent enough to be learned and built upon, and varied enough to hold different points of view.</p>
-
-
-
-<p class="wp-block-paragraph">I find it helpful to think of this heritage as a <em>web of stories</em>, an image I owe to the anthropologist Tim Ingold. The same theorem appears in the paper that proved it, in the textbook that made it standard, in the lecture that explained why it is true, in the survey that placed it beside its competitors, and in the counterexample that showed where it stops. Each tells it differently, for a different reader, and none of them is the theorem itself. Understanding a subject means being able to move between these stories. A record that keeps only the first of them, the original paper, loses much of what makes the result usable and meaningful in the wider conversation of science.</p>
-
-
-
-<h2 class="wp-block-heading">Mathematics as distillation</h2>
-
-
-
-<p class="wp-block-paragraph">In mathematics the primacy of shared meaning is written into the name. The Greek <em>mathemata</em> are the things that can be learned: what passes from one person to another in a form both can understand. Mathematics in this original sense is a conceptual patrimony, the collection of our shared fundamental concepts and their relations, which exists only in being shared intelligibly. Yet much of its system of credit rewards establishing facts: proving that a statement holds, computing a constant, classifying the cases. Such facts now accumulate faster than anyone can absorb them, and machines will produce many more: endless computations, gigantic formal proofs, conjectures tested on millions of examples. A raw mathematical fact, however certain, is not yet human understanding. The work that increasingly matters is <em>distillation</em>: letting results sediment and mature, finding the idea that makes them natural, and extracting what Rabelais called the <em>substantifique moelle</em>, the marrow inside the bone.</p>
-
-
-
-<p class="wp-block-paragraph"><em>Distilling</em> does not mean simplifying. It shapes an idea in precise and airtight language, so that it can be checked, and at the same time in a form that can be understood and passed on. Precision and clarity are often treated as competing demands; in a good definition or a good proof they turn out to be the same thing, and that is what lets a result be shared.</p>
-
-
-
-<p class="wp-block-paragraph">In a world that grows more complex, and in which more of its description is produced by machines, understanding cannot remain the private achievement of a few specialists, and neither can <em>responsibility</em> for what is claimed. A record of mathematics should therefore make room for the slow work through which facts become concepts, and recognize it as research.</p>
-
-
-
-<h2 class="wp-block-heading">Many kinds of contribution</h2>
-
-
-
-<p class="wp-block-paragraph">To hold this web of stories, the record has to make room for the different contributions it is made of:</p>
-
-
-
-<ul class="wp-block-list">
-<li><em>original contributions</em>: new results, methods, constructions and data;</li>
-
-
-
-<li><em>reviews</em>: assessments by someone who has examined a contribution, with the scope of what they checked;</li>
-
-
-
-<li><em>comments</em>: objections, questions, requests for clarification, remarks that a step does not follow, accounts of approaches that failed;</li>
-
-
-
-<li><em>comparisons</em>: several results, methods or proofs placed side by side, showing what each achieves and where they differ;</li>
-
-
-
-<li><em>rereadings</em>: returns to an older work with new questions or new tools, which can change what it is taken to show;</li>
-
-
-
-<li><em>distillations and expositions</em>: accounts that rework a result or a body of results until its central ideas are clear, often shorter and simpler than any of the sources.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Only the first kind is fully recognized today. The others exist, in confidential referee reports, in correspondence, in lecture notes, in blog posts and in the introductions of later papers, but they are scattered, hard to find and rarely credited. Yet a good distillation can do more for a field than several new results, and a careful rereading can change what a classic is understood to prove. Nor is the list fixed: inquiry often changes the categories it starts with, and the record should let its own categories change too.</p>
-
-
-
-<h2 class="wp-block-heading">Attention, care and responsibility</h2>
-
-
-
-<p class="wp-block-paragraph">Keeping these contributions together takes more than storage. The record should help people reconstruct an argument, see its limits, find connections and carry an inquiry further. Three words name what this asks of us: <em>attention</em>, <em>care</em> and <em>responsibility</em>.</p>
-
-
-
-<p class="wp-block-paragraph">I take <em>attention</em> to mean the work of noticing what matters: an underappreciated hypothesis, an unexpected observation, a question concealed by familiar terminology. <em>Care</em> lets this attention have consequences: checking the reference, maintaining the data, answering the objection, or developing an explanation another person can use. <em>Responsibility</em> is answering for what one passes on. All three require time and conditions in which people can participate, including newcomers and critics in precarious positions.</p>
-
-
-
-<p class="wp-block-paragraph">Three authors have shaped how I think about this. None of them had scientific publishing in mind, yet what they say bears on scientific discourse as a whole, and now more than ever.</p>
-
-
-
-<h3 class="wp-block-heading">Ingold: learning to attend</h3>
-
-
-
-<p class="wp-block-paragraph">Tim Ingold&#8217;s <a href="https://lchc.ucsd.edu/mca/Paper/ingold/ingold1.htm">education of attention</a>, a phrase he takes from James J. Gibson, describes learning as guided engagement rather than the transfer of content. A student can possess every paper in a field and still struggle to recognize its important questions. Working through a proof with someone who knows where the difficulty lies can change what the student notices on the next reading.</p>
-
-
-
-<p class="wp-block-paragraph">Ingold&#8217;s later account of <a href="https://doi.org/10.1111/1467-9655.12541">correspondence</a> emphasizes attention and response in activities that develop together. I read this as an invitation to keep multiple ways into a problem: worked examples, reading paths, questions and explanations of failed approaches. An annotation cannot replace apprenticeship, but it can let a reader pick up where another left off: a handoff, a collaboration at a distance.</p>
-
-
-
-<p class="wp-block-paragraph">In <em>Being Alive</em>, Ingold contrasts knowledge integrated along the paths of stories with knowledge assembled by fitting particulars into classes. The web of stories in which a theorem lives is meant in this sense: its versions are not instances of one master text, but lines along which understanding has traveled and can travel again.</p>
-
-
-
-<h3 class="wp-block-heading">Girard: the limits of transparency</h3>
-
-
-
-<p class="wp-block-paragraph">In <a href="https://girard.perso.math.cnrs.fr/transparence.pdf"><em>Le fantôme de la transparence</em></a>, the logician Jean-Yves Girard criticizes the fantasy of a completely explicit order whose discovery would remove the need to keep asking questions. I see a related temptation in scholarly infrastructure: to suppose that encoding, linking and ranking all results would make their significance evident.</p>
-
-
-
-<p class="wp-block-paragraph">Formal verification is a good example. Checking a proof can establish a conclusion within a specified formal environment. We still have to ask whether the formalization captures the intended problem, whether its assumptions are useful, and, above all, what the result helps us understand.</p>
-
-
-
-<h3 class="wp-block-heading">Lolli: the movement of an argument</h3>
-
-
-
-<p class="wp-block-paragraph">The mathematician Gabriele Lolli begins <em>Matematica come narrazione</em> (in English, <em>The Meaning of Proofs</em>) by proposing that a proof can be constructed and understood as a narrative. His concern is mathematical content, rather than the lives of mathematicians or a summary of established results (see the <a href="https://www.tecalibri.info/L/LOLLI_narrazione.htm">excerpts from the preface</a>).</p>
-
-
-
-<p class="wp-block-paragraph">Consider the proof that there are infinitely many primes. Multiply any finite list of primes and add one: the result has a prime divisor outside the list. Understanding the strategy means seeing how the proposed list supplies the means of escaping it. An exposition makes that movement visible and helps the reader recognize it elsewhere. A dependency list alone may leave the decisive idea obscure; a narrative keeps it, and different narratives can make it visible to different readers.</p>
-
-
-
-<h2 class="wp-block-heading">A glimpse of a possible structure</h2>
-
-
-
-<p class="wp-block-paragraph">To review something, we must know exactly what it is. A paper is one piece of work, but not the only one: a piece of code, a dataset, a formal proof, a set of lecture notes or a single lemma with its proof can each be examined, used and cited on its own, and so can a review, a comment or a distillation. If each is identified exactly, version by version, refereeing becomes a statement about a particular piece of work, made by a particular person or community with a stated scope, rather than a property acquired once and for all by appearing in a journal.</p>
-
-
-
-<p class="wp-block-paragraph">A journal then appears as a selection: a community&#8217;s reasoned choice of the work it considers worth reading, together with the reviews that justify it. Separated from the deposit of the work, selection can be practiced by a journal, a society, a seminar or a single teacher, each explaining its criteria and standing behind its choices. Different communities can select the same work differently. Selection is also the first step of consolidation. Over time, results are gathered into narratives of how a problem came to be understood, into corpora for a field, and into theories that make a body of knowledge coherent. This is how scattered results become an understanding of the world, physical and mathematical. That work, too, should be identifiable and open to review and revision.</p>
-
-
-
-<p class="wp-block-paragraph">A result then lives as a small web: the version that was refereed and the reports on it, the objection that found a gap and the correction it prompted, the later proof that went further, the comparison of the two, the notes that made it teachable. Today a reader of the original has no reliable way to find them. The aim is to keep them connected, each identified exactly and each attributable to someone who answers for it.</p>
-
-
-
-<p class="wp-block-paragraph">Others imagine a more unified object. In <a href="https://proofsandprompts.com/2026/11/09/the-shape-of-mathematical-knowledge/"><em>The shape of mathematical knowledge</em></a>, Antonio Lerario proposes to reorganize mathematics around a shared and persistent structure, “a branching, enriched and layered hypergraph”, with a verified core and layers of interpretation and explanation around it. Nonetheless, I see the record described here as the ground such a structure would have to stand on.</p>
-
-
-
-<p class="wp-block-paragraph">My own website is a small experiment in keeping a work and its discussion together. Each post of the series on <a href="https://mgubi.org/docs/zettels/self-adjoint-operators.html">observables</a> has a companion with the proofs, a comment section, and dated notes when something is corrected; the sources of all pages are public, with their full history. What such a personal arrangement cannot do is keep these pieces connected beyond one author&#8217;s care: the objection in a comment, the correction note and the version it corrected all live on one host.</p>
-
-
-
-<p class="wp-block-paragraph">I would like to explore a scientific record in which these contributions stay together and can be carried from one institution or platform to another. Its technical core can be surprisingly simple.</p>
-
-
-
-<h2 class="wp-block-heading">A simple technical shape</h2>
-
-
-
-<p class="wp-block-paragraph">In daily practice, little needs to change for researchers. Authoring tools can offer familiar actions, such as publishing a version, responding to a review or correcting a passage, and do the rest underneath. What lies underneath is built from well-tested pieces.</p>
-
-
-
-<p class="wp-block-paragraph">The first is the cryptographic hash. A hash function such as SHA-512 turns any file into a short fingerprint; changing a single byte changes the fingerprint completely, and finding two files with the same fingerprint is practically impossible. Putting the fingerprint into a reference gives a link that cannot silently point to different content. Anyone can recompute it, any copy found anywhere can be checked against it, and no central registry is needed to issue it.</p>
-
-
-
-<p class="wp-block-paragraph">The second is the versioned log, of the kind Git has made familiar to most software and many mathematical projects. Each version of a work is recorded by a small file that lists, by their hashes, the files it contains, together with an author, a date and a message. The hash of the latest record fixes all the versions before it, and a change to the past cannot go unnoticed. Research libraries have a published standard for exactly this, the <a href="https://ocfl.io/1.1/spec/">Oxford Common File Layout</a>. Releases, approvals and corrections can be recorded as further entries, and signed.</p>
-
-
-
-<p class="wp-block-paragraph">Everything else can be stored as small structured documents in an open format such as JSON, each following a published schema: the metadata of a work, a review with its scope, an annotation naming a passage, a status notice, a selection with its entries. The contributions themselves stay in their own open formats: TeX, TeXmacs, Markdown, Lean, CSV or any other. Such files can be read by people and by programs, compared line by line, copied with ordinary tools and still understood when today&#8217;s services are gone.</p>
-
-
-
-<p class="wp-block-paragraph">Parts of this already exist. Software Heritage archives public source code under content-derived identifiers, standardized in 2025 as <a href="https://www.iso.org/standard/89985.html">ISO/IEC 18670</a>; arXiv keeps every version of a preprint; the <a href="https://schema.datacite.org/">DataCite</a> metadata behind DOIs has relations for versions, reviews and collections; <a href="https://pubpeer.com/">PubPeer</a> collects comments on published papers; a Lean <a href="https://github.com/patrickmassot/leanblueprint">blueprint</a> links an informal argument to its formal counterpart. Each solves part of the problem in its own setting. What is missing is a way for the pieces to survive together.</p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://opensheaf.org/">OpenSheaf</a> is my attempt at a first layer based on open standards. It is a format in which anyone can keep an archive of documents as plain files on a static website, with their sources, each version fixed by hashes. Its collections reach into other archives: an archive keeps documents whole, while a selection, such as a journal or a reading list, names the exact versions it has vetted. Reviews, signed judgments with their scope, and the reasons behind a selection remain to be built on top of it.</p>
-
-
-
-<p class="wp-block-paragraph">Hashes and logs settle integrity and history, and nothing more. They say nothing about who is entitled to release a version, a log kept by one host does not keep the files available, and a work cannot point to the reviews written after it. Signatures, independent copies and indexes that collect later contributions are still needed, and so are the institutions that run them. The point of a simple backbone is that these services can change, or disappear, while the record remains checkable. Nothing here requires a token or a global blockchain: objects can travel through ordinary web services, offline exports or networks such as the InterPlanetary File System (<a href="https://docs.ipfs.tech/concepts/persistence/">IPFS</a>).</p>
-
-
-
-<p class="wp-block-paragraph">Such a record should start small: one scholarly community, two independently operated repositories, and the history of a few results, together with their reviews and corrections, kept usable after one repository disappears. It should be judged by whether participants understand more, not by how much it holds or how fast it moves. It is meant for “<a href="https://www.youtube.com/@RiccardoGiannitrapani">guerrilla mathematics</a>”, as Riccardo Giannitrapani would put it.</p>
-
-
-
-<h2 class="wp-block-heading">What technique cannot provide</h2>
-
-
-
-<p class="wp-block-paragraph">Being checkable does not make a record trustworthy, available or understood, and much of the remaining work consists in keeping these questions apart.</p>
-
-
-
-<p class="wp-block-paragraph">A signature shows that a statement was made with a certain key. Connecting the key to a person, and the person to the authority to release a version, needs further evidence, and none of it establishes expertise or truth. A widely mirrored, correctly signed paper can be wrong; an important historical manuscript can have no digital signature at all. Assessments, in turn, need scope: “I checked Proposition 2” and “I recommend this introduction” say different things, and a critic&#8217;s objection does not carry the authority of an editor&#8217;s withdrawal. Compressing all this into a single “verified” badge would be Girard&#8217;s phantom of transparency again, and would recreate the substitution of venue for content.</p>
-
-
-
-<p class="wp-block-paragraph">Nor does any of this make truth depend on approval: a counterexample can defeat a claim endorsed by an entire community. The record should preserve the reasons for a judgment and the opportunity to challenge it. The coherence of a story, institutional prestige and agreement cannot replace evidence or proof.</p>
-
-
-
-<p class="wp-block-paragraph">Keeping files is not preserving a record. Someone must collect what is written later, keep copies, check them and hand them on when an institution closes. Preservation remains an institutional commitment, and it should protect work that is rarely read today: present popularity tells us little about what another generation will need.</p>
-
-
-
-<p class="wp-block-paragraph"><em>Attention</em> is the scarce resource. Open participation cannot promise unlimited reviewing time, least of all when generated submissions and replies cost almost nothing. Counting endorsements is no remedy, since endorsements can be automated, traded or coordinated. Newcomers need routes to attention that do not depend on insider sponsorship, and the editing, preservation and teaching on which all this rests need to be paid and recognized. A numerical “care score” would merely create another activity to optimize.</p>
-
-
-
-<h2 class="wp-block-heading">Continuing the inquiry</h2>
-
-
-
-<p class="wp-block-paragraph">Stable references, attributable judgments and portable collections can help us return to an argument and continue it. They cannot supply the understanding that makes the return worthwhile. However much of the text is produced by machines, that remains the work of people who notice a difficulty, develop an explanation and <em>take responsibility</em> for what they pass on. In this the record is like mathematics itself, made of <em>mathemata</em>, things learned from one another, where understanding something and answering for it go together.</p>
-
-
-
-<p class="wp-block-paragraph">This is the sense in which I want the scientific record to be alive.</p>
-
-
-
-<h2 class="wp-block-heading">Reading notes</h2>
-
-
-
-<p class="wp-block-paragraph">Most of the texts below are available online.</p>
-
-
-
-<ul class="wp-block-list">
-<li>François Rabelais, <em>Gargantua</em>, prologue: the reader is invited to “rompre l&#8217;os et sucer la substantifique moelle” of the book (modernized spelling).</li>
-
-
-
-<li>Tim Ingold, <em>From the Transmission of Representations to the Education of Attention</em>, in <em>The Debated Mind</em> (2001), and <em>On Human Correspondence</em>, <em>JRAI</em> 23(1) (2017), 9–27. <em>Being Alive</em> (2011), in particular the chapter “Stories against classification”, and <em>The Life of Lines</em> (2015) develop related images of paths, relations and their continuation; the web of stories of this essay draws on them.</li>
-
-
-
-<li>Jean-Yves Girard, <em>Le fantôme de la transparence</em>, essay dated 6 September 2010, later expanded in the <a href="https://girard.perso.math.cnrs.fr/Transparence.html">2016 book</a> of the same title (Allia). Girard presents the book in two radio interviews published by Éditions Allia, for <a href="https://www.youtube.com/watch?v=fFEHUcRFDHc">France Culture</a> and <a href="https://www.youtube.com/watch?v=D-hxSy7BFBk">Radio Campus Orléans</a>. His CIRM lecture <a href="https://www.youtube.com/watch?v=KoPkIChIs54"><em>Deux ou trois choses que je sais d&#8217;elle : la logique</em></a> (2022) gives his broader view of logic, and his Roma Tre seminar <a href="https://www.youtube.com/watch?v=k1caYYWsfy4"><em>La logique déconfinée</em></a> (2020) a more technical account of the same views.</li>
-
-
-
-<li>Gabriele Lolli, <em>Matematica come narrazione</em> (il Mulino, 2018), <em>Premessa</em>, p. 7 onward; English translation <em>The Meaning of Proofs: Mathematics as Storytelling</em> (MIT Press, 2022). A detailed review by Miglena Asenova and Bruno D&#8217;Amore appeared in <em>La matematica e la sua didattica</em> 26(2) (2018), 311–316 (<a href="https://site.unibo.it/rsddm-dm/it/pubblicazioni/recensione-960-asenova-d-amore-recensione-a-lolli-2018-1.pdf/@@download/file/Recensione-960-Asenova-D-Amore-Recensione-a-Lolli-2018%5B1%5D.pdf">PDF</a>). His later article <a href="https://doi.org/10.33683/ddm.24.16.2"><em>Matematica e letteratura</em></a>, <em>Didattica della matematica</em> 16 (2024), 36–60 (open access under CC BY 4.0; <a href="https://mgubi.org/docs/zettels/a-living-scientific-record-assets/lolli-matematica-e-letteratura.pdf">PDF</a>, also on <a href="https://www.researchgate.net/publication/386105200_Matematica_e_letteratura">ResearchGate</a>), uses the example of Italo Calvino to argue that mathematics is narrative and that narrative can follow paths opened by mathematics, and draws consequences for teaching. The prime-number example above is my illustration of the connection.</li>
-
-
-
-<li>Italo Calvino, <em>Lezioni americane. Sei proposte per il prossimo millennio</em> (Garzanti, 1988); in English, <em>Six Memos for the Next Millennium</em>, translated by Patrick Creagh (Harvard University Press, 1988). These are the Charles Eliot Norton Lectures that Calvino prepared for 1985–86 and did not live to deliver. Each defends one quality of writing that he wished to hand on to the next millennium: lightness, quickness, exactitude, visibility and multiplicity. The sixth, on consistency, was never written. They are the Calvino of Lolli&#8217;s article, and the lecture on exactitude is close to what is said above about distillation. The sentence at the head of this essay is quoted by Lolli from Calvino&#8217;s <em>Saggi 1945–1985</em>, edited by Mario Barenghi (Mondadori, 1995), vol. 2, p. 1867; the translation is mine.</li>
-
-
-
-<li>Antonio Lerario, <a href="https://proofsandprompts.com/2026/11/09/the-shape-of-mathematical-knowledge/"><em>The shape of mathematical knowledge</em></a>, <em>Proofs and Prompts</em>, 9 November 2026: a proposal to reorganize mathematical knowledge into a shared, layered object with a formal core, and to rethink research programs, education, credit and refereeing around it. It starts from the same strain as this essay and gives more weight to formalization and to what machines may contribute.</li>
-
-
-
-<li><a href="https://opensheaf.org/opensheaf-specification-0.1.html"><em>OpenSheaf: an open format for document archives and collections</em></a>, specification, version 0.1 (draft), 13 November 2026, with a list of frequent questions and of use cases at <a href="https://opensheaf.org/">opensheaf.org</a>. It builds on the Oxford Common File Layout and the DataCite metadata schema; the first archive in this format is <a href="https://mgubi.org/papers/">mgubi.org/papers</a>.</li>
-</ul>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Crossposted from <a href="https://mgubi.org/docs/zettels/a-living-scientific-record.html">my blog</a>.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 13 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/05/a-living-scientific-record/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3834</post-id>	</item>
-		<item>
-		<title>Loss of openness of culture in Mathematics</title>
-		<link>https://proofsandprompts.com/2026/12/05/loss-of-openness-of-culture-in-mathematics/</link>
-					<comments>https://proofsandprompts.com/2026/12/05/loss-of-openness-of-culture-in-mathematics/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Communication]]></category>
-		<category><![CDATA[Community]]></category>
-		<category><![CDATA[Personal experience]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3880</guid>
-
-					<description><![CDATA[I want to share a recent experience and my thought process while reading an article with the help of AI, in the hope that others might also have had similar experiences.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">A graduate student in India</p>
-
-
-
-<p class="wp-block-paragraph">I want to share a recent experience and my thought process while reading an article with the help of AI, in the hope that others might also have had similar experiences. I was reading an article and at some point it mentioned an interesting theorem with a citation. Since I wanted to get a quick overview of proof rather than the full proof itself, I asked an AI model to explain the proof of the theorem hoping that it will explain the proof in the cited reference. Instead it generated simple alternative proof (which the model claims to be its own). This proof had a simple idea which could be used to solve an interesting open question mentioned later in the article.</p>
-
-
-
-<p class="wp-block-paragraph">Excited by the knowledge of simpler proof and its utility, I set out to write an email to authors of the article to let them know the easier proof. But, after some thought I decided not to send the email. Firstly, it is not clear how they will respond to the fact the proof was generated by AI. Will they be offended by the fact that I indirectly helped AI to create this simpler proof? These people are likely on many selection committees. After this correspondence, will they characterize me as a person who uses AI to solve their own research problems?</p>
-
-
-
-<p class="wp-block-paragraph">I would not have had any of these qualms if I came up with the proof myself.</p>
-
-
-
-<p class="wp-block-paragraph">This is just one instance of many facets of loss of open mathematics culture. Many mathematicians I know have stopped raising open questions in their papers. Others will not announce results unless they are out in print. Where are we headed?</p>
-
-
-
-<p class="wp-block-paragraph">Openness of the mathematical culture as opposed to competitive culture in other disciplines was one of the things I highly valued. It is especially valuable given that our community seems to have earned this culture: there are many famous stories of secretive behaviour of mathematicians in ancient times. I fear that we are losing this cultural openness and we need to actively define desirable modern cultural practices to protect the generous and open culture of mathematics.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 12 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/05/loss-of-openness-of-culture-in-mathematics/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3880</post-id>	</item>
 	</channel>
 </rss>

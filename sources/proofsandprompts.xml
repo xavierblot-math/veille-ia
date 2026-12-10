@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
 		<title>Discussion yes, but action too!</title>
 		<link>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/</link>
-					<comments>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/#respond</comments>
+					<comments>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/#comments</comments>
 		
 		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
 		<pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
@@ -223,14 +223,14 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4089</post-id>	</item>
 		<item>
 		<title>A Little Representation</title>
 		<link>https://proofsandprompts.com/2026/12/09/a-little-representation/</link>
-					<comments>https://proofsandprompts.com/2026/12/09/a-little-representation/#respond</comments>
+					<comments>https://proofsandprompts.com/2026/12/09/a-little-representation/#comments</comments>
 		
 		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
 		<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
@@ -307,7 +307,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/a-little-representation/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3936</post-id>	</item>
@@ -414,7 +414,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/why-bother-thinking/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
+			<slash:comments>25</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4085</post-id>	</item>
@@ -544,7 +544,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/feed/</wfw:commentRss>
-			<slash:comments>36</slash:comments>
+			<slash:comments>37</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4078</post-id>	</item>
@@ -839,7 +839,7 @@ understanding? Here are some comments on these questions and more.]]></descripti
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4041</post-id>	</item>

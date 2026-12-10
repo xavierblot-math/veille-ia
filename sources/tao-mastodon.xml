@@ -9,9 +9,15 @@
       <title>Terence Tao</title>
       <link>https://mathstodon.xyz/@tao</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 22:02:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:15:41 +0000</lastBuildDate>
     <webfeeds:icon>https://media.mathstodon.xyz/accounts/avatars/109/378/244/433/513/115/original/e7134404c3103f9a.jpg</webfeeds:icon>
     <generator>Mastodon v4.7.7</generator>
+    <item>
+      <guid isPermaLink="true">https://mathstodon.xyz/@tao/117758423297505445</guid>
+      <link>https://mathstodon.xyz/@tao/117758423297505445</link>
+      <pubDate>Wed, 09 Dec 2026 21:15:41 +0000</pubDate>
+      <description>&lt;p&gt;I recently recorded a video of myself reading through a short (AI-generated) paper giving a negative solution to the invariant subspace problem: &lt;a href="https://www.youtube.com/watch?v=uMrZxpr8gWE" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://www.&lt;/span&gt;&lt;span class=""&gt;youtube.com/watch?v=uMrZxpr8gWE&lt;/span&gt;&lt;span class="invisible"&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Inspired by this, Thomas Bloom has just recorded his own reading of a paper, this time on the chromatic number of the plane: &lt;a href="https://www.youtube.com/watch?v=2F9nhs3wjjs" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://www.&lt;/span&gt;&lt;span class=""&gt;youtube.com/watch?v=2F9nhs3wjjs&lt;/span&gt;&lt;span class="invisible"&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;I hope these sorts of videos, showing the process of mathematics rather than just the polished outputs, become more commonplace, now that we are in an era where the generation of such outputs are being increasingly divorced from the broader process of gaining mathematical understanding.&lt;/p&gt;</description>
+    </item>
     <item>
       <guid isPermaLink="true">https://mathstodon.xyz/@tao/117724632514727772</guid>
       <link>https://mathstodon.xyz/@tao/117724632514727772</link>
@@ -133,12 +139,6 @@
       <link>https://mathstodon.xyz/@tao/117237321472650215</link>
       <pubDate>Tue, 08 Sep 2026 20:32:38 +0000</pubDate>
       <description>&lt;p&gt;Working out whether a question is actually worth highlighting is a lengthy, deliberate, and subjective process, often informed by historical experience on what good mathematics was generated (or not generated) while working on earlier problems of this type.  In particular, being aware of the &amp;quot;difficulty landscape&amp;quot; in a field - what questions are very easy to answer with known methods, which ones can be solved but only with some effort, and which ones are impossible - is of crucial importance in making such determinations.  And some problems only become interesting after an external connection is made.  For instance, there could hypothetically be an unexpected connection between the Riemann zeta function and the 10^10^nth digits of pi for various n... at which point the previous question of determining the 10^10^10th digit suddenly becomes relevant again.  (I should emphasize though that this specific scenario is incredibly unlikely to actually be the case; I use it only as a hypothetical iilustration.)&lt;/p&gt;&lt;p&gt;Every new advance in mathematics, whether it comes from technique, technology, or infrastructure (such as access to libraries of past literature) reduces the difficulty of solving problems.  This is generally a good thing; but it comes at the cost of flattening out the difficulty landscape of a field, to the point where one can no longer discern its geometry to the extent that promising questions can be extracted within the range of applicability of the tool.  Often this effect is counteracted by the ability of such a tool to enlarge the radius of the sphere of results one can plausibly reach, creating new boundaries to fruitfully explore. (2/4)&lt;/p&gt;</description>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://mathstodon.xyz/@tao/117237320796901560</guid>
-      <link>https://mathstodon.xyz/@tao/117237320796901560</link>
-      <pubDate>Tue, 08 Sep 2026 20:32:28 +0000</pubDate>
-      <description>&lt;p&gt;I wrote recently about how the collection of good, fruitful open problems is now being mined in a non-renewable fashion, leading to the potential scenario of these problems becoming scarce.  This may seem unintuitive at first, since the set of possible problems one could ask is infinite.  Perhaps the following analogy can help: a country or region can suffer a critical shortage of drinking water while simultaneously being surrounded by a massive ocean.&lt;/p&gt;&lt;p&gt;One can easily generate any number of open problems in mathematics at will, such as working out the 10^10^10th digit of pi.  But the vast majority of such problems are not worth focusing attention on: they show no particular propensity to reveal any further insights or connections to other questions, or may either be too easy or too impossible relative to known techniques to learn anything from the exercise.  (1/4)&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

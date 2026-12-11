@@ -6,7 +6,34 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 04:42:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 04:42:44 +0000</lastBuildDate>
+<item>
+<title>Digest — 11 December 2026 (2 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-11</link>
+<guid isPermaLink="false">veille-ia-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from Xena (Kevin Buzzard), Gowers's Weblog, Terence Tao's blog or Terence Tao on Mastodon.</em></p>
+
+<h3>Proofs and Prompts (Antoine Song, Caltech) — <a href="https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/">Out of artificial paradises</a></h3>
+<ul>
+<li>Song writes as if advising his younger self: since last summer he believes much of mathematical creativity can be mechanized, which makes it nearly impossible to credit researchers fairly for original ideas. He predicts a shift from an "age of creativity" to an "age of responsibility", in which researchers are valued for being accountable for ideas rather than for originating them.</li>
+<li>Taking Baudelaire's <em>Les paradis artificiels</em> and von Neumann's warning about mathematics drifting from its empirical roots as starting points, he argues that a flood of AI-generated results could make abstract mathematics self-referential. Taste would then be shaped by algorithms and engagement. He sees this as a structural loss of autonomy, distinct from loss of motivation or understanding.</li>
+<li>His proposed remedy is "human-centered mathematics": stable matching (Gale–Shapley, Roth), the Arrow and Gibbard–Satterthwaite impossibility theorems, gerrymandering detection, differential privacy, fairness impossibility results (COMPAS), and formal foundations for AI safety. In these areas human accountability and real stakes remain essential.</li>
+<li>He engages with Duminil-Copin, Marcolli, Kamgarpour and Loh. He urges hiring committees and top journals to take interdisciplinary work seriously, and says universities and journals are reacting too slowly to what junior researchers face. He also suggests credit for talks, e.g. via the new journal <em>Mathematical Discourse</em>.</li>
+<li>👉 Worth reading in full: a French geometric analyst's candid career reflection, with direct consequences for how to advise PhD students and early-career mathematicians today.</li>
+</ul>
+
+<h3>Proofs and Prompts (Andrew Barsky &amp; Leonora Krajina, Jagiellonian University) — <a href="https://proofsandprompts.com/2026/12/10/plaigirism-announcement/">plAIgirism announcement</a></h3>
+<ul>
+<li>Two PhD students announce <a href="https://plaigirism.neocities.org/">plAIgirism</a>, a website that catalogues public allegations of misconduct by AI companies in mathematics. They do not vouch for the claims themselves.</li>
+<li>Their hypothesized mechanism: a mathematician's unpublished work, entered into a chatbot, ends up in training data. Company staff then prompt a new model on the same problem and announce the output as an AI discovery, without crediting the original author.</li>
+<li>The list covers four kinds of case: training on others' results, unattributed reuse of known methods with large amounts of compute, uncredited prior work, and unethical pressure on mathematicians. Human–AI collaborations are deliberately excluded.</li>
+</ul>
+
+<p><em>Source status: all sources fetched successfully.</em></p>
+]]></description>
+</item>
 <item>
 <title>Digest — 10 December 2026 (3 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-10</link>
@@ -801,46 +828,6 @@
 <li>The author mocks the techno-optimist, moralist and doomer camps alike, and condemns today's rush to have AI one-shot famous conjectures for arXiv. They also note that there is no guidance yet for this hiring season.</li>
 <li>The author is leaving academia but will keep doing mathematics for pleasure. They suggest using AI as a Socratic partner to build understanding.</li>
 <li>👉 A sharp junior view on hiring, journals and supervision responsibilities, with many French references.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 11 November 2026 (4 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-11</link>
-<guid isPermaLink="false">veille-ia-2026-11-11</guid>
-<pubDate>Wed, 11 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers.</em></p>
-
-<h3>Proofs and Prompts (Antonio E. Porreca) — <a href="https://proofsandprompts.com/2026/11/10/why-we-should-reject-ai-in-academia/">Why we should reject AI in academia</a></h3>
-<ul>
-<li>A maître de conférences at Aix-Marseille argues that AI-generated papers, prompted by OpenAI's release of 722 such "papers" vetted by an advisory group (AGMAI), should not be treated as legitimate research.</li>
-<li>His case: these texts ignore academic norms (citing, not scooping, collaborating, writing in good faith), and researchers have a right, even a duty, not to cite or referee them.</li>
-<li>Main worry is the pipeline: if students and juniors lean on LLMs, no new experts will form, and current experts will lose their skills over time.</li>
-<li>He also calls on colleagues doing research on generative LLMs to switch fields.</li>
-<li>👉 A sharp anti-AI position from inside the French community, with direct points about students and PhD training.</li>
-</ul>
-
-<h3>Proofs and Prompts (Jonathan Noel) — <a href="https://proofsandprompts.com/2026/11/10/im-giving-my-theorems-away/">I’m giving my theorems away</a></h3>
-<ul>
-<li>Noel (Victoria) describes a wasteful race: many people get the same AI proof of an open problem, keep it secret, and rush to post it on arXiv first.</li>
-<li>He traces this to three habits: publishing only polished drafts, treating co-authorship as sacred, and always crediting whoever generated the proof.</li>
-<li>His experiment, proofsandpeople.org, lists AI-generated proofs not yet understood by humans as open "projects" with a leader and a team who digest them and write them up with shared credit. He seeded it with 10 projects and is giving 8 of them away.</li>
-<li>He also has a cost reason: he dropped from a $200 to a $20 ChatGPT plan. Links to related essays by Litt, Kra, Trombetti and Morris.</li>
-</ul>
-
-<h3>Proofs and Prompts (Carla Cederbaum) — <a href="https://proofsandprompts.com/2026/11/10/quo-vadis-mathematics/">Quo vadis, Mathematics?</a></h3>
-<ul>
-<li>A Tübingen differential geometer (mathematical relativity) argues that human-to-human mentoring, feedback and peer support are what the AI debate overlooks.</li>
-<li>Practical ideas: students defend homework orally in front of a TA, "ask a human first" study rooms, more interactive classes, and local panels on when AI use helps learning.</li>
-<li>She also asks mathematicians to explain publicly why mathematics and trained mathematicians matter, partly to protect teaching and research funding. Also published in the DMV Mitteilungen.</li>
-<li>👉 Useful concrete ideas for teaching and PhD supervision.</li>
-</ul>
-
-<h3>Terence Tao — <a href="https://terrytao.wordpress.com/2026/11/10/six-math-essentials-now-available/">“Six Math Essentials” now available</a> (also <a href="https://mathstodon.xyz/@tao/117593458177772386">on Mastodon</a>)</h3>
-<ul>
-<li>Tao's popular mathematics book is now out in print, digital and audiobook formats.</li>
-<li>The post gathers reviews (New Scientist, Publishers Weekly, Library Journal), an excerpt with a podcast on Science Friday, and interviews with Numberphile and Big Think.</li>
 </ul>
 ]]></description>
 </item>

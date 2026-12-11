@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Wed, 09 Dec 2026 02:38:22 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 03:49:12 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -23,7 +23,7 @@
 <site xmlns="com-wordpress:feed-additions:1">817149</site><cloud domain='terrytao.wordpress.com' port='80' path='/?rsscloud=notify' registerProcedure='' protocol='http-post' />
 <source:cloud xmlns:source='https://source.scripting.com/'>https://terrytao.wordpress.com/?rsscloud=notify</source:cloud>
 <image>
-		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs0.wp.com%2Fi%2Fwebclip.png</url>
+		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs2.wp.com%2Fi%2Fwebclip.png</url>
 		<title>What&#039;s new</title>
 		<link>https://terrytao.wordpress.com</link>
 	</image>
@@ -60,7 +60,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>19</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18823</post-id>
@@ -75,7 +75,7 @@
 		
 		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
 		<pubDate>Sat, 05 Dec 2026 23:00:14 +0000</pubDate>
-				<category><![CDATA[Uncategorized]]></category>
+				<category><![CDATA[opinion]]></category>
 		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18754</guid>
 
 					<description><![CDATA[Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Assessment A Statement on Hiring in Theoretical Computer Science (a petition inspired by this report on AI and TCS) AHM Recommendations on Hiring, Tenure, and Promotion David Bessis, &#8220;Beyond the theorem economy&#8221; (see also this [&#8230;]]]></description>
@@ -114,7 +114,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
+			<slash:comments>33</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18754</post-id>
@@ -209,7 +209,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18793</post-id>
@@ -343,7 +343,7 @@ If we do not form an opinion on our own cognition, someone else already has one.
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/feed/</wfw:commentRss>
-			<slash:comments>23</slash:comments>
+			<slash:comments>24</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18809</post-id>
@@ -527,7 +527,7 @@ Times of change can be unsettling, but they are also an <a href="https://terryta
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/feed/</wfw:commentRss>
-			<slash:comments>66</slash:comments>
+			<slash:comments>67</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18775</post-id>

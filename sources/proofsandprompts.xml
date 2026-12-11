@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Sun, 06 Dec 2026 19:11:34 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 13:15:46 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,148 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>AI-generated proofs commentary</title>
+		<link>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/</link>
+					<comments>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Initiatives]]></category>
+		<category><![CDATA[Digestion]]></category>
+		<category><![CDATA[Evaluation]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4384</guid>
+
+					<description><![CDATA[“It is clear by now that the AI revolution has forced mathematicians to rethink their activity quite in depth. A good way to start this rethinking is by assessing lucidly the capacity of frontier AI models, and by not underestimating once more their future evolution. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a>, Professor at Sorbonne Université and NYU Courant</p>
+
+
+
+<p class="wp-block-paragraph">It is clear by now that the AI revolution has forced mathematicians to rethink their activity quite in depth. A good way to start this rethinking is by assessing lucidly the capacity of frontier AI models, and by not underestimating once more their future evolution. Such an assessment, which is the goal of this project, will hopefully help the mathematical community try to retake control over its destiny.</p>
+
+
+
+<p class="wp-block-paragraph">The recent AI-generated proofs, among them OpenAI’s forced Navier–Stokes blowup and its release of 6 October, caused a lot of uproar, and the papers were for instance called “incomprehensible”, “alien”, or “toxic waste”.</p>
+
+
+
+<p class="wp-block-paragraph">Once experts had had time to study them, I emailed some of them that I knew had been looking into them, with the same open-ended questions and requesting only informal answers. I thank the contributors, who agreed to let me reproduce their commentaries.</p>
+
+
+
+<p class="wp-block-paragraph">I am aware that we’re only at the beginning of this reading and digestion process, and so I plan on adding some others (if you wish to contribute, please contact me directly by email — mylastname at cims dot nyu dot edu).</p>
+
+
+
+<p class="wp-block-paragraph">To read the commentaries, together with my personal takeaways, please go to <a href="https://serfatysylvia.github.io/AI-proofs-commentary/">AI-generated proofs commentary</a>.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 6 December 2026, revised 8 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4384</post-id>	</item>
+		<item>
+		<title>We are being too defensive about mathematics and AI</title>
+		<link>https://proofsandprompts.com/2026/12/11/we-are-being-too-defensive-about-mathematics-and-ai/</link>
+					<comments>https://proofsandprompts.com/2026/12/11/we-are-being-too-defensive-about-mathematics-and-ai/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Discovery]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4034</guid>
+
+					<description><![CDATA[The title is meant in two ways. First, mathematics should not be cast as merely a problem-solving activity, at the expense of mathematical discovery. Second, AI is based on mathematics to a larger extent than is generally acknowledged. Mathematicians could play a role in developing radically improved AI systems, in particular ones that are safer and more energy efficient.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://www.unige.ch/~karlssob/">Anders Karlsson</a>, Professor at the <a href="https://www.unige.ch/math/">University of Geneva</a> and <a href="https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/mathematics-and-statistics?gad_source=1&amp;gad_campaignid=24322983033&amp;gclid=CjwKCAiAlKrYBhBuEiwA4o3xoxcZ5wr2dyf-dk6MhZ7UOpunreqdiI7QyigdG0QxNP_stwBYwAiJQxoClHgQAvD_BwE">Uppsala University</a></p>
+
+
+
+<p class="wp-block-paragraph">In some current writing and public discussion about mathematics and AI, I feel that mathematics is implicitly reduced largely to solving prescribed problems. Yes, most of us emphasize the importance of understanding, but mostly in the context of a solution or a proof. Where, in this account, is mathematical discovery? This art and science include proving an entirely unanticipated theorem, formulating a far-reaching conjecture, conceiving an insightful definition or dreaming up new territory for exploration. Examples could include Artin’s reciprocity law, the Weil conjectures, the Atiyah-Singer index theorem, Grothendieck’s theories, Mostow rigidity, and the Langlands program. These developments were driven less by attempts to solve a specific item on a problem list than by efforts to understand mathematical phenomena and uncover new connections, building on earlier work. New discoveries are made throughout everyday mathematical research. One should ask from where do questions and problems originate?</p>
+
+
+
+<p class="wp-block-paragraph">By reducing our field to solving predefined problems, we place ourselves at a relative disadvantage compared with the current AI systems. The general public and decision makers may conclude, after perhaps an initial sympathetic response, that we are not of much use, except for understanding and organizing the AI-generated proofs and teaching mathematics to the next generation. Alternatively, we may defend mathematics as a kind of art form or human activity that has value of its own deserving support. I think this is too defensive.</p>
+
+
+
+<p class="wp-block-paragraph">There is an aesthetic component to the search for general structures through analogy, intuition, and imagination. Since aesthetics is also linked to emotions, there may be no easy way to encode mathematical aesthetic judgements in terms of a reward function for reinforcement learning. Some proofs provided by the current AI are not very intuitive or conceptual. Therefore, if Hardy was right with his dictum “Beauty is the first test: there is no permanent place in the world for ugly mathematics”, humans may have an advantage here.</p>
+
+
+
+<p class="wp-block-paragraph">Even if AI were to outperform humans in every aspect of doing mathematics, it would still be misleading, perhaps harmful, to give the public the impression that mathematical research consists merely of solving problems, even if we are careful to emphasize the importance of understanding the solution.</p>
+
+
+
+<p class="wp-block-paragraph">A second way in which we undersell mathematics is by overlooking the fact that the ideas and methods behind the current AI are mathematical. The present technology has stunning capabilities and can indeed aid mathematical discovery. But there are severe problems such as safety and energy consumption. Neural networks are certain compositions of relatively simple maps, both linear and nonlinear. The terminology is somewhat misleading: neural networks, including those used in large language models, are very different from biological brains. Other important mathematical ingredients come from statistics, optimization and dynamic programming.</p>
+
+
+
+<p class="wp-block-paragraph">AI models that improve their own performance may continue to rely on essentially the same underlying ideas and architecture. Could radically new methods, coming from advanced mathematics, create alternative AI systems that are better performing, in particular safer and more energy efficient?</p>
+
+
+
+<p class="wp-block-paragraph">Our capacity to participate in mathematical discovery, to choose research directions, and to judge their significance is paramount. Any account of mathematical research ought to reflect its full contribution, which includes developing concepts, recognizing fruitful questions, revealing connections, and opening directions whose importance may not yet be apparent. In order to secure funding in the long term, we cannot allow ourselves to be defined merely as solvers of problems, expositors and teachers, as fundamental as these activities are. We should speak more often and confidently about mathematical discovery.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity is-style-dots"/>
+
+
+
+<p class="wp-block-paragraph">See other posts in this blog for deeper discussions on:</p>
+
+
+
+<p class="wp-block-paragraph">&#8211; <a href="https://proofsandprompts.com/2026/10/05/ aesthetics-judgement-in-mathematics/">aesthetics in mathematics</a></p>
+
+
+
+<p class="wp-block-paragraph">&#8211; <a href="https://proofsandprompts.com/2026/08/14/ mathematicians-machines-and-the-earth/">energy consumption of AI</a></p>
+
+
+
+<p class="wp-block-paragraph">&#8211; <a href="https://proofsandprompts.com/2026/09/24/all-the-math-we-will not-see/">my first point</a>.</p>
+
+
+
+<p class="wp-block-paragraph">There are many older pre-AI references, one could refer to, Thurston’s writings is one source, others could be</p>
+
+
+
+<p class="wp-block-paragraph">&#8211; Sullivan, Dennis, Simplicity is the point. In: Simplicity: ideals of practice in mathematics and the arts, 269–274. Math. Cult. Arts, Springer, Cham, 2017. Or see <a href="https://www.youtube.com/watch?v=ixc0TNfT0ks">this talk</a>.</p>
+
+
+
+<p class="wp-block-paragraph">&#8211; For young mathematicians, there are excellent advice in <em>The Princeton Companion to Mathematics, ed. T. Gowers, 2008, pp 1000-1010</em>. The essay that perhaps is the most connected to the above discussion is <a href="https://zw-zhu.github.io/Advice_to_a_Young_Mathematician.pdf">the one by Sir Michael Atiyah</a>.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 22 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/11/we-are-being-too-defensive-about-mathematics-and-ai/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4034</post-id>	</item>
+		<item>
 		<title>Out of artificial paradises</title>
 		<link>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/</link>
 					<comments>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/#comments</comments>
@@ -353,7 +495,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/10/plaigirism-announcement/feed/</wfw:commentRss>
-			<slash:comments>29</slash:comments>
+			<slash:comments>41</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4172</post-id>	</item>
@@ -553,7 +695,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4089</post-id>	</item>
@@ -874,7 +1016,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/feed/</wfw:commentRss>
-			<slash:comments>40</slash:comments>
+			<slash:comments>41</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4078</post-id>	</item>
@@ -1087,170 +1229,5 @@ understanding? Here are some comments on these questions and more.]]></descripti
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4059</post-id>	</item>
-		<item>
-		<title>Discovering, knowing, inhabiting: the Realm of Mathematics after the Riemann Hypothesis</title>
-		<link>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/</link>
-					<comments>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Philosophy]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4041</guid>
-
-					<description><![CDATA[A beautiful waterfall marked on the map, but in which no one has ever bathed, is it truly a waterfall? Or is it a waterfall only in the memory of those who got wet in those cold waters and kept them with affection? The Realm of Mathematics is not made of the territories discovered or the maps that delimit it, but of the people who inhabit it.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://sigaa.unifei.edu.br/sigaa/public/docente/portal.jsf?siape=1896799">Artur César Fassoni</a>, Associate Professor at <a href="https://imc.unifei.edu.br/">Institute of Mathematics and Computer Science</a>, <a href="https://unifei.edu.br/">Federal University of Itajubá (UNIFEI)</a>, Brazil</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">The essay was originally written in Portuguese, and the ideas are my own. Claude was used for editing (suggestions on structure, transitions and wording), for checking the news items cited, and for the translation into English.</p>
-</div>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1565" height="880" data-attachment-id="4044" data-permalink="https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/kuppe_realm_of_mathematics_map/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?fit=1565%2C880&amp;ssl=1" data-orig-size="1565,880" data-comments-opened="1" data-image-title="Map of the Realm of Mathematics by Martin Kuppe" data-image-description="" data-image-caption="&lt;p&gt;Map of the Realm of Mathematics by Martin Kuppe.&lt;/p&gt;
-" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?fit=1024%2C576&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?resize=1565%2C880&#038;ssl=1" alt="A parchment-style fantasy map of mathematics. Regions are labelled as lands: the Plains of Analysis and Probabilistan in the north, the Tundra of Topology and the Hills of Differential Geometry in the west, the Woods of Algebraic Topology, the Califate of Al-Gebra, the Hills of Number Theory and the Swamps of Algebraic Geometry in the south and centre, and the Ocean of Logic and the Coast of Category Theory to the east." class="wp-image-4044" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?w=1565&amp;ssl=1 1565w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/11/kuppe_realm_of_mathematics_map.jpg?resize=1536%2C864&amp;ssl=1 1536w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption">Map of the Realm of Mathematics by Martin Kuppe.</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">I have always loved <a href="https://www.reddit.com/r/math/comments/2jpxyy/mathland/">the map of the Realm of Mathematics</a>, by Martin Kuppe, which draws Mathematics as a kingdom: the plains of Analysis, the swamps of Algebraic Geometry, the hills of Number Theory, the ocean of Logic. Not for the geography itself, but for what it reminded me of: the maps of Middle-earth and Narnia, and the adventures I lived in them as a child, with Tolkien and Lewis as portals to other worlds. They are imaginary worlds, which exist only for those who travel there, and yet they were often lived as more real than this one. The Realm of Mathematics too: how many times did the beauty, the drama and the imagination of the paths I walked in it make me feel more human?</p>
-
-
-
-<p class="wp-block-paragraph">I bring up this comparison because something serious is happening in the realm. For about a hundred years, the map advanced at a human pace and was relatively stable, with borders never crossed and regions only conjectured. That has changed. The machines did it, coming from the neighboring realm of Computer Science, forged from rare materials and an architecture that took a long time to reach, and loaded with advanced mathematical theories. In recent months, they have crossed mountains that our best diggers took years to cross, and returned with reports that no one can keep up with checking.</p>
-
-
-
-<p class="wp-block-paragraph">The reaction is the one you hear in department coffee rooms. Some want to ban the machines. Others want to divide the realm into territories with and without machines. Some say the realm is over, or close to it. And there are young people, and not only young people, looking for the way back through the wardrobe, toward banks and insurance companies.</p>
-
-
-
-<p class="wp-block-paragraph">I myself lived through a small version of this. In July, on vacation, I learned of the fall of the Jacobian conjecture, which so many colleagues in my department had studied for so long. I spent a whole morning thinking about what it would mean to be a mathematician, even though I am an applied mathematician and there are some differences. I stayed like that for two days, in a kind of small mourning, in the face of so many changes happening right before our eyes.</p>
-
-
-
-<p class="wp-block-paragraph">Little by little the sadness faded and I began following the discussions: I had never seen so much activity in the mathematical community. There are many points, all of them complex: energy consumption and environmental impacts, financial interests, equity of access, the possible harm to the cognitive fitness of new generations. There is also the question of whether AI merely interpolates what already exists (something like the convex hull conjecture) or is capable of creating something truly new. Even if it is only interpolation, it is mapping, on a large scale, a world we knew little about; only the future will tell whether it will create something beyond what we know. And there is the discussion about journals, peer review and graduate education in Mathematics. I will not discuss any of this here. I start from the assumption that, as in a Nash equilibrium, everyone or almost everyone will end up adopting AI, and that its use will be inevitable.</p>
-
-
-
-<p class="wp-block-paragraph">And then came the Riemann Hypothesis. As recently as August, Anthropic itself said it did not expect its techniques to lead to it; on November 20, Levent Alpöge announced a proof made with Claude, written in Lean with about 17 million lines, the equivalent of more than 250,000 pages, whose formal verification has already been confirmed, but which still needs to be digested and accepted by the community. The same day, in counterpoint, Ravi Vakil, president of the AMS, released a 940-page draft by Alessandro Masullo for the generalized hypothesis, the result of 12 years of work without AI, by a completely different path and privately reviewed by Brian Conrad, of Stanford. Problems have already been pointed out, curiously with the help of AI, although the path seems to make sense to those who know the area.</p>
-
-
-
-<p class="wp-block-paragraph">In the face of all this, what helped me get through this moment was recovering a little of what Mathematics was for me at the start of my undergraduate years, when I discovered things that others already knew but that I found beautiful, and understanding the difference between three verbs: to discover, to know and to inhabit.</p>
-
-
-
-<p class="wp-block-paragraph">After all, what makes this realm beautiful, my dear fellow citizens? The deep valleys of Dynamics, the mountain range of Differential Equations, the delicate waterfalls of Arithmetic? Each of us has favorite places, and I do not want to debate that here. Nor do I think the greatest beauty lies there. I dare say it is not in anything that exists in itself in the realm, but in us, who inhabit it, who experience and build, in the contours of each part, paths, lookouts and stories. A beautiful waterfall marked on the map, but in which no one has ever bathed, is it truly a waterfall? Or is it a waterfall only in the memory of those who got wet in those cold waters and kept them with affection? The Realm of Mathematics is not made of the territories discovered or the maps that delimit it, but of the people who inhabit it and the stories they build there.</p>
-
-
-
-<p class="wp-block-paragraph">Let me then distinguish the three verbs. To discover is to arrive at the truth. To know is to understand it. To inhabit is to make it a home: to walk through it, discuss it, teach it, connect it to what we already love. AIs can solve problems and discover answers to the questions we pose, and Lean can certify that a proof is logically sound; but neither can tell us why it is beautiful, nor make it ours. Logic certifies a truth; only inhabiting it lets us know it. A truth can be brought to light if it is discovered, but it can only be truly known if it is, in some way, inhabited.</p>
-
-
-
-<p class="wp-block-paragraph">If discovering falls more and more to the machines, our humility and our task will be to exchange the imperative of discovering for that of inhabiting: to understand what has been done, to map the new territories and, above all, to educate the new generations and convince them that there is still a great garden to be inhabited, cultivated and shown to others. Happy habitation.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 24 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/06/discovering-knowing-inhabiting-the-realm-of-mathematics-after-the-riemann-hypothesis/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4041</post-id>	</item>
-		<item>
-		<title>Marx and (A)I</title>
-		<link>https://proofsandprompts.com/2026/12/06/marx-and-ai/</link>
-					<comments>https://proofsandprompts.com/2026/12/06/marx-and-ai/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Labour]]></category>
-		<category><![CDATA[Philosophy]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3953</guid>
-
-					<description><![CDATA[As AI reshapes mathematics, the real divide is not between those who use it and those who refuse it. It is between those who control the tools and those whose work they transform. For precarious young researchers, the question is whether AI will reinforce academic hierarchies—or help us challenge them.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://sites.google.com/view/lucaslibassi/home-page">Lucas Li Bassi</a>, Postdoctoral Fellow at ICERM, Brown University</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">I declare that I have used an AI model to polish my text.</p>
-</div>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“The lower middle class, the small manufacturer, the shopkeeper, the artisan, the peasant, all these fight against the bourgeoisie, to save from extinction their existence as fractions of the middle class. They are therefore not revolutionary, but conservative. Nay more, they are reactionary, for they try to roll back the wheel of history. If by chance, they are revolutionary, they are only so in view of their impending transfer into the proletariat; they thus defend not their present, but their future interests, they desert their own standpoint to place themselves at that of the proletariat.”</p>
-<cite>— Karl Marx and Friedrich Engels, <em>The Communist Manifesto</em></cite></blockquote>
-
-
-
-<p class="wp-block-paragraph">I am not a philosopher by training: I have never formally studied philosophy. Yet I do love knowledge, and I have always been fascinated by the similarity of the Greek origins of the words <em>philosophy</em> and <em>mathematics</em>. I will leave the etymology to those who study languages. What I can speak about is my experience as a (relatively) young mathematician.</p>
-
-
-
-<p class="wp-block-paragraph">I earned my PhD almost three years ago. Since then, I have struggled, on and off, to find a secure academic position somewhere on this planet. Meanwhile, the world seems more willing to fund other kinds of work, and mathematics, the subject to which I have devoted the past twelve years, is being transformed by the rise of artificial intelligence.</p>
-
-
-
-<p class="wp-block-paragraph">I want to offer a perspective I rarely hear in the current debate. Too much of that debate is shaped by people who already enjoy the security of tenure. This privilege is usually hard-earned, but it remains a privilege. When your career depends on the next short-term contract, you may see the future of the profession differently.</p>
-
-
-
-<p class="wp-block-paragraph">Apparently, there are two factions: the AI horde and the villagers of the steppe who refuse to let it in. Their conflict is cast as David versus Goliath, and everyone is expected to side with David. But David, let us remember, was chosen by God and later became a king and conqueror. I do not believe in God; I believe in humanity.</p>
-
-
-
-<p class="wp-block-paragraph">I reject the idea that mathematicians who use AI and those who do not must stand on opposite sides. The system in which we work is already rotten. Why should our response to AI be to defend it? Why not use this technological upheaval to challenge the academic hierarchies that make so many of us precarious in the first place?</p>
-
-
-
-<p class="wp-block-paragraph">But there is a question we cannot dodge: who controls AI? Much of this technology is in the hands of a handful of private companies, while universities and funding bodies still decide whose research is valued and whose job is expendable. If AI merely makes precarious researchers cheaper and more productive, it will not liberate us; it will make the old system more efficient. A revolution worthy of the name must also challenge who owns these tools, who can access them, and who benefits from the knowledge and time they create. Otherwise, we risk replacing one set of masters with another.</p>
-
-
-
-<p class="wp-block-paragraph">Marx and Engels’s warning is valid still today: defending one’s present position is not the same as fighting for a better future. The master-slave dialectic is unfolding before our eyes. Will we allow AI to reinforce the existing relations of power, or will we use it to transform them?</p>
-
-
-
-<p class="wp-block-paragraph">Vive la révolution!</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 23 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/06/marx-and-ai/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3953</post-id>	</item>
 	</channel>
 </rss>

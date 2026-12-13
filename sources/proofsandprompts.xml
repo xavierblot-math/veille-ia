@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Fri, 11 Dec 2026 13:15:46 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 11:41:21 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,223 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>You are an adult, and I cannot keep holding your hand</title>
+		<link>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/</link>
+					<comments>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/#respond</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[AI companies]]></category>
+		<category><![CDATA[Critique]]></category>
+		<category><![CDATA[Ethics]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4097</guid>
+
+					<description><![CDATA[I believe this is a symptom of another, more insidious incorrect narrative: that whether or not to use LLMs in your research is a personal choice, and either choice should be respected equally by the community. Unfortunately, this view is irreparably flawed for a very simple reason: some choices are bad choices.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">A postdoc</p>
+
+
+
+<p class="wp-block-paragraph">I’ve noticed a narrative emerging recently which suggests that as a community, we need to ensure we aren’t too vocal about our AI concerns lest we incentivise undesirable behavior. In conversations both online and offline, over and over I have heard colleagues suggest that any public criticism of LLM use in research is a problem because it incentivises people to lie in their AI disclosures. I have encountered multiple claims that any measure which asks people to adhere to certain restrictions or reporting requirements in aspects of their LLM use is useless or purely symbolic because <a href="https://proofsandprompts.com/2026/10/19/contribution-credit-and-community/">someone might ignore them</a>. I have even heard suggestions that criticizing unscrupulous or undisclosed AI use in research is unfair to early career researchers, who stand to gain the most from engaging in these practices, because <a href="https://proofsandprompts.com/2026/10/24/on-disclosure-and-shame/">such criticism might make them feel bad about their actions</a>. I would like to offer a counternarrative:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>It is completely reasonable to expect a human adult not to commit professional misconduct.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Even when it would benefit them to do so. Even if people might get mad at them.</p>
+
+
+
+<p class="wp-block-paragraph">I bring this up not because it’s a complicated issue (see the bold text above) but because I believe it’s a symptom of another, more insidious incorrect narrative: that whether or not to use LLMs in your research is a personal choice, and either choice should be respected equally by the community. This is often presented as a sort of common-sense, middle-ground position (see, for example, the recent <a href="https://cn.math.cnrs.fr/Doc/Advice_CR2027.pdf">CNRS competition advice</a> which state that candidates will not be discriminated against for using AI in their research nor for refusing to use it). I can see why this narrative would be appealing; adopting it allows one to avoid taking a side. Unfortunately, this view is irreparably flawed for a very simple reason:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Some choices are bad choices. Good choices and bad choices should not be respected equally.</strong></p>
+
+
+
+<p class="wp-block-paragraph">“Now hold on,” you might be worrying. “Criticizing people’s individual choices is generally an unproductive strategy when dealing with a systematic issue. In the environmental movement, we realized long ago that shaming regular people for their personal fossil fuel consumption doesn’t have a meaningful impact on emissions, and it does give people the impression that the movement is too overwhelming to participate in.”</p>
+
+
+
+<p class="wp-block-paragraph">True. Criticizing people’s individual choices is generally an unproductive strategy when engaging <em>with the public</em> on a systematic issue. We are not the public in this situation, however. When I say to a colleague, “I think it is irresponsible for you to use LLMs in your research,” I am not saying to my neighbor, “I think it is irresponsible for you to drive your car to work.” I am a researcher, saying to another researcher, “I think it is irresponsible for you to use your position as a trusted public figure to launder this company’s reputation.” Does my neighbor’s car make a difference? In the grand scheme of things, no. Did the scientists who helped oil companies deny climate change make a difference? Yes, and the resulting blow to public trust also paved the way for a sequence of public health disasters and threats to democracy. We, trained STEM experts as a whole, still have not regained that trust.</p>
+
+
+
+<p class="wp-block-paragraph">I am not the first to say this, and I am sure I will not be the last, but I will reiterate it because it is of central importance: major AI companies are using their adoption in mathematics research as supporting evidence in a campaign to market their product as an alternative to skilled labor. There’s a lot I could say about the negative consequences we will all face if they succeed, but I think it’s more interesting to report the community’s views. At the time of writing, 67% of respondents to the <a href="https://community.futuresofmaths.com/">Future of Maths</a> poll agree with the assessment that technofeudalism is coming. 66% of us agree that LLMs are based on intellectual theft, 73% are concerned about the environmental effects of AI use, 84% fear that using LLMs will cause them to lose skills they currently possess, 68% believe that AI companies are deliberately disrupting the mathematical community for their own gain, and 83% think that AI-related issues for mathematics are of minor importance compared to the impact and risks of AI on society at large. I think that’s probably sufficient supporting evidence for the purposes of this post.</p>
+
+
+
+<p class="wp-block-paragraph">When you see major AI companies making an argument that their product must be better and smarter than humans because mathematicians are using it for their research, and you proceed to use it for your research, you are joining their public relations team. You are lending your professional credibility to their cause. Each of us was given an incredible opportunity, often using public money, to spend years studying a topic that most of us see beauty and wonder in. Most people never get that opportunity. Because you received this incredible opportunity and they did not, they are counting on you to represent mathematical happenings to them fairly and accurately. Ask yourself what you are communicating to them now. Is it your honest professional opinion that based on its performance in research mathematics, AI can and should replace humans? Is it your professional opinion that a Lean certificate confirming the Riemann Hypothesis is worth taking a step towards global technofeudalism? If not, you should probably not give AI companies the opportunity to present your views this way.</p>
+
+
+
+<p class="wp-block-paragraph">I cannot tell you that complicity in this marketing campaign violates the professional ethical standards of mathematics because we don’t officially have any. Using public money on AI licenses seems to me like it ought to be in violation of many grant agencies’ ethics policies, but they seem unwilling to enforce this, and I cannot make them. All I can say is that if you’re allowing AI companies to use you as a marketing tool, I think you’re betraying the public trust placed in you, I think you’re doing serious and active harm to society, and I think that’s pretty fucked up.</p>
+
+
+
+<p class="wp-block-paragraph">I have heard a lot of arguments about this, and after spending the last several months coddling my grown adult colleagues, I am out of patience.</p>
+
+
+
+<p class="wp-block-paragraph">“But I’m worried about my job security if I don’t publish enough papers!” Me too. I was worried about my job security before AI, and I’m sure I’ll be worried about it until the day they finally kick me out of here. You and I both knew this was an unstable career when we chose to pursue it. Abusing your current position for personal career gain is professional misconduct, and anxiety is not an excuse for it.</p>
+
+
+
+<p class="wp-block-paragraph">“But I think in an ideal world it could be used for some things without causing any problems!” That’s not relevant. We live in this world, where it is causing lots of problems.</p>
+
+
+
+<p class="wp-block-paragraph">“But people will be mad at me!” Probably. Sometimes doing the right thing means people will be mad at you. Doing something you know is wrong because you want to fit in with other people who are doing it is called succumbing to peer pressure, and it’s pretty universally regarded as something to be avoided.</p>
+
+
+
+<p class="wp-block-paragraph">“But I don’t want to have to prove lemmas!” Then why did you become a mathematician?</p>
+
+
+
+<p class="wp-block-paragraph">“But aren’t you curious what the answers to your favorite questions are?” Of course. Principles of research ethics don’t stop applying because you really really want to know.</p>
+
+
+
+<p class="wp-block-paragraph">I am not saying any of this because I am trying to make people who use LLMs in their research feel bad. I am saying it because it is true and important. If the points I’m raising here do make you feel bad, that is for you to investigate. You are an adult. If you do not know how to recognize your own conscience by this point in your life, I do not know how to help you.</p>
+
+
+
+<p class="wp-block-paragraph">There is exactly one counterpoint I am still sympathetic to.</p>
+
+
+
+<p class="wp-block-paragraph">“I don’t think anything I do will matter. Nothing any of us does matters. The world will keep on turning towards technofeudalism, and I am powerless to stop it. Public trust in experts is already hopelessly eroded. I wake up every day and feel like half the people around me are living in a completely different reality. I am not trained to do the kind of collective organizing or political advocacy we need right now; none of us are. It is too late, it is too much, and I am so tired.”</p>
+
+
+
+<p class="wp-block-paragraph">I do not have a perfect answer for this, but I’ll try my best. There’s a common saying that bravery is not the absence of fear but the choice to do the right thing despite it. I would like to offer an addition:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Hope is not the absence of despair, but the choice to do the right thing despite it.</strong></p>
+
+
+
+<p class="wp-block-paragraph">I wish I could tell you your despair is unwarranted, but I can’t. I feel it too. Please join me in doing the right thing anyway.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 28 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4097</post-id>	</item>
+		<item>
+		<title>What Can We Take from a Long AI Proof?</title>
+		<link>https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/</link>
+					<comments>https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[In practice]]></category>
+		<category><![CDATA[Digestion]]></category>
+		<category><![CDATA[Discovery]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4189</guid>
+
+					<description><![CDATA[“Trying to shorten long proofs produced with AI led me to mathematical tools I could use again. Sometimes I could take a tool straight to another problem. Sometimes I had to develop the idea further before it could answer a question the original tool did not reach. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">Anonymous, Independent researcher</p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph"><em>I posed the initial question and decided which problems and comparisons to try. I used AI to explore proofs, develop and check arguments, formalize some of the mathematics, and help draft and edit this essay.</em></p>
+</div>
+
+
+
+<p class="wp-block-paragraph">Trying to shorten long proofs produced with AI led me to mathematical tools I could use again. Sometimes I could take a tool straight to another problem. Sometimes I had to develop the idea further before it could answer a question the original tool did not reach.</p>
+
+
+
+<p class="wp-block-paragraph">When a manuscript claiming an AI-assisted proof of the Riemann hypothesis appeared, I wondered why the argument was so long. (A much shorter Lean formalization of the same theorems appeared after I wrote the first draft of this essay.) I had wondered the same thing about an earlier manuscript presenting a proof for Navier–Stokes. Mathematicians raised two concerns: proofs of that length are difficult to check by hand, and even a correct proof can be difficult to draw on in one’s own work. As I wondered how these manuscripts differed from conventional proofs, an analogy occurred to me. What if an AI had already found something like differentiation, but went back to an epsilon–delta argument every time it needed to take a derivative?</p>
+
+
+
+<p class="wp-block-paragraph">That analogy gave me something to look for. Differentiation does more than spare us repeated calculations: it tells us where a function increases or decreases and helps us find maxima and minima. Successive derivatives at a point also give us the coefficients of a Taylor series. Keeping just the first few terms can approximate a sufficiently smooth function near that point. Could a calculation in a long AI proof do something similar? Taking it out and making it reusable might shorten the original proof or solve another problem. Developing it further might let us tackle a problem the calculation could not handle at first.</p>
+
+
+
+<h2 class="wp-block-heading">A tool from shortening a proof about Brenier maps</h2>
+
+
+
+<p class="wp-block-paragraph">One example came from <a href="https://github.com/openai/math/tree/main/preprints/Sharp-One-Third-Stability-of-Brenier-Maps-September-25-2026">OpenAI’s September 25, 2026 manuscript</a>, released on October 6. It proves that for Brenier maps with a uniform source on a convex body, the stability exponent is <math data-latex="1/3"><semantics><mrow><mn>1</mn><mo>/</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>, and that no larger exponent works in general. The result bounds how much the optimal transport map can change when the target distribution changes. Think of a body divided into regions, each assigned to a destination. Change the amount to be sent to each destination, and the boundaries of the regions move. The original proof differentiates with respect to small changes to estimate their effect. I wanted to compare the two partitions directly, even when a cell on one side disappeared altogether.</p>
+
+
+
+<p class="wp-block-paragraph">Take two optimal transport partitions for a uniform mass distribution on a convex body contained in a ball of radius <math data-latex="R"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> about the origin. The destinations are the same, but the amounts sent to them may differ. Let <math data-latex="a_i,b_i"><semantics><mrow><msub><mi>a</mi><mi>i</mi></msub><mo separator="true">,</mo><msub><mi>b</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">a_i,b_i</annotation></semantics></math> be the masses of the two cells assigned to destination <math data-latex="i"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>, and let <math data-latex="A_i,B_i"><semantics><mrow><msub><mi>A</mi><mi>i</mi></msub><mo separator="true">,</mo><msub><mi>B</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">A_i,B_i</annotation></semantics></math> be their first moments, obtained by integrating position against the source measure over each cell. We found that</p>
+
+
+
+<div class="wp-block-math"><math display="block"><semantics><mrow><mrow><munder><mo movablelimits="false">∑</mo><mi>i</mi></munder></mrow><mfrac><mrow><mi>|</mi><msub><mi>A</mi><mi>i</mi></msub><mo>−</mo><msub><mi>B</mi><mi>i</mi></msub><msup><mi>|</mi><mn>2</mn></msup></mrow><mrow><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><msub><mi>b</mi><mi>i</mi></msub></mrow></mfrac><mspace width="0.2778em"></mspace><mo>≤</mo><mspace width="0.2778em"></mspace><msup><mi>R</mi><mn>2</mn></msup><mrow><munder><mo movablelimits="false">∑</mo><mi>i</mi></munder></mrow><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">(</mo><msub><mi>a</mi><mi>i</mi></msub><mo>−</mo><msub><mi>b</mi><mi>i</mi></msub><msup><mo form="postfix" stretchy="false">)</mo><mn>2</mn></msup></mrow><mrow><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><msub><mi>b</mi><mi>i</mi></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\sum_i \frac{|A_i-B_i|^2}{a_i+b_i} \;\leq\; R^2 \sum_i \frac{(a_i-b_i)^2}{a_i+b_i}.</annotation></semantics></math></div>
+
+
+
+<p class="wp-block-paragraph">A term is zero when both masses are zero. Apart from the radius <math data-latex="R"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>, the right side depends only on the cell masses in the two partitions. It controls the change in first moments without telling us how any boundary moved. An empty cell has no center of mass, but its first moment is still zero.</p>
+
+
+
+<p class="wp-block-paragraph">The original proof already had the midpoint coupling we needed. We used harmonic-mean weights for corresponding cells and compared the two partitions before taking a derivative. The resulting finite comparison replaced the steps that differentiate moving boundaries and solve for changes in cell mass. With the same typesetting and the midpoint-coupling proof included in both versions, the proof went from 18 pages to 14, with the scope of the theorem and the exponent unchanged.</p>
+
+
+
+<p class="wp-block-paragraph">I later used the same inequality in fluid dynamics. The idea of comparing two configurations directly also shaped my work on iterative methods in geometry and on numerical optimal transport.</p>
+
+
+
+<h2 class="wp-block-heading">What remains after a proof is shortened?</h2>
+
+
+
+<p class="wp-block-paragraph">Shortening an AI proof can reveal which parts of the argument stand on their own. If we state those parts as tools, other researchers can try them on new problems without having to work through the original proof.</p>
+
+
+
+<p class="wp-block-paragraph">I also tried shortening other AI proofs, working with AI. Shortening these AI proofs gave me new mathematical tools for tackling problems the original proofs were never meant to address. I obtained about ten follow-up results in areas including number theory, quantum theory, and optimal transport. I checked key results or proof steps in Lean, but independent specialists have not yet reviewed the work in full.</p>
+
+
+
+<p class="wp-block-paragraph">For more examples and detailed proofs, see the <a href="https://ai-proof-research.noblemink64.chatgpt.site/">research overview</a>, which collects the manuscripts and related notes.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 25 November 2026, revised 30 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4189</post-id>	</item>
+		<item>
 		<title>The Eden’s garden of mathematicians</title>
 		<link>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/</link>
 					<comments>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/#comments</comments>
@@ -206,7 +423,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4080</post-id>	</item>
@@ -262,7 +479,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3940</post-id>	</item>
@@ -313,7 +530,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4384</post-id>	</item>
@@ -649,7 +866,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4136</post-id>	</item>
@@ -1018,246 +1235,9 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/a-little-representation/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3936</post-id>	</item>
-		<item>
-		<title>Why bother thinking?</title>
-		<link>https://proofsandprompts.com/2026/12/08/why-bother-thinking/</link>
-					<comments>https://proofsandprompts.com/2026/12/08/why-bother-thinking/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Critique]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<category><![CDATA[Writing]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4085</guid>
-
-					<description><![CDATA[With the arrival of this new virtual deity, the erosion of imagination, of writing, of reading, of beauty, the horrors that are multiplying. But what does all this matter to a mathematician? Why bother thinking about all this?]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">A PhD student in the United States</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>A gripping example of how our thirst for knowledge and discovery lives out in a life-distancing ideological delirium, while life itself goes to hell in a thousand ways and is threatened with ultimate destruction.</em></p>
-
-
-
-<p class="wp-block-paragraph">Alexander Grothendieck (1971)</p>
-</blockquote>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>The question therefore is not so much whether we are the masters or the slaves of our machines, but whether machines still serve the world and its things, or if, on the contrary, they and the automatic motion of their processes have begun to rule and even destroy the world and things.</em></p>
-
-
-
-<p class="wp-block-paragraph">Hannah Arendt, The Human Condition (1958)</p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">We have finally rid ourselves of the <em>tedium</em> of thinking. We no longer have to spend hours or weeks, or even longer, ruminating on a question, <em>imagining</em> possible solutions until the fog finally dissipates and the picture becomes clear. We no longer have to talk to each other. At last, we can have the joy of ceasing to imagine, <em>to write</em>, and <em>to read</em>! Why write if this new stochastic god does it instantly? Why read that article if we can request a summary or extract what we need without laying a single glance on the document? Why suffer any longer in front of a paper, pencil in hand, alone with time and our minds in the world of ideas? Long gone is the <em>humility</em> that this craft once, tragically, taught us: that we cannot know everything, that there are things that elude us, corners of the mathematical universe that defy our understanding. (Think about it, some people once believed this was acceptable!)</p>
-
-
-
-<p class="wp-block-paragraph">And it is obvious that we must separate the great potential of this new deity to develop a form of <em>industrially produced</em> <em>mathematics</em> (that this sounds grimy and ugly does not bother much, because what do the aesthetics and beauty of a craft matter if what matters is <em>utility</em>, <em>functionality</em>, <em>effectiveness</em>, the catechism that this era has so aptly imposed?) from the horrors it may produce elsewhere, within the psyches of these children who lose their imagination and who already spend hours on end on the hamster wheel of recommendation algorithms; or these people who have surrendered their independence of thought, turning to this entity for <em>everything,</em> even love advice; or the already disturbing applications it has in the military-industrial complex (autonomous and biological weapons, etc.). After all, what does that matter to a mathematician? As far as their work and the tools they use are concerned, it should not matter. And in any case, why sit down at the table for a few minutes, in silence, without looking at the cell phone they&#8217;re constantly glued to, and think calmly about what&#8217;s happening? Why worry if it&#8217;s so easy to just go with the flow?</p>
-
-
-
-<p class="wp-block-paragraph">And now that the mathematical work of many students and professors consists of reading garbage produced <em>without</em> <em>heart</em>, <em>without soul</em>, <em>without effort</em>; now that the hard and thoughtful work of years and years has been ruined with an arrogant click; now that they spend most of their time absorbed and hypnotized in front of a screen, pressing keys &#8220;in search of a human understanding of the mysteries of the universe!&#8221; (click—another tab opens; the prompt: “Prove this theorem.” The response: “Here is the proof.” “Great! Now improve the phrasing, add an example, and write an introduction.” “Here you go.” “Brilliant, now explain this paragraph step by step”); now that the same tool they worship and to which they have surrendered their mental faculties and all the beauty this art held is the same one that deceives humans with videos and fake content on their social networks, that has driven young people to suicide, for whose training immense infrastructures are built next to houses where people can no longer sleep, or entire forests are cut down in the United States or Finland, or for which an immense quantity of chips are produced for its <em>metabolism</em>, for which entire mountains are razed in China and Peru in search of rare metals not only to make new trinkets but, why not, to be able to train this new deity and obtain a certificate consisting of 7 million lines of code that nobody really understands; now that all this is coming together, none of it moves us (rather, many become enthusiastic). And why should it move us? None of it makes us think about our behavior, our morality regarding our mathematical vocation and the delusional nihilism that is being imposed as the normal condition, which Nietzsche diagnosed long ago for Western civilization: “An age of barbarism is beginning, and science will be at its service.” And anyway, if we cannot do anything, if everyone is already using it, then we have to use it, right? Where&#8217;s the problem? If the big names are using it (‘We should make the most of AI in order to know more mathematics’), if the world&#8217;s great genius doesn&#8217;t stop to think for 5 minutes about these questions that some are alarmed by (<em>does the end justify the means?</em>), or find the will and the firmness to reject everything that this <em>fantasy made real</em>—of each of us having a <em>digital slave</em> at our beck and call—implies, why would we think differently?</p>
-
-
-
-<p class="wp-block-paragraph">And after hearing these warnings, these moral, social, philosophical, psychological, spiritual, and ecological considerations, when perhaps these people can finally see the world they live in illuminated, they will open their computers or turn on the cell phones they always carry with them (at this point, it is the phones that carry them), and perhaps with a bit of concern they will ask this demented power that has deprived them of their reasoning (because, again, why try to answer our own questions?): <em>how do we get out of this dead end using the same means that led us to it?</em> Thus, imagination is imprisoned by the invisible walls that have been erected everywhere; what good would such imagination be to us anyway? With all this, does it seem to you that unreason has finally taken hold of humankind and corrupted the beautiful faculty that distinguishes it (thinking)? After all, wasn&#8217;t that the goal? To renounce thinking and brutalize ourselves to death? And above all, what does all this have to do with mathematics and what we do, with what we decide to use or not use? What do all these risks matter, these ever-increasing risks that erode the human spirit every day, if we can finally save ourselves the work and effort of <em>thinking</em>, <em>imagining,</em> <em>doing mathematics</em>, <em>writing mathematics</em>, and <em>reading mathematics</em>? And in any case, would there be enough dignity and self-respect left to refuse this? There&#8217;s nothing to worry about; we don&#8217;t live in a <em>Brave New World</em>, and in any case, it&#8217;s too late to read Huxley himself:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>From the very beginning of the Industrial Revolution, [this evil genius] foresaw that men would be made so over-weeningly bumptious by the miracles of their own technology that they would soon lose all sense of reality. And that&#8217;s precisely what happened. These wretched slaves of wheels and ledgers began to congratulate themselves on being the Conquerors of Nature. Conquerors of Nature, indeed! In actual fact, of course, they had merely upset the equilibrium of Nature and were about to suffer the consequences. Just consider what they were up to during the century and a half before the Thing. Fouling the rivers, killing off the wild animals, destroying the forests, washing the topsoil into the sea, burning up an ocean of petroleum, squandering the minerals it had taken the whole of geological time to deposit. An orgy of criminal imbecility. And they called it Progress. Progress! [</em><math data-latex="\ldots"><semantics><mo lspace="0em" rspace="0em">…</mo><annotation encoding="application/x-tex">\ldots</annotation></semantics></math><em>]</em></p>
-
-
-
-<p class="wp-block-paragraph">Aldous Huxley, <em>Ape and Essence</em></p>
-</blockquote>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 28 November 2026.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph"><em>Additional thoughts (December 2):</em></p>
-
-
-
-<p class="wp-block-paragraph">Grothendieck reflects admirably on mathematical creativity in Récoltes et Semailles. The mathematician was not merely the discoverer of the thing itself, of the underlying relationships, of the hidden structures, the explorer launched into the jungle; no, the mathematician was, if it hasn&#8217;t been made clear, equally the <em>architect</em>, and this is key. It also implies a <em>style</em>, a <em>method of his own</em> (see the metaphor of the rising sea), a mental articulation of images, intuitions, and the very act of listening to things with <em>our ears</em> (see Grothendieck&#8217;s reflection on the notion of <em>motive</em> and <em>musical incarnations</em>; on creativity, see Fernando Zalamea, Synthetic Philosophy of Contemporary Mathematics). We must remember these words that have been forgotten:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph"><em>The structure of a thing is not something which it is possible for us to “invent”. We can only patiently unravel it, humbly get to know it and “discover” it. If there is any ingenuity involved in this line of work, and if we sometimes take up the role of a blacksmith or that of a tireless builder, it is never to “model” or to “construct” “structures” &#8211; they didn’t have to wait for us to exist, and to be precisely what they are! Rather, it is to express, as faithfully as we can, those things which we are in the process of scanning and discovering, the structure that is reluctant to surrender and which we attempt to grasp, fumblingly, and through a perhaps fledgling language. Thus we are constantly led to “invent” the language best suited to ever more finely express the intimate structure of mathematical things, and to “construct” by means of this language, slowly and from the ground up, the “theories” that are supposed to report what has been apprehended and seen. Underlying this process is a continual, uninterrupted back-and-forth motion between the apprehension of things and the expression of that which has been apprehended, through a language that grows finer and is created anew over time, under the constant pressure of immediate needs</em>.</p>
-
-
-
-<p class="wp-block-paragraph">Alexander Grothendieck, <em>Récoltes et Semailles</em></p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">Thus, linked to this art is a rich dialectic between discovering and creating. The undertaking that has been embarked upon and accepted by the supposed great minds of the world, and which we should be excited about, is to delegate both, to hand over the brush and the canvas, all the opportunities to use our imagination, to be creative. (And continuing on this point, must we remember the fine and colossal architecture, the beautiful profusion of creativity to attack the Weil conjectures? And what about Alain Connes and his proposal for the Riemann hypothesis? The paths, <em>even the ones that fail</em>, lead to new questions, to new worlds.)</p>
-
-
-
-<p class="wp-block-paragraph">This myopic fixation on proving theorems at all costs (as if mathematics and our craft were just that, which is simply foolish), regardless of anything else, not even whether this rate of destruction of nature and its acceleration, surely thanks to this new ‘advance of humanity’, will leave room for a ‘mathematics of the future’ that some are so concerned about. Mathematics of the future? Where? A future (or rather, sadly, already present) in which we consume irrational amounts of energy and water, destroy entire forests, in the midst of a sixth mass extinction of species, to train a god, to see him do what we loved, and to be able to dedicate our free time to him explaining it on our mini-screens? Or for what? To better understand the universe, whose stars we can no longer see because of our incandescent cities and the sheer number of satellites and space junk, and where, to top it all off, one of the owners of the world now intends to put data centers in space to further obscure our night sky? Is all this understandable? Can this absurdity be seen more clearly? This frenetic obsession with finding proofs without questioning for a minute the absurd and frankly humiliating means involved? And let me be blunt: using these chatbots entails a certain degree of voluntary reduction of one&#8217;s own consciousness, one&#8217;s own intelligence, an admission of defeat; it is ultimately resigning from thinking, and, in any case, killing the fraction of our being that wants to emerge from its vegetative state as a mere spectator. It is immersing oneself in non-thought. It is the deterioration of creativity, its ultimate fading away. It is, to put it bluntly, being nothing, reducing oneself to nothing. Without new and original perspectives, without finding our own words: mute and blind, then.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/why-bother-thinking/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4085</post-id>	</item>
-		<item>
-		<title>On awarding Levent Alpöge the Fields Medal</title>
-		<link>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/</link>
-					<comments>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Attribution]]></category>
-		<category><![CDATA[Credit]]></category>
-		<category><![CDATA[Critique]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4078</guid>
-
-					<description><![CDATA[“It seems to have become a common idea that Alpöge deserves a Fields Medal for solving the Riemann Hypothesis. The usual argument goes like this: when Mathematica was introduced, no one claimed that it was the end of the Fields Medal, even though there are equations that can be solved by using Mathematica which are not solvable by an unassisted human. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://www.lacl.fr/emmanuel.rauzy/">Emmanuel Rauzy</a>, Maitre de conférence at Université Paris-Est Créteil</p>
-
-
-
-<p class="wp-block-paragraph">It seems to have become a common idea that Alpöge deserves a Fields Medal for solving the Riemann Hypothesis.</p>
-
-
-
-<p class="wp-block-paragraph">The usual argument goes like this: when Mathematica was introduced, no one claimed that it was the end of the Fields Medal, even though there are equations that can be solved by using Mathematica which are not solvable by an unassisted human.</p>
-
-
-
-<p class="wp-block-paragraph">This idea is misguided, in the following way.</p>
-
-
-
-<h2 class="wp-block-heading">A fair contest?</h2>
-
-
-
-<p class="wp-block-paragraph">Consider first, for the sake of argument, that AIs are simply tools that help us do mathematics. If this is the case, we could end up in a situation where:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Different people, having access to the same tools, obtain results that vary widely in quality.</li>
-
-
-
-<li>We then reward those people who, despite having access to the same tools as other people, have obtained much better results.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">Notice that this is absolutely not the situation that we are faced with today. Alpöge has access to internal Anthropic models, and an unfathomable quantity of tokens. No one can say that someone else, with the same tools, would have done less. Of course, Alpöge is a very good mathematician, this should not be questioned, he has worked on the Riemann Hypothesis in his past “standard” academic mathematical life, and so we may be justified in believing that he was in fact better positioned than most to solve the Riemann Hypothesis given a very strong model and unlimited tokens.</p>
-
-
-
-<p class="wp-block-paragraph">Yet, we have no way of knowing what another mathematician would have done in his stead, and the results he has obtained may very well be the average result one produces, given access to unlimited tokens and computing power from the latest Anthropic model.</p>
-
-
-
-<p class="wp-block-paragraph">It would be unreasonable to hand out a Fields Medal “to Levent Alpöge, for smartly accepting a position in Anthropic”.</p>
-
-
-
-<p class="wp-block-paragraph">Of course, it would be naïve to think that the Fields Medals award ever was a “fair” contest. It is a well-documented fact that having had access to one of the top universities, having been trained by another Fields Medalist, having little to no teaching loads, all provide a sometimes-overwhelming advantage towards receiving the prestigious award.</p>
-
-
-
-<p class="wp-block-paragraph">Some would argue that everyone, no matter where they came from, still had a fighting chance, after all, thanks to SciHub and other similar websites, the majority of results were available for free.</p>
-
-
-
-<p class="wp-block-paragraph">Some would reply that this was a myth, made in order to keep everyone working quietly, like the myth of the self-made man.</p>
-
-
-
-<p class="wp-block-paragraph">I don’t know how “fair” the 68 Fields Medals that were awarded were. It seems people have considered them “fair enough” to be something worth keeping around. But we don’t have to settle this question anymore. It has stopped being relevant.</p>
-
-
-
-<p class="wp-block-paragraph">My point is that, with the Alpöge situation, the claim “everyone had a chance” becomes false, not because the probability of winning a Fields Medal is so low that we cannot talk of a fair contest (which some argue was already the case), but because that probability literally becomes zero. No amount of pretending or hypocrisy can overcome the blatant fact that without access to the model and the tokens Alpöge had, it is impossible to do what he did. Ramanujan started doing mathematics because he was lent A Synopsis of Pure Mathematics by G.S. Carr, no one will lend millions of dollars-worth of tokens to promising young mathematicians (prompt engineers?) in low-income countries.</p>
-
-
-
-<h2 class="wp-block-heading">Robot fights</h2>
-
-
-
-<p class="wp-block-paragraph">Now, we can also stop considering that AI is simply a tool that a mathematician uses to do mathematics. Models actually do the math for those using them.</p>
-
-
-
-<p class="wp-block-paragraph">Some of you may be aware that hundreds of videos of robot fights can be found on YouTube. Prizes are awarded to those whose robot comes out on top. What would one say to an engineer coming up to Mike Tyson, saying: “My robot is stronger than you, so I’m the better boxer of the two of us”?</p>
-
-
-
-<p class="wp-block-paragraph">It is very unclear that the human mathematical input will still remain relevant in AI-powered research. A boxing contest is not the same thing as a piloting contest of fighting robots, which is again not the same thing as a building contest of autonomously fighting robots.</p>
-
-
-
-<p class="wp-block-paragraph">Today, the famous “AI acknowledgments” that we find at the end of new preprints tell us whether or not an AI was involved in the creation of the article. In practice, the same acknowledgment can cover vastly different realities, and we cannot quantify the human input involved in a proof. To build on the analogy above: the presence or absence of AI acknowledgment should hopefully tell us whether we are watching humans or robots fighting. However, we are left with our own suppositions as to whether those robots are piloted, or are acting on their own. It is sometimes clear that the human input was minimal (high school students solving longstanding open problems). It is sometimes much harder to make out the process involved. And I am not convinced that a method can ever be found to actually guarantee that a result was obtained “with crucial human input involved”.</p>
-
-
-
-<p class="wp-block-paragraph">So, again, human boxing contest, piloted robots contest, autonomous robots contest.</p>
-
-
-
-<p class="wp-block-paragraph">The Fields Medal existed for the first kind of contest.</p>
-
-
-
-<p class="wp-block-paragraph">It can still exist in the second regime, as a piloting contest, even though we will have to admit that what receiving a Fields Medal means has changed.</p>
-
-
-
-<p class="wp-block-paragraph">And if we enter the third type of regime, it should simply cease existing, as the stock market does a sufficiently good job at awarding companies that produce the best AIs.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 25 November 2026, revised 28 November 2026.</p>
-
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/feed/</wfw:commentRss>
-			<slash:comments>42</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4078</post-id>	</item>
 	</channel>
 </rss>

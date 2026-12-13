@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
 		<title>The Eden’s garden of mathematicians</title>
 		<link>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/</link>
-					<comments>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/#respond</comments>
+					<comments>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/#comments</comments>
 		
 		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
 		<pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
@@ -206,7 +206,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4080</post-id>	</item>
@@ -262,7 +262,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3940</post-id>	</item>
@@ -313,7 +313,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4384</post-id>	</item>
@@ -1018,7 +1018,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/a-little-representation/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3936</post-id>	</item>
@@ -1255,7 +1255,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/08/on-awarding-levent-alpoge-the-fields-medal/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
+			<slash:comments>42</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4078</post-id>	</item>

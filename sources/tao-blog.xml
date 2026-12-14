@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Fri, 11 Dec 2026 03:49:12 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 22:10:46 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,6 +30,63 @@
 	<atom:link rel="search" type="application/opensearchdescription+xml" href="https://terrytao.wordpress.com/osd.xml" title="What&#039;s new" />
 	<atom:link rel='hub' href='https://terrytao.wordpress.com/?pushpress=hub'/>
 	<item>
+		<title>More posts, repositories, interviews</title>
+		<link>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/</link>
+					<comments>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comments</comments>
+		
+		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 22:07:23 +0000</pubDate>
+				<category><![CDATA[media]]></category>
+		<category><![CDATA[opinion]]></category>
+		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18826</guid>
+
+					<description><![CDATA[Elena Bunina and Alexei Miasnikov, &#8220;Viewpoint of Optimistic Mathematicians&#8220; Frank Calegari, &#8220;The future of math&#8220; &#8220;AI-generated proof commentaries&#8220;, curated by Sylvia Serfaty Some of my own interviews: “Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library &#38; Arboretum, Kansas City, December 3, 2026. &#8220;Reading the negative answer to the [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<ul class="wp-block-list">
+<li>Elena Bunina and Alexei Miasnikov, &#8220;<a href="https://maidenhead.solutions/blog/optimistic-mathematicians/">Viewpoint of Optimistic Mathematicians</a>&#8220;</li>
+
+
+
+<li>Frank Calegari, &#8220;<a href="https://galoisrepresentations.org/2026/12/12/the-future-of-math/">The future of math</a>&#8220;</li>
+
+
+
+<li>&#8220;<a href="https://serfatysylvia.github.io/AI-proofs-commentary/">AI-generated proof commentaries</a>&#8220;, curated by Sylvia Serfaty</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Some of my own interviews:</p>
+
+
+
+<ul class="wp-block-list">
+<li>“<a href="https://www.youtube.com/watch?v=lZ243NuKBHs">Six Math Essentials: An Evening with Fields Medalist Terence Tao</a>“, The Linda Hall: Science Library &amp; Arboretum, Kansas City, December 3, 2026. </li>
+
+
+
+<li>&#8220;<a href="https://www.youtube.com/watch?v=uMrZxpr8gWE">Reading the negative answer to the invariant subspace problem</a>&#8220;, from my personal Youtube channel, Dec 7, 2026.</li>
+
+
+
+<li>“<a href="https://www.youtube.com/watch?v=-txeHOqo4_Y">The Michael Jordan of Math Terence Tao on AI, Encryption &amp; Letting Kids Fail</a>“, interview with Ronny Chieng, The Daily Show, December 9, 2026.</li>
+
+
+
+<li>“<a href="https://www.youtube.com/watch?v=yANot0ZsjvQ">Is the Human Mind Ceding Center Stage?</a>“, in conversation with Brian Greene, World Science Festival, December 11, 2026.  (recorded, Nov 15, 2026).</li>
+</ul>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">18826</post-id>
+		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
+			<media:title type="html">Terry</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Anonymath.ai</title>
 		<link>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/</link>
 					<comments>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/#comments</comments>
@@ -60,7 +117,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
+			<slash:comments>34</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18823</post-id>
@@ -114,7 +171,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/feed/</wfw:commentRss>
-			<slash:comments>33</slash:comments>
+			<slash:comments>37</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18754</post-id>
@@ -527,7 +584,7 @@ Times of change can be unsettling, but they are also an <a href="https://terryta
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/feed/</wfw:commentRss>
-			<slash:comments>69</slash:comments>
+			<slash:comments>70</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18775</post-id>
@@ -724,61 +781,6 @@ We end this blog post with a short remark on the physical intuition behind this 
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18748</post-id>
-		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
-			<media:title type="html">Terry</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Even more posts, opinion pieces, interviews, and position statements</title>
-		<link>https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/</link>
-					<comments>https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/#comments</comments>
-		
-		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 01:19:10 +0000</pubDate>
-				<category><![CDATA[media]]></category>
-		<category><![CDATA[opinion]]></category>
-		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18674</guid>
-
-					<description><![CDATA[AHM Statement on the Announced Proof of the Riemann Hypothesis Positionen des Präsidiums der Deutschen Mathematiker-Vereinigung (DMV) zur Bedeutung Künstlicher Intelligenz für die Mathematik (Positions of the Presidium of the German Mathematical Society (DMV) on the importance of artificial intelligence for mathematics) Oxford Mathematics in Conversation on AI &#8211; Ben Green and James Maynard with [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<ul class="wp-block-list">
-<li><a href="https://www.ahmath.org/statements">AHM Statement on the Announced Proof of the Riemann Hypothesis</a></li>
-
-
-
-<li><a href="https://www.mathematik.de/dmv-blog/5362-dmv-pr%C3%A4sidium-zur-bedeutung-der-ki-f%C3%BCr-die-mathematik">Positionen des Präsidiums der Deutschen Mathematiker-Vereinigung (DMV) zur Bedeutung Künstlicher Intelligenz für die Mathematik</a> (Positions of the Presidium of the German Mathematical Society (DMV) on the importance of artificial intelligence for mathematics)</li>
-
-
-
-<li><a href="https://www.youtube.com/watch?v=2GsuvsEg28o">Oxford Mathematics in Conversation on AI &#8211; Ben Green and James Maynard with Jan Obloj</a></li>
-
-
-
-<li>Alexander Givental, &#8220;<a href="https://sumizdat.com/homepage/verity.pdf">The Queen of Sciences in the Age of Silicon</a>&#8220;</li>
-
-
-
-<li>Logan Graves, &#8220;<a href="https://logangraves.com/priest-monk-mathematician">Priest, Monk, and Mathematician</a>&#8220;</li>
-
-
-
-<li>Thore Husfeldt, &#8220;<a href="https://www.youtube.com/watch?v=CYMn0QZLzyY">The Collapse of the Proof Economy</a>&#8220;</li>
-
-
-
-<li>Masoud Kamgarpour, &#8220;<a href="https://sites.google.com/site/masoudkomi/whymath">Why mathematics?</a>&#8220;</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">As always, further links to relevant such pieces can be made as comments to this post.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/21/even-more-posts-opinion-pieces-interviews-and-position-statements/feed/</wfw:commentRss>
-			<slash:comments>46</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">18674</post-id>
 		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
 			<media:title type="html">Terry</media:title>
 		</media:content>

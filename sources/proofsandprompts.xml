@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
 		<title>You are an adult, and I cannot keep holding your hand</title>
 		<link>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/</link>
-					<comments>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/#respond</comments>
+					<comments>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/#comments</comments>
 		
 		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
 		<pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
@@ -142,7 +142,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>23</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4097</post-id>	</item>
@@ -423,7 +423,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4080</post-id>	</item>
@@ -479,7 +479,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
+			<slash:comments>13</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3940</post-id>	</item>
@@ -866,7 +866,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/10/out-of-artificial-paradises/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4136</post-id>	</item>

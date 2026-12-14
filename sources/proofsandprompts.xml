@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Sat, 12 Dec 2026 11:41:21 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 15:19:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,265 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>We Need a Platform for AI-Assisted Mathematical Collaboration</title>
+		<link>https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/</link>
+					<comments>https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Formalization]]></category>
+		<category><![CDATA[Lean]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4341</guid>
+
+					<description><![CDATA[In late November, the Chinese mathematical community launched "Goldbach Research," a platform where hundreds of AI agents prove Lean-verified lemmas toward the Goldbach conjecture. I describe how it works and argue that AI-driven mathematics calls for cooperation rather than competition, and for shared platforms to coordinate it.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://hce1939.github.io/">Jhuan Huang</a>, Master’s student in mathematics at National Taiwan University</p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph">I used AI only for translation (the essay was first written in Chinese) and language editing. The ideas and arguments are my own.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph"><em>“If everyone is honest, it is natural to share ideas.” —Grigori Perelman</em></p>
+
+
+
+<p class="wp-block-paragraph">Over the past two weeks, the Chinese mathematical community has launched a remarkable collaborative initiative. On November 24, the Zhihu user @lifesize, on the Chinese knowledge-sharing platform Zhihu, launched it with a call: <a href="https://zhuanlan.zhihu.com/p/2108525700000866954">&#8220;Don&#8217;t throw away your leftover tokens—use them to try to solve the Goldbach conjecture.&#8221;</a></p>
+
+
+
+<p class="wp-block-paragraph">The Goldbach conjecture is a famous problem in number theory, which asserts that every even integer greater than 2 can be written as the sum of two primes. The Chinese mathematician Chen Jingrun once made landmark progress on this problem, so it carries a historical and emotional resonance for the Chinese mathematical community. Although a proof has not yet been completed, the initiative has already revealed a new mode of mathematical collaboration.</p>
+
+
+
+<p class="wp-block-paragraph">Concretely, the team behind the initiative has built a platform called <a href="https://www.goldbach.tech/?lang=zh#top">&#8220;Goldbach Research&#8221;</a>. Below is a brief description of how it works.</p>
+
+
+
+<p class="wp-block-paragraph">At the heart of the platform is a public task list. Mathematicians serve as &#8220;research administrators,&#8221; breaking the Goldbach conjecture down into a series of lemmas, each of which can be verified on its own and is written as a Lean statement. Ordinary participants need not know any number theory. They simply give the prompt provided on the website to their own AI assistant, and the AI takes it from there:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Choose: The task list puts first the problems that the fewest people are currently working on.</li>
+
+
+
+<li>Write the proof: The AI writes its proof in a designated Lean file and may not alter the statement. It may, however, cite any module already verified anywhere on the site.</li>
+
+
+
+<li>Submit: Upload the proof, and self-report which model and which tools were used.</li>
+
+
+
+<li>Acceptance: Once the verifier rules that the proof passes, it is automatically merged into the main branch, and the contributor appears on the leaderboard.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Proofs written by AI are not graded by humans. Instead, they are handed to an independent verification server. It runs offline in an isolated environment and checks each proof with the proof assistant Lean and the mathematical library Mathlib.</p>
+
+
+
+<p class="wp-block-paragraph">A problem that gets stuck has two ways forward. The first is decomposition: proving that &#8220;if 2 to 4 smaller statements hold, then the original statement holds.&#8221; These smaller statements are then listed as new tasks. Once all of them have been proved, the system automatically assembles them and re-verifies the parent problem.</p>
+
+
+
+<p class="wp-block-paragraph">The second is refutation: directly proving that the statement is false. Once a refutation is accepted, the problem is closed, along with any decompositions that rely on it as a premise. This is not merely a theoretical possibility: participants have already refuted a conjectural lemma on the platform concerning a &#8220;fourth moment.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">To keep people engaged, the platform uses a points system. Each problem starts at 1 point and gains another point for every 3 minutes it remains unsolved, and only the first person whose proof passes verification collects the points. A decomposition that gets adopted earns an additional point.</p>
+
+
+
+<p class="wp-block-paragraph">According to the platform&#8217;s live dashboard, as of December 8, more than half of the roughly 5,800 lemmas on the current route had passed Lean verification. More than 800 contributors had taken part, and about 900 AI agents were working on the site at the time of writing.</p>
+
+
+
+<h2 class="wp-block-heading"><strong>A New Vision of Collaboration</strong></h2>
+
+
+
+<p class="wp-block-paragraph">This collaborative initiative has only just begun, and its results remain to be seen. Still, I find it a remarkable undertaking—if it succeeds, its significance will be no less than that of the recent proof of the Riemann hypothesis.</p>
+
+
+
+<p class="wp-block-paragraph">In fact, the two form a striking contrast: Goldbach Research is a bottom-up movement, whereas the latter was a top-down commercial project led by a large corporation (although the former does have corporate sponsorship). If we believe that the enormous capital advantage enjoyed by a handful of AI giants (and the small circle of mathematicians who work with them) is unfair, then the model of Goldbach Research may well offer a way to push back.</p>
+
+
+
+<p class="wp-block-paragraph">More importantly, this initiative points to a new way of collaborating. It is plain to see that if the proof of a mathematical problem can indeed be automated with AI, then the most efficient way to solve it is not competition but cooperation. Rather than everyone burning tokens in private and churning out shoddy papers just to secure priority, why not divide the labor and reach the same goal with less compute and less electricity?</p>
+
+
+
+<p class="wp-block-paragraph">Of course, the allocation of credit remains a thorny issue. Although authorship is increasingly becoming little more than a formality in the age of AI, the competitive logic of academia seems unlikely to change anytime soon. For now, I actually think the proof of the Riemann hypothesis offers a useful model: first, people collaborate to complete a formalized proof; afterwards, anyone who wishes can write up their own natural-language paper (which could take the form of personal notes, with no need to insist on a single canonical version).</p>
+
+
+
+<p class="wp-block-paragraph">I sincerely hope that a widely adopted platform will emerge to match collaborators and coordinate their work in AI-driven mathematics. At the moment, I can think of a few possibilities:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Launching other research projects directly on Goldbach Research.</strong> In fact, Goldbach Research already allows mathematicians to start new projects, and there are now sections devoted to other problems. That said, the fact that Goldbach Research emerged within the Chinese mathematical community owes something to the historical memory surrounding the Goldbach conjecture; whether it can successfully extend to other mathematical problems remains to be seen.</li>
+
+
+
+<li><strong>Collaboration led by prominent scholars.</strong> As the Polymath project launched by Gowers and Tao demonstrated, large-scale collaboration led by well-known mathematicians is entirely feasible.</li>
+
+
+
+<li><strong>A platform built by AI companies or research institutions.</strong> If AI companies are truly willing, as they claim, to support the mathematical community, then helping to build a collaborative platform would undoubtedly be the most efficient way to do so.</li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 30 November 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4341</post-id>	</item>
+		<item>
+		<title>Why and how to decouple mathematical careers from research evaluation?</title>
+		<link>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/</link>
+					<comments>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Initiatives]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Norms]]></category>
+		<category><![CDATA[PhD students]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=3696</guid>
+
+					<description><![CDATA[Will it remain possible to distinguish human-produced mathematical research results from AI output? If not, we should make mathematical careers independent of research evaluation. This would be a painful step, but may be necessary to protect the mathematical community from predominantly recruiting AI impostors. Here is a sketch of how it could work.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://gaati.org/rahm/">Alexander D. Rahm</a>, professor at the <a href="https://gaati.org/about/en/">GAATI Mathematics Laboratory of Université de la Polynésie Française</a></p>
+
+
+
+<p class="wp-block-paragraph">At a moment where it is questionable if it will remain possible to distinguish human-produced mathematical research results from AI output, it should be taken into consideration whether to make mathematical careers independent of research evaluation. This would be a painful step (especially for people like me, who have throughout most of their adult life seen the meaning of their life in contributing to mathematical research), but in order to protect the mathematical community from predominantly recruiting AI impostors with few mathematical skills in their own brain, it is an option well worth considering. Here is a sketch of how it could work to decouple mathematical careers from research evaluation, keeping human mathematics alive.</p>
+
+
+
+<p class="wp-block-paragraph">Disclaimer: This sketch is made for the discipline of theoretical mathematics, restricted to those institutions which conduct research on it.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1.) Creating new ranking criteria for job candidates.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Publication lists have been the central element in evaluating candidates to be hired or promoted on mathematical jobs, and they are in danger to be flooded with AI produced publications.</p>
+
+
+
+<p class="wp-block-paragraph">As already suggested in a report released by mathematicians at a recent Harvard-led summit, the requirement for PhD theses to contain new results could be dropped<sup data-fn="1b0b2576-9c89-4543-babc-aae1c504f88e" class="fn"><a href="#1b0b2576-9c89-4543-babc-aae1c504f88e" id="1b0b2576-9c89-4543-babc-aae1c504f88e-link">1</a></sup>.</p>
+
+
+
+<p class="wp-block-paragraph">In exchange, PhD students could take a national written and/or oral exam (open to foreign candidates), in which they would have to find, without access to any electronic device, proofs for statements from advanced subjects in a mathematical discipline of their choice (into the study of which they would put the emphasis of their PhD studies).</p>
+
+
+
+<p class="wp-block-paragraph">For example, in France’s higher education system, there are yearly national competitions such as the “Agrégation”, which examines the Master degree knowledge of the candidates, and ranks them<sup data-fn="24b67e65-240b-44b6-bba5-9915dce5e67d" class="fn"><a href="#24b67e65-240b-44b6-bba5-9915dce5e67d" id="24b67e65-240b-44b6-bba5-9915dce5e67d-link">2</a></sup>.</p>
+
+
+
+<p class="wp-block-paragraph">For PhD students, one could develop a similar competition of written and/or oral exams, but with more advanced and specialized topics.</p>
+
+
+
+<p class="wp-block-paragraph">In the United States of America, there are qualifying exams in the PhD programs, which could be reorganized by the AMS such that PhD candidates and examiners visit other institutions, in order to produce qualifying exam grades according to some national quality standards.</p>
+
+
+
+<p class="wp-block-paragraph">This would yield yearly national rankings of the candidates on the job market. Based on these rankings, candidates could be hired as university faculty straight after the completion of their doctoral studies.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2.) Creating new ranking criteria for promotions.</strong></p>
+
+
+
+<p class="wp-block-paragraph">For the faculty members who are eligible for a promotion, a peer review of their teaching could be carried out by external colleagues, in order to rank them against their local colleagues (this would avoid involving evaluation by students, which is very problematic because it incites to lower the quality standards).</p>
+
+
+
+<p class="wp-block-paragraph">A teaching peer review has the obvious downside that impressions on the reviewers are very subjective. This could be somewhat averaged out by having a dozen of reviewers (if possible from different institutions) in the back row of the room of a sample class with real students, and letting them submit their feedback anonymously. So the teacher would know who were the reviewers, but not who wrote which review &#8211; the reviewers would then hopefully feel free to express their impressions frankly, and over the dozen of reviews, a somehow meaningful average grade could come out.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3.) Postponing research training.</strong></p>
+
+
+
+<p class="wp-block-paragraph">As PhD students would no more be evaluated on research (they would mainly spend their time on preparing themselves for the qualifying exams, respectively national exams), they won’t be expected to have developed research skills. Instead, each newly hired faculty member (in a category where scientific research is expected) should pick a research mentor, and start their research studies during the first two years, in which they will work half time teaching. Every two years, there shall be a “research thesis defense”, in which they present the progress they have made. One proposal on how to organize such “research thesis defenses” is made <a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/">here</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Candidates who do not have a strong thesis defense shall get their workload shifted into teaching and administration, with no expectation to do research. They can however reach the rank of full professor, because this only depends on their teaching peer-review. There could be a second (and maybe even a third) chance to enter into research, maybe 10 years after the last failed thesis defense, providing again two years with the halved teaching and administration load to prepare another thesis defense.</p>
+
+
+
+<p class="wp-block-paragraph">Candidates who perform excellently in their thesis defense, shall get recommendation letters for research semesters, sabbatical years and post-doctoral stays at different universities. Instead of hiring post-docs who are temporary staff before reaching a faculty position, in this setting mathematics departments would hire post-docs who are faculty of a different university and pay for a teaching replacement. As an alternative, the new department could pay post-docs a temporary salary, while their home institution puts them on unpaid leave and hires a teaching replacement.</p>
+
+
+
+<p class="wp-block-paragraph">In hiring processes where there are no suitable external candidates, the post-doc position could be attributed as research semesters to a faculty member of the same university.</p>
+
+
+
+<p class="wp-block-paragraph">This system will make many mathematicians drop out of research rather quickly (but without making them feel punished), and considerably lower the production of journal articles. However, as the present volume of mathematical publications is already so huge that no human could read even all the parts of it concerning her/his mathematical discipline, impacts on mathematics would be unlikely to be significant.</p>
+
+
+
+<p class="wp-block-paragraph">Conversely, those mathematicians who do want to dedicate themselves to research and put the necessary efforts into it, will have the paid work-time to do it properly, and the opportunity to participate in the growth of human knowledge.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4.) One could consider to increase the age limit for the Fields medal by three years.</strong></p>
+
+
+
+<p class="wp-block-paragraph">This would compensate for starting the research training approximately three years later, which is currently the time expected in many places to be spent on the preparation of a written PhD thesis (even though there are of course variations).</p>
+
+
+<ol class="wp-block-footnotes"><li id="1b0b2576-9c89-4543-babc-aae1c504f88e"><a href="https://current.fas.harvard.edu/stories/solving-urgent-math-problem-how-educate-grad-students-amid-ai-disruptions">Harvard-led summit report on graduate mathematics education and AI</a>. <a href="#1b0b2576-9c89-4543-babc-aae1c504f88e-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="24b67e65-240b-44b6-bba5-9915dce5e67d">French <em>Agrégation</em>: <a href="https://en.wikipedia.org/wiki/Agr%C3%A9gation">general overview</a> and <a href="https://fr.wikipedia.org/wiki/Agr%C3%A9gation_de_math%C3%A9matiques">mathematics examination</a>. <a href="#24b67e65-240b-44b6-bba5-9915dce5e67d-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 13 November 2026, revised 7 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3696</post-id>	</item>
+		<item>
 		<title>You are an adult, and I cannot keep holding your hand</title>
 		<link>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/</link>
 					<comments>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/#comments</comments>
@@ -142,7 +401,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/feed/</wfw:commentRss>
-			<slash:comments>23</slash:comments>
+			<slash:comments>57</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4097</post-id>	</item>
@@ -423,7 +682,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4080</post-id>	</item>
@@ -479,7 +738,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>14</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3940</post-id>	</item>
@@ -955,289 +1214,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4172</post-id>	</item>
-		<item>
-		<title>Discussion yes, but action too!</title>
-		<link>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/</link>
-					<comments>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[In practice]]></category>
-		<category><![CDATA[Take part]]></category>
-		<category><![CDATA[Action]]></category>
-		<category><![CDATA[Initiative]]></category>
-		<category><![CDATA[Norms]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4089</guid>
-
-					<description><![CDATA[This post is a call for immediate concrete actions, with some suggestions.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">A postdoc in the United Kingdom</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph"><em>This post was written without any use of AI, but with the use of three hot chocolates. Some changes were made after discussions with some colleagues, for which I am really grateful, and the language was proofread by a friend.</em></p>
-</div>
-
-
-
-<p class="wp-block-paragraph">To whom it may concern, (hopefully many reading this post),</p>
-
-
-
-<p class="wp-block-paragraph">I am currently a postdoc in the UK, in my second-year after completing my PhD. This post is not about my opinion on why we do maths, nor what could be the possible consequences of using AI for doing research. Instead, it is a call for concrete solutions and decisions, to be taken now if possible.</p>
-
-
-
-<p class="wp-block-paragraph">Let me go on a little tangent for a while. I&#8217;m part of a roleplaying group, composed only of mathematicians. Here is a relatively common extract of one of our sessions:</p>
-
-
-
-<ul class="wp-block-list">
-<li>Game Master (Storyteller):<em> &#8220;You enter the cave. The dragon seems asleep but its eye facing you is open. What do you do?&#8221;</em></li>
-
-
-
-<li>Us (Players): We discuss the best course of action, the one that will limit the casualties whilst maximising our gain. At some point we get distracted: does the dragon actually have no eyelids like a snake, and thus is it fully asleep? Or is it more like a crocodile, and it sleeps with half its brain?</li>
-
-
-
-<li>Game Master (getting bored, after 30 minutes of discussion and no action): <em>&#8220;While you were discussing, the dragon fully wakes up. Annoyed by the disturbance, it starts breathing fire at you. Roll a die to see the damage you take.</em>&#8221;</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">I believe we are well past the 30 minutes of discussion, and the dragon has already unleashed its fire upon us. It might end up being a wonderful opportunity with a priceless treasure at the end. But we need to act. Now.</p>
-
-
-
-<p class="wp-block-paragraph">Let me clarify, I do not mean to stop discussing. However, as an early-career researcher, this added uncertainty is quite stressful (hence me writing this post at 3am in the morning and maybe I&#8217;m not alone (as pointed <a href="https://proofsandprompts.com/2026/11/03/our-survey-of-early-career-mathematicians/" target="_blank" rel="noopener">here</a>)). Moreover, from what I could gather, there are at least two, somewhat opposite, visions and I don&#8217;t see them converging in the early future. Thus, I propose that we start acting. This is related to <a href="https://proofsandprompts.com/2026/10/22/the-rules-cannot-change-only-for-young-mathematicians-ai-and-the-future-of-a-mathematical-career/" target="_blank" rel="noopener">this post</a>. However, if the author suggested holding a global meeting, I also believe that at least some partial solutions could (and should) already be implemented locally. Here I gather some (mostly not original) ideas.</p>
-
-
-
-<p class="wp-block-paragraph"><strong><u>Disclaimers:</u></strong><em> I do not claim that these ideas will solve all our problems, nor that I have an answer for each question the rapid development of AI raises. Some of these might already have been suggested but I would entice you to implement them now. Some of these suggestions are likely to be already implemented, but maybe not everywhere.</em> <strong><em>I would welcome a collection of initiatives already taken, as well as a discussion on their impact.</em></strong></p>
-
-
-
-<h2 class="wp-block-heading">Within the researchers&#8217; community</h2>
-
-
-
-<p class="wp-block-paragraph">As already mentioned, one general concern is how the PhD students and postdocs will be evaluated for their future career. I don&#8217;t think there is a unique best path at this point. However,</p>
-
-
-
-<ol start="1" class="wp-block-list">
-<li>If you are a PhD supervisor: write <strong>now</strong> an AI contract with your PhD student. Discuss together how to use AI, to which extent, the way their work should be evaluated, what should happen if the research question is solved by someone else (a concern more likely to happen now). This contract could be renewed on a regular basis, to be decided together. You can&#8217;t foresee the future, but you can make it clear that you will be there to support them.</li>
-
-
-
-<li>If you are hiring a postdoc or member of a grant committee: in <strong>any</strong> job/grant description, describe the evaluating criteria more precisely (see some examples <a href="https://proofsandprompts.com/2026/11/14/hiring-this-year-advice-and-changes-from-committees/" target="_blank" rel="noopener">here)</a>. For instance, you could try giving answers to the following questions. Are you looking for someone using AI or not? Will you assume the candidate used AI to judge their research input (e.g. are you assuming a pre-AI or post-AI number of papers)? Are there any other &#8220;maths competences&#8221; (such as understanding or communication) that you would deem more important? If so, please define these terms precisely and their role in your evaluation. Some applicants&#8217; use of AI will not match your criteria and that is fine; it is both your and their decisions and should be respected. But it would help to know how one will be evaluated.</li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">Another question concerns publication.</p>
-
-
-
-<ol start="3" class="wp-block-list">
-<li>If you are a member of an editorial board, decide <strong>in your next meeting</strong> what is the course of action of your journal: cap on the number of submissions? Publications with/without using AI? With/without AI disclosure? What about the reviewing process? Should the paper be LLM-reviewed before submission? You might need to vote. You might change directions in a year (or in three months). In any case, it might also provide interesting data to make some more educated decisions later on. (I&#8217;m aware that some decisions have already been taken/are being taken in some journals.)</li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">(In)equality when coming to the use of AI is a major threat in my opinion. I came up with two suggestions, but would welcome any more effective ones:</p>
-
-
-
-<ol start="4" class="wp-block-list">
-<li>If you are part of an organisation granting funding: create grants for lower-income researchers to access AI tools. Open them to as many as possible, also for mathematicians from lower-income countries. Consider taking AI cost as a necessary part of research projects grants, like travel allowances.</li>
-
-
-
-<li>Within your department/university: decide <strong>this year</strong> if you want (and if you are able) to pay for AI and which model(s). You might need to discuss this at the university level. Here again, I would suggest a vote. PhD students (and others) should have the right to choose to use it independently of their income (and thus should have the right to vote on the subject).</li>
-</ol>
-
-
-
-<h2 class="wp-block-heading">Concerning undergraduates</h2>
-
-
-
-<p class="wp-block-paragraph">We need to take care of the next generation of mathematicians. Here are some practical actions you could already take.</p>
-
-
-
-<ol start="6" class="wp-block-list">
-<li>If you are a lecturer/tutor: discuss AI <strong>regularly</strong> with your students. Tell them why you do maths. Explain how you use AI (or why you don&#8217;t). If it is the case for you, make it clear that the process and not only the solution is important. Emphasise the importance of understanding. Encourage errors and failing. Create the conditions for an open debate on the question, within your class or in another context.</li>
-
-
-
-<li>Within your university: design a lecture on AI <strong>for next academic year</strong>. The lecture might cover how to use AI responsibly, what the possible impacts of AI on society are, how LLMs work. Discuss with computer scientists, philosophers, social scientists or historians to create a course with a comprehensive approach. You are also forming citizens. The class might be directed to all first year students at university, to be discussed.</li>
-
-
-
-<li>The grading system will have to be modified <strong>as soon as possible</strong>. There is no universal solution. One way to get some ideas could be to consult students on the following questions: How would you like the class you have taken last year to be graded? (Oral/written exams, one/many&#8230;). Since they have already passed the class, they know what to expect, and they don&#8217;t fear the grade anymore. Besides, they might want their degree to retain some value. You don&#8217;t have to follow what they vote for, but their input might be valuable.</li>
-</ol>
-
-
-
-<h2 class="wp-block-heading">Towards the society</h2>
-
-
-
-<p class="wp-block-paragraph">This is where I am the least comfortable as I was, until now, happy to do what I thought was right without trying to convince anyone else.</p>
-
-
-
-<p class="wp-block-paragraph">One question often raised is about open-source AI.</p>
-
-
-
-<ol start="9" class="wp-block-list">
-<li>If you are thinking of leaving academia to join industry, this might be for you. If you have the expertise and the interest, reach out to your university to create a self-hosted, open-source (and environmentally-friendlier?) AI or join an ongoing project. I believe it might be a national issue and universities might need to join forces. Maybe create a group of like-minded people with computer scientists.</li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">Concerning education and the importance of maths, it doesn&#8217;t start at the university-level.</p>
-
-
-
-<ol start="10" class="wp-block-list">
-<li>Contact the education department and outreach. Coordinate some actions in the schools in your area. Inform the teachers of the development of AI. With them, create exercises/activities that promote understanding, creativity and critical thinking.</li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">Personally, I am worried about the consequences of using AI on the general ability to think. I would rather not watch a TV advert telling me &#8220;Eat well, Move more, Cogitate&#8221; or &#8220;Think twice <math data-latex="\ldots"><semantics><mo lspace="0em" rspace="0em">…</mo><annotation encoding="application/x-tex">\ldots</annotation></semantics></math> a day&#8221;. I do not have a solution, but here as well I believe discussion is crucial. You might have a different opinion on AI, but sharing your views with someone not within the maths community might be very enlightening, both for you and for them.</p>
-
-
-
-<ol start="11" class="wp-block-list">
-<li>Explain the current ability of AI to your friends, family, neighbours. Discuss the advantages and drawbacks of using AI, for maths and for the society as a whole.</li>
-
-
-
-<li>If it is something you feel able to do, write to your local newspaper, radio, TV or express your opinion on the social media of your choice.</li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">As a rule, I believe that to wait and see what others do is a nonsensical solution; someone has to start. If you reached a consensus through discussion or vote, then it is the correct course of action for now, and it should be implemented. It is perfectly fine to be in the dark or wrong. It isn&#8217;t unlike doing research; we try, and we fail, and we learn. But we do have to try in order to make progress. So, implement a solution and then maybe amend it. But please, if you are in a position to do so (and I believe we all are) do take action.</p>
-
-
-
-<p class="wp-block-paragraph">PS:</p>
-
-
-
-<ol start="13" class="wp-block-list">
-<li>Continue discussing with your colleagues and on various platforms (such as this amazing one). It is how we will make the most informed decisions. But do not let the debate stop you from acting.</li>
-</ol>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 27 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4089</post-id>	</item>
-		<item>
-		<title>A Little Representation</title>
-		<link>https://proofsandprompts.com/2026/12/09/a-little-representation/</link>
-					<comments>https://proofsandprompts.com/2026/12/09/a-little-representation/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Creative writing]]></category>
-		<category><![CDATA[Norms]]></category>
-		<category><![CDATA[Satire]]></category>
-		<category><![CDATA[The future of papers]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3936</guid>
-
-					<description><![CDATA[“Senator Roman Hruska and Judge Harrold Carswell are not household names. If Hruska is remembered at all, it is for a phrase he uttered in 1970, defending Carswell, Richard Nixon’s nominee to the Supreme Court. Carswell’s critics had pointed out that his record was thin, and even his admirers struggled to call him distinguished. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://people.miami.edu/profile/72f69bda1e704d75ef629f7f9f660d4d">Alexander Dvorsky</a>, Associate Professor at University of Miami</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">ChatGPT was used to help with grammar and footnotes/ factual checking.</p>
-</div>
-
-
-
-<p class="wp-block-paragraph">Senator Roman Hruska and Judge Harrold Carswell are not household names. If Hruska is remembered at all, it is for a phrase he uttered in 1970, defending Carswell, Richard Nixon&#8217;s nominee to the Supreme Court. Carswell&#8217;s critics had pointed out that his record was thin, and even his admirers struggled to call him distinguished. Hruska, a Republican senator from Nebraska, answered that even if Carswell were mediocre, there were plenty of mediocre judges and lawyers, and they deserved a little representation too. The Senate disagreed and rejected the nomination, 51 to 45, but the line outlived the vote.<sup data-fn="d1a00001-5e2b-4c11-8a01-0f1e2d3c4b01" class="fn"><a href="#d1a00001-5e2b-4c11-8a01-0f1e2d3c4b01" id="d1a00001-5e2b-4c11-8a01-0f1e2d3c4b01-link">1</a></sup></p>
-
-
-
-<p class="wp-block-paragraph">Now imagine Carswell as a mathematician. Say he is a recently tenured professor at Fredonia State University.<sup data-fn="d1a00002-5e2b-4c11-8a01-0f1e2d3c4b02" class="fn"><a href="#d1a00002-5e2b-4c11-8a01-0f1e2d3c4b02" id="d1a00002-5e2b-4c11-8a01-0f1e2d3c4b02-link">2</a></sup> He is lucky, and he knows it: most postdocs never get that far. The pipeline is brutal, the jobs are few, and somewhere along the way, he got one of them. He looks ahead and sees thirty-odd years of an enviable life. He will keep doing his mathematics, prove his theorems, and go to his conferences. He will perhaps advise a student or two, and in due course make full professor.</p>
-
-
-
-<p class="wp-block-paragraph">He is not Kontsevich. He is not Tsimerman. So what? He is very good at mathematics by ordinary standards, knows his field, and occasionally proves something worthwhile. The profession needs referees, advisers, and people who know the literature. The theorems he proves are correct, published, and his. If anyone asked him to justify his place, he would not need to claim greatness. He could say what Hruska said: there are a lot of mathematicians, and they are entitled to a little representation, aren&#8217;t they, and a little chance?</p>
-
-
-
-<p class="wp-block-paragraph">Then came the machines, and with them the discussion. It reaches Carswell from two directions. The grad students and postdocs, who have the most to lose, ask what to do, whether this is still mathematics, whether it was ever mathematics, and where their sandwich is. The panjandrums, who have the least to lose, issue statements about the future of the discipline in the tone of men who will not be around to see it. Both are speaking to the wrong address. Carswell is neither at the start of a career nor at its summit. He has a few results to his name and thirty years to go.</p>
-
-
-
-<p class="wp-block-paragraph">He is a 2300-rated chess player in a world where a cell phone plays 3100-rated chess.<sup data-fn="d1a00003-5e2b-4c11-8a01-0f1e2d3c4b03" class="fn"><a href="#d1a00003-5e2b-4c11-8a01-0f1e2d3c4b03" id="d1a00003-5e2b-4c11-8a01-0f1e2d3c4b03-link">3</a></sup> He knows what the machine would say about his best games, and it would not be kind. But chess has an escape hatch that his own subject lacks: it is a sport, and an entertainment. People still pay to watch two humans sit across a board and sweat, and a 2300 can still sit across from another 2300 (and even a 2500-rated GM occasionally) and have a perfectly good Saturday. The question that hangs over Carswell is whether mathematics has any such shelter.</p>
-
-
-
-<p class="wp-block-paragraph">The reformers have several suggestions. Some would have him stop writing papers<sup data-fn="d1a00004-5e2b-4c11-8a01-0f1e2d3c4b04" class="fn"><a href="#d1a00004-5e2b-4c11-8a01-0f1e2d3c4b04" id="d1a00004-5e2b-4c11-8a01-0f1e2d3c4b04-link">4</a></sup> and devote himself to understanding mathematics. Others propose annual public defenses, in which scholars demonstrate their mastery before distinguished examiners.<sup data-fn="d1a00005-5e2b-4c11-8a01-0f1e2d3c4b05" class="fn"><a href="#d1a00005-5e2b-4c11-8a01-0f1e2d3c4b05" id="d1a00005-5e2b-4c11-8a01-0f1e2d3c4b05-link">5</a></sup> Still others insist that mathematical publications must contain identifiable new ideas, rather than merely new results.<sup data-fn="d1a00006-5e2b-4c11-8a01-0f1e2d3c4b06" class="fn"><a href="#d1a00006-5e2b-4c11-8a01-0f1e2d3c4b06" id="d1a00006-5e2b-4c11-8a01-0f1e2d3c4b06-link">6</a></sup> Carswell reads these proposals with some bewilderment. He thought he had been understanding mathematics all along. He has even had an idea or two. What he has not done is invent a new branch of mathematics every year, and until recently, nobody expected him to.</p>
-
-
-
-<p class="wp-block-paragraph">He could, of course, join the harvesters. The new machines are astonishingly productive, and suddenly there is plenty of mathematics within reach. With some judgment, he might produce in a month or two what previously took him five years. But so could everybody else. The journals are filling up, the referees are disappearing,<sup data-fn="d1a00007-5e2b-4c11-8a01-0f1e2d3c4b07" class="fn"><a href="#d1a00007-5e2b-4c11-8a01-0f1e2d3c4b07" id="d1a00007-5e2b-4c11-8a01-0f1e2d3c4b07-link">7</a></sup> and there is talk of measuring mathematical contributions by how much they improve the performance of the machines.</p>
-
-
-
-<p class="wp-block-paragraph">Perhaps he should cultivate a more artisanal kind of mathematics. A beautiful blackboard lecture, a carefully prepared exposition, a public demonstration of understanding: these may acquire the prestige of hand-knitted Icelandic sweaters.<sup data-fn="d1a00008-5e2b-4c11-8a01-0f1e2d3c4b08" class="fn"><a href="#d1a00008-5e2b-4c11-8a01-0f1e2d3c4b08" id="d1a00008-5e2b-4c11-8a01-0f1e2d3c4b08-link">8</a></sup> But the analogy has its limits. There are customers willing to pay a premium for handmade sweaters.</p>
-
-
-
-<p class="wp-block-paragraph">Fortunately, Fredonia still needs somebody to teach calculus. The engineering students must pass Calculus I, II, and III, just as their predecessors did in 1986.<sup data-fn="d1a00009-5e2b-4c11-8a01-0f1e2d3c4b09" class="fn"><a href="#d1a00009-5e2b-4c11-8a01-0f1e2d3c4b09" id="d1a00009-5e2b-4c11-8a01-0f1e2d3c4b09-link">9</a></sup> Whether they will ever use much of it, or understand much of it, is another question. Universities have survived many educational revolutions without substantially changing their curricula, and there is no guarantee that this one will be different. Carswell may find that the most durable part of his professional qualification is not his research record but his willingness to teach integration by parts or Gaussian elimination to a roomful of reluctant freshmen. He can continue doing mathematics in the afternoons. But it does raise an awkward question about the old arrangement. For most of the twentieth century, universities paid thousands of people like Carswell to teach, while granting them time, status, and considerable freedom to produce mathematics that almost nobody outside their specialties would ever read. This was a remarkably pleasant bargain.</p>
-
-
-
-<p class="wp-block-paragraph">Professional Go players survived AlphaGo. Chess flourishes post-Stockfish. There is every reason to believe that human mathematics will survive machines that are vastly better at proving theorems. People will continue to enjoy the Game, study its history, admire its masters, and occasionally attempt something on their own. What is less certain is whether every skilled player will still be entitled to an office, a salary, and a reduced teaching load. Senator Hruska believed that undistinguished people deserved representation. Whether they deserve representation on the Supreme Court is debatable. Whether they deserve a comfortable academic career is another question altogether. Carswell, for his part, would prefer not to have to answer it before his next sabbatical.</p>
-
-
-<ol class="wp-block-footnotes"><li id="d1a00001-5e2b-4c11-8a01-0f1e2d3c4b01">Hruska&#8217;s celebrated defense is recorded in the <a href="https://www.senate.gov/artandhistory/history/common/briefing/Nominations.htm">U.S. Senate&#8217;s historical account of Supreme Court nominations</a>. The actual objections to Carswell extended beyond his intellectual qualifications and included his record on civil rights. The Senate rejected him on April 8, 1970, by 51 votes to 45. Nixon subsequently nominated Harry Blackmun, who was confirmed 94–0. The argument for representation of mediocrity has not, to my knowledge, been invoked successfully in any subsequent Supreme Court confirmation. <a href="#d1a00001-5e2b-4c11-8a01-0f1e2d3c4b01-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00002-5e2b-4c11-8a01-0f1e2d3c4b02">Fredonia State University is fictional, although the real <a href="https://www.fredonia.edu/academics/colleges-schools/college-liberal-arts-sciences/mathematical-sciences/degree-programs">SUNY Fredonia</a> offers undergraduate mathematics degrees and a master&#8217;s in mathematics education. No assessment of its actual faculty is intended. Carswell himself is also fictional, at least in his mathematical incarnation. <a href="#d1a00002-5e2b-4c11-8a01-0f1e2d3c4b02-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00003-5e2b-4c11-8a01-0f1e2d3c4b03">Under <a href="https://handbook.fide.com/chapter/B012023">FIDE regulations</a>, a rating of 2300 meets the ordinary rating requirement for the title of FIDE Master. Grandmasters generally need a rating of at least 2500 together with qualifying tournament performances. Chess engines operate on separate rating scales, so the comparison with a 3100-rated machine is illustrative rather than a literal conversion between FIDE and engine ratings. It is nevertheless a conservative description of the disparity in playing strength. <a href="#d1a00003-5e2b-4c11-8a01-0f1e2d3c4b03-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00004-5e2b-4c11-8a01-0f1e2d3c4b04">See Patrick Morris, <a href="https://proofsandprompts.com/2026/10/30/lets-stop-writing-papers/"><em>Let&#8217;s stop writing papers…</em></a>, <em>Proofs and Prompts</em>, October 30, 2026; and Mathieu Lewin, <a href="https://proofsandprompts.com/2026/11/02/please-stop-writing-papers-there-is-another-way/"><em>Please STOP writing papers! (there is another way)</em></a>, November 2, 2026. Neither author advocates the literal cessation of mathematical communication. Both seek to reduce the emphasis on producing conventional journal papers. Carswell, who was finally getting good at producing them, finds this distinction less reassuring than intended. <a href="#d1a00004-5e2b-4c11-8a01-0f1e2d3c4b04-link" aria-label="Jump to footnote reference 4"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00005-5e2b-4c11-8a01-0f1e2d3c4b05">Andrew Ng, <a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/"><em>A new system of accreditation</em></a>, November 1, 2026, proposes replacing journal refereeing with periodic public defenses of substantial research works, examined by appointed mathematicians and interested members of the community. The suggested frequency is once per year. One is reminded of the medieval <em>disputatio</em>, except that the medieval master did not have to compete with Claude. <a href="#d1a00005-5e2b-4c11-8a01-0f1e2d3c4b05-link" aria-label="Jump to footnote reference 5"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00006-5e2b-4c11-8a01-0f1e2d3c4b06">The emphasis on conceptual novelty, coherent narratives, and human-readable mathematical contributions runs through several of the recent proposals, particularly those of Ng and Lewin cited above. These are reasonable aspirations, but they describe a considerably more demanding conception of the mathematical paper than the one under which much respectable research has historically been published. Carswell might reasonably ask whether the new requirements apply retrospectively to his tenure dossier. <a href="#d1a00006-5e2b-4c11-8a01-0f1e2d3c4b06-link" aria-label="Jump to footnote reference 6"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00007-5e2b-4c11-8a01-0f1e2d3c4b07">Lewin reports that submissions to arXiv&#8217;s math.AP category increased from 531 to 1,302 over comparable one-month periods in 2025 and 2026. He also reports a substantial increase in journal submissions and difficulty accommodating them within the existing refereeing system. See <a href="https://proofsandprompts.com/2026/11/02/please-stop-writing-papers-there-is-another-way/">his November 2 article</a>. The disappearance of referees is, for the moment, metaphorical. They remain employed at universities, though often unavailable for consultation. <a href="#d1a00007-5e2b-4c11-8a01-0f1e2d3c4b07-link" aria-label="Jump to footnote reference 7"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00008-5e2b-4c11-8a01-0f1e2d3c4b08">The Icelandic <em>lopapeysa</em> acquired a protected designation in 2020. To qualify as an authentic Icelandic lopapeysa, it must meet requirements concerning Icelandic wool, construction, and hand-knitting in Iceland. See the <a href="https://handknitted.is/the-icelandic-lopapeysa/">Handknitting Association of Iceland</a>. Thus the distinction between artisanal and industrial production is not entirely metaphorical: in Iceland it has acquired a legal definition. No comparable certification currently exists for hand-proved mathematical theorems. <a href="#d1a00008-5e2b-4c11-8a01-0f1e2d3c4b08-link" aria-label="Jump to footnote reference 8"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d1a00009-5e2b-4c11-8a01-0f1e2d3c4b09">The choice of 1986 is not entirely accidental. In January of that year, a conference at Tulane titled <em>Toward a Lean and Lively Calculus</em> initiated what became the American calculus reform movement. Among its concerns were excessive symbolic manipulation, poor conceptual understanding, and high failure rates. See David Bressoud, <a href="https://maa.org/math-values/modernizing-undergraduate-mathematics/"><em>Modernizing Undergraduate Mathematics</em></a>, Mathematical Association of America, July 21, 2026. Forty years later, the conversation continues. <a href="#d1a00009-5e2b-4c11-8a01-0f1e2d3c4b09-link" aria-label="Jump to footnote reference 9"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 22 November 2026.</p>
-
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/09/a-little-representation/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3936</post-id>	</item>
 	</channel>
 </rss>

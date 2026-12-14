@@ -6,7 +6,43 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 04:42:43 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 04:42:43 +0000</lastBuildDate>
+<item>
+<title>Digest — 14 December 2026 (3 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-14</link>
+<guid isPermaLink="false">veille-ia-2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from Xena (Kevin Buzzard), Gowers's Weblog or Terence Tao on Mastodon.</em></p>
+
+<h3>Terence Tao — <a href="https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/">More posts, repositories, interviews</a></h3>
+<ul>
+<li>A pure link roundup on AI and mathematics, with no commentary of his own.</li>
+<li>Pieces by others: Elena Bunina and Alexei Miasnikov's <a href="https://maidenhead.solutions/blog/optimistic-mathematicians/">“Viewpoint of Optimistic Mathematicians”</a>, Frank Calegari's <a href="https://galoisrepresentations.org/2026/12/12/the-future-of-math/">“The future of math”</a>, and a repository of <a href="https://serfatysylvia.github.io/AI-proofs-commentary/">AI-generated proof commentaries</a> curated by Sylvia Serfaty.</li>
+<li>Recent Tao interviews and talks: a Linda Hall Library evening (3 Dec), a video on reading the negative answer to the invariant subspace problem (7 Dec), The Daily Show with Ronny Chieng (9 Dec), and a World Science Festival conversation with Brian Greene (11 Dec).</li>
+<li>👉 Calegari's essay and Serfaty's commentary project are probably the most substantive links here. Serfaty's project is also a French-community initiative.</li>
+</ul>
+
+<h3>Proofs and Prompts (Anonymous postdoc) — <a href="https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/">You are an adult, and I cannot keep holding your hand</a></h3>
+<ul>
+<li>A forceful op-ed against the idea that using LLMs in research is just a personal choice that the community should respect either way. The author names the CNRS hiring advice (candidates penalised neither for using AI nor for refusing it) as an example of that "neutral" position.</li>
+<li>Main argument: AI companies use mathematicians' adoption as marketing for replacing skilled labour. A researcher who uses these tools therefore lends publicly funded credibility to that campaign, which is unlike an individual consumer choice such as driving a car.</li>
+<li>Cites the Future of Maths poll: 84% fear losing skills, 68% think AI firms deliberately disrupt the community, and 66% see LLMs as built on intellectual theft.</li>
+<li>Rejects common objections (job insecurity, peer pressure, curiosity, not wanting to prove lemmas) one by one. It ends with an appeal to act rightly "despite despair".</li>
+<li>👉 Directly relevant to the French debate, given the explicit CNRS reference, and to how one advises PhD students.</li>
+</ul>
+
+<h3>Proofs and Prompts (Anonymous, independent researcher) — <a href="https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/">What Can We Take from a Long AI Proof?</a></h3>
+<ul>
+<li>Thesis: long AI proofs (such as the recent Riemann hypothesis and Navier–Stokes manuscripts) may hide reusable tools. The analogy is an AI that redoes an epsilon–delta argument instead of naming "the derivative".</li>
+<li>Worked example: OpenAI's manuscript on the 1/3 stability exponent for Brenier maps (released 6 October). The author compares two optimal-transport partitions directly, rather than differentiating moving cell boundaries. This gives an inequality that bounds the change in cells' first moments by the change in their masses, weighted by a harmonic mean. The proof shrinks from 18 to 14 pages.</li>
+<li>The author says that shortening AI proofs in this way, with AI help, led to about ten follow-up results in number theory, quantum theory and optimal transport. Key steps were checked in Lean, but no independent specialist has reviewed them yet.</li>
+<li>The essay's own AI disclosure says AI was used to explore, check, formalise and help draft it.</li>
+</ul>
+
+<p><em>Source failures: none among the covered sources.</em></p>
+]]></description>
+</item>
 <item>
 <title>Digest — 13 December 2026 (2 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-13</link>
@@ -754,48 +790,6 @@
 <li>CNRS Section 01 (chair Sophie Morel): 13 junior positions in 2027; the committee will use no generative AI, requires a detailed AI-use declaration and AI-free research texts, limits files to 7 selected productions and 3 detailed contributions, and doubles interview length.</li>
 <li>Also quoted: IAS (statements on past work only, optional recorded talk), MPIM Bonn (AI-free research statement, disclosure of AI use, explicit welcome for mathematicians who don't use AI, reference to the Leiden Declaration), MIT ("Gen AI statement"), plus recommendations from the Harvard CMSA summit and a Simons Institute group.</li>
 <li>👉 Directly useful for advising PhD students and postdocs applying this season, especially the CNRS changes.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 14 November 2026 (5 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-14</link>
-<guid isPermaLink="false">veille-ia-2026-11-14</guid>
-<pubDate>Sat, 14 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao on Mastodon.</em></p>
-<h3>Terence Tao (blog, guest post) — <a href="https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/">Introducing MathHelm: A Place to discuss AI-generated papers</a></h3>
-<ul>
-<li>A committee of mathematicians announces MathHelm, a nonprofit forum for discussing large AI-generated paper collections, starting with the 722 manuscripts OpenAI released on 6 October 2026, many of them without Lean verification.</li>
-<li>Researchers register under their real names and comment on correctness, readability, originality or key ideas, one step or reference at a time; PDF notes can be uploaded. Forum content may not be used to train AI models, and the forum takes no stance for or against AI.</li>
-<li>Guiding idea: nobody is obliged to check AI papers, but partial observations from anyone who reads part of one are worth collecting in one place rather than scattered online.</li>
-<li>Committee: Xinyi Yuan (Peking, chair), Yi Ni (Caltech), Xiaoming Sun (ICT–CAS), Liang Xiao (Peking), Yuan Yuan (Westlake), Ruixiang Zhang (Berkeley), Fan Zheng (ICMAT–CSIC).</li>
-<li>👉 A practical place to check community feedback on any of the 722 papers in your area before relying on them or pointing a student to one.</li>
-</ul>
-<h3>Proofs and Prompts (Benjamin Friedman) — <a href="https://proofsandprompts.com/2026/11/13/human-skepticism-and-formal-verification/">Human skepticism and formal verification</a></h3>
-<ul>
-<li>A UQÀM postdoc argues that Lean mechanizes the skeptic's side of the prover–skeptic dialogue (drawing on Dutilh Novaes and Bessis's <em>Mathematica</em>), but a Lean certificate cannot replace personal, methodological skepticism.</li>
-<li>He walks through a small Lean proof that √2 is irrational, where Lean rejects "gcd = 1" in place of Mathlib's ideal-theoretic "coprime": a fussy audience member in effect.</li>
-<li>He reads OpenAI's speed as both roles being automated (LLM prover, Lean skeptic) and doubts fields without a verifier, such as oncology, will see similar gains soon. He also criticises the papers being credited simply to "OpenAI" and called solved on release day.</li>
-<li>Even granting a perfect kernel, trusting a certificate is an appeal to authority; understanding comes from testing and correcting one's own intuition, and nothing can do that for you.</li>
-</ul>
-<h3>Proofs and Prompts (Florian Breuer) — <a href="https://proofsandprompts.com/2026/11/13/a-vision-of-the-future-of-mathematics/">A vision of the future of mathematics</a></h3>
-<ul>
-<li>A Newcastle (Australia) professor takes superhuman AI mathematics as a given fact and predicts the research frontier becomes a fast-growing formal (Lean-like) "monolith" beyond human understanding, with human mathematics turning recreational, like childhood maths.</li>
-<li>He sees the real danger as handing over control domain by domain until humanity is gradually disempowered, so this good outcome depends on solving AI alignment.</li>
-<li>Short term: research time is hard to justify, and a thesis is worth the skills it builds, not its results. He is retraining in AI safety and lists entry points for mathematicians (BlueDot, MAISI, Iliad, Lionel Levine's note). Acknowledges David Harvey and Fabien Pazuki.</li>
-<li>👉 Directly addresses PhD supervision: what a thesis is for when results are cheap.</li>
-</ul>
-<h3>Proofs and Prompts (Advith Govindarajan) — <a href="https://proofsandprompts.com/2026/11/13/positivist-and-humanist-mathematics-a-case-for-schism/">Positivist and Humanist Mathematics: A Case for Schism</a></h3>
-<ul>
-<li>A UIUC PhD student argues mathematics should formally split into a "positivist" discipline (producing theorems, now largely by machine) and a "humanist" one (beauty and understanding as ends), each with its own journals, jobs and norms.</li>
-<li>Letting humans formulate theories and machines prove them already concedes the positivist view, he says; humanist mathematics is closer to painting after photography.</li>
-<li>His test case is a hiring choice between 30 rough, LLM-heavy papers with major results and 5 beautifully written human papers on small questions. In his view, the answer shows which discipline you belong to, and without a deliberate split one side will crowd out the other.</li>
-</ul>
-<h3>Terence Tao (blog) — <a href="https://terrytao.wordpress.com/2026/11/12/247a-notes-4-weighted-estimates-and-pseudodifferential-operators/">247A, Notes 4: Weighted estimates and pseudodifferential operators</a></h3>
-<ul>
-<li>Lecture notes for his harmonic analysis course. They prove that weighted bounds are equivalent to vector-valued estimates using Hahn–Banach, and that for linear operators they are also equivalent to higher unweighted estimates.</li>
-<li>They then prove a weighted Hardy–Littlewood maximal inequality by adapting the unweighted Vitali covering proof, before moving on to pseudodifferential operators.</li>
 </ul>
 ]]></description>
 </item>

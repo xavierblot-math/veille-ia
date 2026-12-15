@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Sun, 13 Dec 2026 22:10:46 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 18:07:52 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -23,13 +23,49 @@
 <site xmlns="com-wordpress:feed-additions:1">817149</site><cloud domain='terrytao.wordpress.com' port='80' path='/?rsscloud=notify' registerProcedure='' protocol='http-post' />
 <source:cloud xmlns:source='https://source.scripting.com/'>https://terrytao.wordpress.com/?rsscloud=notify</source:cloud>
 <image>
-		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs0.wp.com%2Fi%2Fwebclip.png</url>
+		<url>https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=96&#038;d=https%3A%2F%2Fs2.wp.com%2Fi%2Fwebclip.png</url>
 		<title>What&#039;s new</title>
 		<link>https://terrytao.wordpress.com</link>
 	</image>
 	<atom:link rel="search" type="application/opensearchdescription+xml" href="https://terrytao.wordpress.com/osd.xml" title="What&#039;s new" />
 	<atom:link rel='hub' href='https://terrytao.wordpress.com/?pushpress=hub'/>
 	<item>
+		<title>A motivated explanation of the negative solution to the invariant subspace problem</title>
+		<link>https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/</link>
+					<comments>https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/#comments</comments>
+		
+		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:07:52 +0000</pubDate>
+				<category><![CDATA[expository]]></category>
+		<category><![CDATA[math.FA]]></category>
+		<category><![CDATA[paper]]></category>
+		<category><![CDATA[invariant subspace problem]]></category>
+		<category><![CDATA[motivated explanation]]></category>
+		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18834</guid>
+
+					<description><![CDATA[I&#8217;ve uploaded to the arXiv my paper &#8220;A motivated explanation of the negative solution to the invariant subspace problem&#8220;. This (somewhat experimental) paper builds upon my recent reading of the AI-generated negative solution to the invariant subspace problem, which I recorded here. The initial AI-generated paper is only five pages long, but very densely written [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p>
+ I&#8217;ve uploaded to the arXiv my paper &#8220;<a href="https://arxiv.org/abs/2612.21477">A motivated explanation of the negative solution to the invariant subspace problem</a>&#8220;. This (somewhat experimental) paper builds upon my recent reading of the <a href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf">AI-generated negative solution to the invariant subspace problem</a>, which I recorded <a href="https://www.youtube.com/watch?v=uMrZxpr8gWE">here</a>. The initial AI-generated paper is only five pages long, but very densely written without any motivation provided; it took close to an hour for me to read to the point where I could understand the basic strategy of argument, though there were still a few small steps that I had not gone through carefully. But once I had this &#8220;big picture&#8221; understanding of the proof, I was able to not only reconstruct the argument, but construct a plausible narrative of how this proof might have been discovered in the first place. Over the next few days, I decided to write this narrative up, resulting in this paper.
+</p><p>
+As such, this paper is structured somewhat differently from a typical research paper, in which one tends to present a polished argument that efficiently goes from hypotheses to conclusions in a fairly linear fashion. In contrast, my paper (which is 35 pages long) takes a much more leisurely &#8220;stroll&#8221; from start to finish, pausing every time there is a &#8220;fork in the road&#8221; in which one could make one of several possible choices, and trying to justify the choice made at each stage. In some cases, I deliberately take a wrong fork, which does not quite reach the final destination, but still achieves some partial progress that can help inform the true path to take once one backtracks from the &#8220;incorrect&#8221; choice.
+</p><p>
+To give just one example of this type of choice: after a couple initial decisions, one arrives at the strategy of constructing an infinite-dimensional counterexample to the invariant subspace problem as some sort of limit of finite-dimensional shifts. One then faces a fork in the road: does one try to make the finite-dimensional shifts behave like diagonalizable operators, by nilpotent operators, or something in between? In my paper I argue it is more natural to choose the nilpotent path: nilpotent matrices have fewer invariant spaces, and are more unstable with respect to perturbations, making them closer to counterexamples to the problem than, say, a normal matrix. 
+</p><p>
+More generally, in the modern AI-assisted era where raw proofs have become extremely cheap to generate, I think it will be narrative aspects of a paper, such as explorations of roads not taken, that will become the more valuable content going forward.
+</p><p></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">18834</post-id>
+		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
+			<media:title type="html">Terry</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>More posts, repositories, interviews</title>
 		<link>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/</link>
 					<comments>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/#comments</comments>
@@ -78,7 +114,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>22</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18826</post-id>
@@ -117,7 +153,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/08/anonymath-ai/feed/</wfw:commentRss>
-			<slash:comments>34</slash:comments>
+			<slash:comments>36</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18823</post-id>
@@ -266,7 +302,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
+			<slash:comments>18</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18793</post-id>
@@ -584,7 +620,7 @@ Times of change can be unsettling, but they are also an <a href="https://terryta
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/feed/</wfw:commentRss>
-			<slash:comments>70</slash:comments>
+			<slash:comments>72</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18775</post-id>
@@ -755,35 +791,6 @@ We end this blog post with a short remark on the physical intuition behind this 
 		<media:content url="https://terrytao.wordpress.com/wp-content/uploads/2026/11/fixed-endpoint.png" medium="image" />
 
 		<media:content url="https://terrytao.wordpress.com/wp-content/uploads/2026/11/wkb-correction.png" medium="image" />
-	</item>
-		<item>
-		<title>Tenure-track position in pure and applied mathematics at UCLA</title>
-		<link>https://terrytao.wordpress.com/2026/11/22/tenure-track-position-in-pure-mathematics-at-ucla/</link>
-					<comments>https://terrytao.wordpress.com/2026/11/22/tenure-track-position-in-pure-mathematics-at-ucla/#comments</comments>
-		
-		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 15:01:49 +0000</pubDate>
-				<category><![CDATA[advertising]]></category>
-		<category><![CDATA[UCLA]]></category>
-		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18748</guid>
-
-					<description><![CDATA[The Department of Mathematics at the University of California, Los Angeles, invites applications for a tenure-track faculty position as an Assistant Professor in mathematics. A competitive candidate should have a transformative research program and show excellence in undergraduate teaching and educational innovation. We give preference to applicants in areas of pure and applied mathematics. Applicants [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph">The Department of Mathematics at the University of California, Los Angeles, <a href="https://recruit.apo.ucla.edu/JPF11458">invites applications</a> for a tenure-track faculty position as an Assistant Professor in mathematics. A competitive candidate should have a transformative research program and show excellence in undergraduate teaching and educational innovation. We give preference to applicants in areas of pure and applied mathematics. Applicants from all fields of pure and applied mathematics will be considered. Candidates must have a Ph.D (or equivalent degree) in hand by June 2027.  (The exact number of positions is to be determined, but is at least one.)</p>
-
-
-
-<p class="wp-block-paragraph"></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/22/tenure-track-position-in-pure-mathematics-at-ucla/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">18748</post-id>
-		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
-			<media:title type="html">Terry</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>

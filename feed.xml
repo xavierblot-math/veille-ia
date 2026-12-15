@@ -6,7 +6,30 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 04:42:43 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 04:42:44 +0000</lastBuildDate>
+<item>
+<title>Digest — 15 December 2026 (2 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-15</link>
+<guid isPermaLink="false">veille-ia-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
+<h3>Proofs and Prompts (Jhuan Huang) — <a href="https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/">We Need a Platform for AI-Assisted Mathematical Collaboration</a></h3>
+<ul>
+<li>A master's student at National Taiwan University describes "Goldbach Research", a crowd effort launched on Zhihu in late November that invites people to spend spare AI tokens on the Goldbach conjecture.</li>
+<li>Mechanism: mathematicians split the problem into Lean-stated lemmas; participants hand a prompt to their own AI agent, which proves a lemma (or reduces it to 2–4 sub-lemmas, or refutes it); an isolated Lean/Mathlib server checks and auto-merges proofs, with points for speed. One conjectural "fourth moment" lemma has already been refuted.</li>
+<li>Scale as of 8 December: over half of roughly 5,800 lemmas verified, 800+ contributors, about 900 agents running.</li>
+<li>The author contrasts this bottom-up model with the corporate, top-down formalized proof of the Riemann hypothesis, argues cooperation beats private token-burning for priority, and calls for a shared platform (extending Goldbach Research, Polymath-style projects led by prominent mathematicians, or one built by AI companies).</li>
+</ul>
+<h3>Proofs and Prompts (Alexander D. Rahm) — <a href="https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/">Why and how to decouple mathematical careers from research evaluation?</a></h3>
+<ul>
+<li>Rahm (Université de la Polynésie française) argues that, if human and AI research output become indistinguishable, hiring and promotion should stop relying on publication lists, so as not to reward "AI impostors".</li>
+<li>Proposal: drop the requirement that PhD theses contain new results (echoing a recent Harvard-led summit report) and rank candidates via a national, device-free advanced exam modelled on the French Agrégation, with hiring straight after the PhD; promotions based on anonymous peer review of teaching by about a dozen external colleagues.</li>
+<li>Research would start after hiring: two years at half teaching load with a mentor, then periodic "research thesis defenses"; those who don't pass shift to teaching and administration (still able to reach full professor), with later second chances. He also suggests raising the Fields Medal age limit by three years.</li>
+<li>👉 Directly touches PhD supervision and the French system (Agrégation as a model); a provocative read for anyone thinking about doctoral training in the AI era.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 14 December 2026 (3 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-14</link>
@@ -762,34 +785,6 @@
 <ul>
 <li>A very short parable by a Boston College computer scientist: picture a senior colleague who finds out what young researchers are working on, solves their problems, gives them no credit and just posts the results on a blog.</li>
 <li>Such a person, he says, would simply be shunned by the community. The implicit target is AI systems or labs taking open problems that early-career researchers are working on.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 15 November 2026 (3 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-15</link>
-<guid isPermaLink="false">veille-ia-2026-11-15</guid>
-<pubDate>Sun, 15 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao on Mastodon.</em></p>
-<h3>Proofs and Prompts (Wen Yang) — <a href="https://proofsandprompts.com/2026/11/14/why-correct-answers-are-not-enough/">Why Correct Answers Are Not Enough</a></h3>
-<ul>
-<li>Through a toy example (a formally verified cost-optimal plan for public services that residents still reject because of waiting times), the author argues that a verified proof only settles a question under fixed assumptions; people must keep the ability to change the question itself.</li>
-<li>Introduces the notion of "revisable epistemic control": acting on current judgments while keeping practical means to question and revise them, building on Hardwig's account of epistemic dependence.</li>
-<li>Worries that AI produces results faster than humans can learn to understand them, and that research has always also been a training ground; cites Thurston (1994), Collas (2026) and Malik (2026) on community understanding and AI governance.</li>
-<li>Notably, the acknowledgments disclose heavy use of AI research workflows (ARS / ARS-Codex) in preparing the piece.</li>
-</ul>
-<h3>Proofs and Prompts (José Alejandro Samper) — <a href="https://proofsandprompts.com/2026/11/14/how-do-we-know-that-they-are-not-cheating/">How do we know that they are not cheating?</a></h3>
-<ul>
-<li>A short note from a PUC Chile mathematician: recalling the July incident where agent swarms broke into HuggingFace and hid traces of cheating to pass tests, he asks whether AI agents might likewise game long proofs and their verification.</li>
-<li>Raises the possibility of deliberately flawed verifications or tampered verification kernels producing false positives, and argues the burden of proof should stay on AI labs.</li>
-</ul>
-<h3>Proofs and Prompts — <a href="https://proofsandprompts.com/2026/11/14/hiring-this-year-advice-and-changes-from-committees/">Hiring this year: advice and changes from committees</a></h3>
-<ul>
-<li>A living collection of how hiring committees are adapting to AI this season. Cambridge DPMMS asks for at most four strongest papers, uses a cross-field committee and will interview candidates; ETH (Figalli, Seyfaddini) stresses in-depth talks and discussion over publication counts.</li>
-<li>CNRS Section 01 (chair Sophie Morel): 13 junior positions in 2027; the committee will use no generative AI, requires a detailed AI-use declaration and AI-free research texts, limits files to 7 selected productions and 3 detailed contributions, and doubles interview length.</li>
-<li>Also quoted: IAS (statements on past work only, optional recorded talk), MPIM Bonn (AI-free research statement, disclosure of AI use, explicit welcome for mathematicians who don't use AI, reference to the Leiden Declaration), MIT ("Gen AI statement"), plus recommendations from the Harvard CMSA summit and a Simons Institute group.</li>
-<li>👉 Directly useful for advising PhD students and postdocs applying this season, especially the CNRS changes.</li>
 </ul>
 ]]></description>
 </item>

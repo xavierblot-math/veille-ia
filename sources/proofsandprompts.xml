@@ -28,6 +28,94 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>There is no royal road</title>
+		<link>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/</link>
+					<comments>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/#respond</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Reactions]]></category>
+		<category><![CDATA[Future]]></category>
+		<category><![CDATA[Philosophy]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4345</guid>
+
+					<description><![CDATA[“I claim no originality in this post, many of the things I say have already been said by people smarter than me and more eloquently. Despite the gloomy tone, this is intended as an optimistic piece for anyone with existential suffering. What are we to make of the recent proof of RH or other proofs by LLMs? […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">Anonymous, Tenure-track assistant professor in Finland</p>
+
+
+
+<p class="wp-block-paragraph">I claim no originality in this post, many of the things I say have already been said by people smarter than me and more eloquently. Despite the gloomy tone, this is intended as an optimistic piece for anyone with existential suffering.</p>
+
+
+
+<p class="wp-block-paragraph">What are we to make of the recent proof of RH or other proofs by LLMs? It is clear that these proofs are extremely difficult to understand. I will attempt an explanation (post-mortem) for why this is.</p>
+
+
+
+<p class="wp-block-paragraph">Mathematics is reductionist and in principle any proof, no matter how complex, can be reduced to a sequence of axioms and logical symbols. When we do this to a complex proof, the sequence of axioms obtained will be hard to distinguish from a (pseudo)random sequence at a quick inspection, apart from syntax.</p>
+
+
+
+<p class="wp-block-paragraph">Consider Wiles’s proof of Fermat’s last theorem. In order to discover this proof, Wiles relied on some of the most sophisticated constructions at the time and contributed many more. Applying the reductionist strategy, this proof can be broken down to a sequence of axioms and logical symbols in a way that we can be sure that even Fermat could have been able to follow every step. (Of course, it would not be necessary to reduce all the way to the axioms but certainly quite far down). Surely no one would suggest that Fermat, having read the proof, would have understood the proof. A mathematical proof is more than the sum of its parts, to use a cliché. What is important is the web of structures and substructures between our carefully chosen definitions and lemmas.</p>
+
+
+
+<p class="wp-block-paragraph">To me the recent proof of RH appears like a random sequence of mathematical ideas developed in the past decades. Almost as if a time traveling mathematician from the future where RH had been solved had come to visit our times and, being of twisted sense of humor, had decided to write down a proof of RH using nothing but the ideas available at our time. Even though we will likely soon after great toil (poor Fermat!) have understood every step in this sequence, no one can claim any time soon to have a deep understanding of the proof in the sense that we usually mean.</p>
+
+
+
+<p class="wp-block-paragraph">The situation is rather goofy: the high-rise building has been constructed except that we now need to build foundations for the wobbly tower. Developing the necessary theories will require great effort from human mathematicians and at least so far, the LLMs have been less than impressive in this regard. I see no reason to believe that LLMs could be trained to do so, after all, the mathematical theories we construct have choices and preferences that are based fundamentally on how the human mind processes mathematics. You and I are not LLMs.</p>
+
+
+
+<p class="wp-block-paragraph">Will mathematicians be needed in the future?</p>
+
+
+
+<p class="wp-block-paragraph">This question is actually two questions within one, a practical and a philosophical. I will have a go at both of them without really answering either.</p>
+
+
+
+<p class="wp-block-paragraph">In the practical aspect, the industrial revolution meant the extinction of many historic professions. Many occupations had to adapt but did not disappear entirely. I believe we are in the second case and not the first, for the reasons discussed above and our role in society will change.</p>
+
+
+
+<p class="wp-block-paragraph">Mathematics has been changing for a long time already and instead of individual brave heroes it is becoming more of a team sport, not to detract anything from the bravery of the individuals. Importance of priority in having the first proof of a result will be lessened and this is not necessarily a bad thing. Some of the favorite papers of mine contain no new results but novel ways to prove old results. No one knows definitively what our part will look like, and I certainly do not claim to know, but I also believe we will have some agency in deciding how our future will look like.</p>
+
+
+
+<p class="wp-block-paragraph">The philosophical aspect concerns also other disciplines besides just mathematics. I will give a philosophical answer despite this not being my expertise. Apologies for my naïveté.</p>
+
+
+
+<p class="wp-block-paragraph">Human life in this world has always been absurd and it is comforting to realize that nothing has changed in this regard. What has changed is that we have been reminded of the absurdity of it all, a fact that we had blissfully forgotten in our day-to-day lives. But fear not, for this bleak awakening also offers salvation.</p>
+
+
+
+<p class="wp-block-paragraph">All meaning in life is created by us humans, whether it be meaning in proofs or otherwise. This does not reduce the significance of our purpose in any way, on the contrary, it makes it all the more important as it is the only thing we can be sure of. We will be able to create new meanings in this strange new world and our hard-gained abilities will help us in fulfilling this new purpose we create. I am not saying that we should not mourn what is being lost. I certainly am devastated and any humor (attempted) in this essay is merely my way of coping. I wish I had concrete solutions to offer, I will try my best but this will take a much longer thought.</p>
+
+
+
+<p class="wp-block-paragraph">For the time being I try to focus on improving my own understanding of mathematics using the classic stare at the blackboard method. For this I have found LLMs counterproductive as their explanations are often superficial and can easily fool us into a false sense of understanding. As Euclid said: “There is no royal road to geometry.” Improving one’s own abilities has always required courageous personal struggle, one that we will always be able to find fulfillment in, and this will never be taken away from us.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 2 December 2026, revised 7 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4345</post-id>	</item>
+		<item>
 		<title>Introducing MathHelm: A Place to discuss AI-generated papers</title>
 		<link>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/</link>
 					<comments>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/#comments</comments>
@@ -137,7 +225,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4380</post-id>	</item>
@@ -1066,96 +1154,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4384</post-id>	</item>
-		<item>
-		<title>We are being too defensive about mathematics and AI</title>
-		<link>https://proofsandprompts.com/2026/12/11/we-are-being-too-defensive-about-mathematics-and-ai/</link>
-					<comments>https://proofsandprompts.com/2026/12/11/we-are-being-too-defensive-about-mathematics-and-ai/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Discovery]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4034</guid>
-
-					<description><![CDATA[The title is meant in two ways. First, mathematics should not be cast as merely a problem-solving activity, at the expense of mathematical discovery. Second, AI is based on mathematics to a larger extent than is generally acknowledged. Mathematicians could play a role in developing radically improved AI systems, in particular ones that are safer and more energy efficient.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://www.unige.ch/~karlssob/">Anders Karlsson</a>, Professor at the <a href="https://www.unige.ch/math/">University of Geneva</a> and <a href="https://www.uu.se/en/study/masters-studies/masters-programmes/subjects/mathematics-and-statistics?gad_source=1&amp;gad_campaignid=24322983033&amp;gclid=CjwKCAiAlKrYBhBuEiwA4o3xoxcZ5wr2dyf-dk6MhZ7UOpunreqdiI7QyigdG0QxNP_stwBYwAiJQxoClHgQAvD_BwE">Uppsala University</a></p>
-
-
-
-<p class="wp-block-paragraph">In some current writing and public discussion about mathematics and AI, I feel that mathematics is implicitly reduced largely to solving prescribed problems. Yes, most of us emphasize the importance of understanding, but mostly in the context of a solution or a proof. Where, in this account, is mathematical discovery? This art and science include proving an entirely unanticipated theorem, formulating a far-reaching conjecture, conceiving an insightful definition or dreaming up new territory for exploration. Examples could include Artin’s reciprocity law, the Weil conjectures, the Atiyah-Singer index theorem, Grothendieck’s theories, Mostow rigidity, and the Langlands program. These developments were driven less by attempts to solve a specific item on a problem list than by efforts to understand mathematical phenomena and uncover new connections, building on earlier work. New discoveries are made throughout everyday mathematical research. One should ask from where do questions and problems originate?</p>
-
-
-
-<p class="wp-block-paragraph">By reducing our field to solving predefined problems, we place ourselves at a relative disadvantage compared with the current AI systems. The general public and decision makers may conclude, after perhaps an initial sympathetic response, that we are not of much use, except for understanding and organizing the AI-generated proofs and teaching mathematics to the next generation. Alternatively, we may defend mathematics as a kind of art form or human activity that has value of its own deserving support. I think this is too defensive.</p>
-
-
-
-<p class="wp-block-paragraph">There is an aesthetic component to the search for general structures through analogy, intuition, and imagination. Since aesthetics is also linked to emotions, there may be no easy way to encode mathematical aesthetic judgements in terms of a reward function for reinforcement learning. Some proofs provided by the current AI are not very intuitive or conceptual. Therefore, if Hardy was right with his dictum “Beauty is the first test: there is no permanent place in the world for ugly mathematics”, humans may have an advantage here.</p>
-
-
-
-<p class="wp-block-paragraph">Even if AI were to outperform humans in every aspect of doing mathematics, it would still be misleading, perhaps harmful, to give the public the impression that mathematical research consists merely of solving problems, even if we are careful to emphasize the importance of understanding the solution.</p>
-
-
-
-<p class="wp-block-paragraph">A second way in which we undersell mathematics is by overlooking the fact that the ideas and methods behind the current AI are mathematical. The present technology has stunning capabilities and can indeed aid mathematical discovery. But there are severe problems such as safety and energy consumption. Neural networks are certain compositions of relatively simple maps, both linear and nonlinear. The terminology is somewhat misleading: neural networks, including those used in large language models, are very different from biological brains. Other important mathematical ingredients come from statistics, optimization and dynamic programming.</p>
-
-
-
-<p class="wp-block-paragraph">AI models that improve their own performance may continue to rely on essentially the same underlying ideas and architecture. Could radically new methods, coming from advanced mathematics, create alternative AI systems that are better performing, in particular safer and more energy efficient?</p>
-
-
-
-<p class="wp-block-paragraph">Our capacity to participate in mathematical discovery, to choose research directions, and to judge their significance is paramount. Any account of mathematical research ought to reflect its full contribution, which includes developing concepts, recognizing fruitful questions, revealing connections, and opening directions whose importance may not yet be apparent. In order to secure funding in the long term, we cannot allow ourselves to be defined merely as solvers of problems, expositors and teachers, as fundamental as these activities are. We should speak more often and confidently about mathematical discovery.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity is-style-dots"/>
-
-
-
-<p class="wp-block-paragraph">See other posts in this blog for deeper discussions on:</p>
-
-
-
-<p class="wp-block-paragraph">&#8211; <a href="https://proofsandprompts.com/2026/10/05/ aesthetics-judgement-in-mathematics/">aesthetics in mathematics</a></p>
-
-
-
-<p class="wp-block-paragraph">&#8211; <a href="https://proofsandprompts.com/2026/08/14/ mathematicians-machines-and-the-earth/">energy consumption of AI</a></p>
-
-
-
-<p class="wp-block-paragraph">&#8211; <a href="https://proofsandprompts.com/2026/09/24/all-the-math-we-will not-see/">my first point</a>.</p>
-
-
-
-<p class="wp-block-paragraph">There are many older pre-AI references, one could refer to, Thurston’s writings is one source, others could be</p>
-
-
-
-<p class="wp-block-paragraph">&#8211; Sullivan, Dennis, Simplicity is the point. In: Simplicity: ideals of practice in mathematics and the arts, 269–274. Math. Cult. Arts, Springer, Cham, 2017. Or see <a href="https://www.youtube.com/watch?v=ixc0TNfT0ks">this talk</a>.</p>
-
-
-
-<p class="wp-block-paragraph">&#8211; For young mathematicians, there are excellent advice in <em>The Princeton Companion to Mathematics, ed. T. Gowers, 2008, pp 1000-1010</em>. The essay that perhaps is the most connected to the above discussion is <a href="https://zw-zhu.github.io/Advice_to_a_Young_Mathematician.pdf">the one by Sir Michael Atiyah</a>.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 22 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/11/we-are-being-too-defensive-about-mathematics-and-ai/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4034</post-id>	</item>
 	</channel>
 </rss>

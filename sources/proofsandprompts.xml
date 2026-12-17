@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Mon, 14 Dec 2026 15:19:36 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 14:13:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,9 +28,269 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>A tale of two clouds</title>
+		<link>https://proofsandprompts.com/2026/12/16/a-tale-of-two-clouds/</link>
+					<comments>https://proofsandprompts.com/2026/12/16/a-tale-of-two-clouds/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Philosophy]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<category><![CDATA[Understanding]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4304</guid>
+
+					<description><![CDATA[“Nearly 70 years ago, the astronomer Fred Hoyle (24 June 1915 – 20 August 2001) wrote the novel ‘The Black Cloud’. Hoyle was an astrophysicist known for his work on stellar nucleosynthesis. He was also the first to introduce the term ‘Big Bang’ in cosmology, somewhat derisively, without believing in it himself. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://cosmology.unige.ch/users/camille-bonvin">Camille Bonvin</a>, Professor, and <a href="https://fiteoweb.unige.ch/~eckmannj/">Jean-Pierre Eckmann</a>, Professor emeritus, at University of Geneva</p>
+
+
+
+<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1024" height="572" data-attachment-id="4303" data-permalink="https://proofsandprompts.com/black-cloud-and-ai-cloud/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?fit=1376%2C768&amp;ssl=1" data-orig-size="1376,768" data-comments-opened="1" data-image-title="The Black Cloud book cover beside a glowing data cloud" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?fit=1024%2C572&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?resize=1024%2C572&#038;ssl=1" alt="Two images side by side. On the left, the red cloth cover of Fred Hoyle's novel The Black Cloud, with a black-and-white image of a dark cloud and a red disc. On the right, a glowing blue cloud icon above rows of servers, with streams of light running into it." class="wp-image-4303" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?resize=1024%2C572&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?resize=300%2C167&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?resize=768%2C429&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/black-cloud-and-ai-cloud.jpg?w=1376&amp;ssl=1 1376w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption">Image supplied by the authors.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Nearly 70 years ago, the astronomer Fred Hoyle (24 June 1915 – 20 August 2001) wrote the novel “The Black Cloud”.<sup data-fn="6f0c1d2e-3a4b-5c6d-8e7f-0a1b2c3d4e5f" class="fn"><a href="#6f0c1d2e-3a4b-5c6d-8e7f-0a1b2c3d4e5f" id="6f0c1d2e-3a4b-5c6d-8e7f-0a1b2c3d4e5f-link">1</a></sup> Hoyle was an astrophysicist known for his work on stellar nucleosynthesis. He was also the first to introduce the term “Big Bang” in cosmology, somewhat derisively, without believing in it himself.</p>
+
+
+
+<p class="wp-block-paragraph">What interests us today, however, is the astonishing connection between Hoyle’s prescient fiction and the questions we all ask about AI. His account of the Black Cloud, strikingly close to modern AI, highlights both the capabilities and the shortcomings of immense computing power.</p>
+
+
+
+<p class="wp-block-paragraph">Hoyle’s short book is set during the Cold War and opens, among other things, with an entertaining description of the period. But events become disturbing and dangerous when an enormous black cloud approaches Earth and blocks the sunlight. Four scientists, a Briton, a Russian, an American, and an Australian, come together to discuss how to respond. The military launches nuclear warheads at the Cloud, which promptly sends them back towards El Paso, Chicago, and Kyiv. All this is merely an introduction to what really interests us here.</p>
+
+
+
+<p class="wp-block-paragraph">After these military failures, the scientists decide to communicate with the Cloud. The story mentions microwaves and a kind of computer with vacuum tubes, in the style of a very realistic 1960s science fiction. After two weeks of unsuccessful attempts, they finally establish a proper transmission and receive replies from the Cloud. These replies are first “translated” into text and then into a synthetic voice (naturally called “Joe”). Very quickly, the Cloud learns English and can easily communicate with the scientists.</p>
+
+
+
+<p class="wp-block-paragraph">What strikes us in Hoyle’s story—remarkably timely in light of our contemporary concerns about AI—is the limitations he attributes to the Cloud as much as to the human species. As we shall see, there is something reassuring about this duality. First, to convey our knowledge to the Cloud, the team feeds it, of course, the Encyclopedia Britannica, all available reference material, and books, using the means available in 1957. Unsurprisingly, the Cloud absorbs everything effortlessly. This is exactly what our AIs do all day long. But Fred Hoyle already anticipates a difficulty. The Cloud says:</p>
+
+
+
+<p class="wp-block-paragraph"><em>The visual arts are clearly related to your perception of the world. But I do not understand at all the nature of music. My ignorance in this respect is scarcely surprising, since as far as I am aware you have transmitted no music. Will you please repair this deficiency?</em></p>
+
+
+
+<p class="wp-block-paragraph">In response, the scientists send it Beethoven’s Piano Sonata No. 106. The famous third movement is almost universally regarded as the pinnacle of Western classical music. The Cloud replies:</p>
+
+
+
+<p class="wp-block-paragraph"><em>Very interesting. Please repeat the first part at a speed increased by thirty per cent. When this had been done, the next message was: Better. Very good. I intend to think this over. Good-bye. […] I don’t agree there, said McNeil. Our appreciation of music has really nothing to do with sound, although I know that at first sight it seems otherwise.</em></p>
+
+
+
+<p class="wp-block-paragraph">It therefore seems to us that Hoyle anticipated one of AI’s fundamental weaknesses, which, in our view, will persist for a long time: creating or recognising music is not the same as understanding it intimately for what it is, or loving it. Perhaps a body is needed for that? Thus, according to Hoyle, some domains remain inaccessible to the Cloud (and to AI). In the same vein, a second subject mentioned by Hoyle that remains mysterious to the Cloud is “love”.</p>
+
+
+
+<p class="wp-block-paragraph"><em>Yet nowhere in literature could I find out what “love” consists of, always the issue is very carefully avoided. This led me to believe that “love” must be some rare remarkable process. Can you imagine my surprise when at last I learnt from medical textbooks that “love” is only a very simple ordinary process shared by a great variety of other animals?</em></p>
+
+
+
+<p class="wp-block-paragraph">This intrinsic limitation of the Cloud, which can know everything yet fails to understand what really matters to us, may put a finger on what distinguishes us from AI.</p>
+
+
+
+<p class="wp-block-paragraph">Hoyle’s story then explores the other direction: transmission from the Cloud to us. In Hoyle’s novel, two scientists volunteer as guinea pigs to see what the Cloud can teach them. The outcome, as you will see, is catastrophic.</p>
+
+
+
+<p class="wp-block-paragraph">The first candidate is seated before a row of screens, and the Cloud sends him information. The result is tragic: the overwhelming influx of raw data overloads his neurological system; he slips into a hypnotic trance, develops an extreme fever, and becomes completely delirious. He is carried to a hospital bed but dies shortly afterwards of acute brain inflammation.</p>
+
+
+
+<p class="wp-block-paragraph">A second candidate then attempts the process at a greatly reduced data rate, hoping to survive the flood of information. Even with these precautions, however, the scale and depth of the knowledge transmitted prove too much. He survives just long enough to explain that the contradictions between his prior knowledge and what the Cloud is transmitting seem to be killing him. And indeed, he dies shortly afterwards.<sup data-fn="9a8b7c6d-5e4f-4a3b-9c2d-1e0f9a8b7c6d" class="fn"><a href="#9a8b7c6d-5e4f-4a3b-9c2d-1e0f9a8b7c6d" id="9a8b7c6d-5e4f-4a3b-9c2d-1e0f9a8b7c6d-link">2</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">This fate, though tragic, ultimately reflects a rather ordinary reality: AI knows everything, stores everything, and classifies everything. There is no point in competing with it on this front; we have already lost. It is better to converse with it, asking the questions that interest us. But what matters most remains intact: there will always be a part of what makes us human that the Cloud cannot truly understand. This two-way dialogue between the Cloud and humanity, superbly described by Hoyle, ultimately puts AI’s potential impact on us into perspective.</p>
+
+
+
+<p class="wp-block-paragraph">The ending does not disappoint. The Black Cloud leaves, but humanity must decide whether to keep communication open. The narrator finds the paper tapes with the code:</p>
+
+
+
+<p class="wp-block-paragraph"><em>This was the code! With a flick I could have sent the paper into the fire, and in a brief second all possibility of any further communication with the Cloud would have been gone for ever. But this is not what I did. Instead I have had a thousand odd copies of the code made up. Should I distribute them throughout the world, in which event nothing can prevent someone, somewhere, sooner or later, getting into touch with the Cloud again? Do we want to remain big people in a tiny world or to become a little people in a vaster world?</em></p>
+
+
+
+<p class="wp-block-paragraph">The world does indeed seem to have gained a new dimension with the arrival of AI, a dimension that seems immense to us, and against which we inevitably feel small. Is this unsettling? Certainly. But humans have always adapted to their own inventions. We can bet that, for all its capabilities, AI will ultimately never replace the unpredictability of human discoveries and inventions that reach far beyond the algorithms of a deterministic system.</p>
+
+
+
+<p class="wp-block-paragraph">Camille Bonvin, Department of Theoretical Physics, University of Geneva<br>Jean-Pierre Eckmann, Department of Theoretical Physics and Mathematics Section, University of Geneva</p>
+
+
+<ol class="wp-block-footnotes"><li id="6f0c1d2e-3a4b-5c6d-8e7f-0a1b2c3d4e5f">Hoyle, Fred. The Black Cloud. William Heinemann Ltd, 1957. <a href="#6f0c1d2e-3a4b-5c6d-8e7f-0a1b2c3d4e5f-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="9a8b7c6d-5e4f-4a3b-9c2d-1e0f9a8b7c6d">We cannot overlook the book’s terrible sentence: <em>If it was contradictions between the old knowledge and the new that destroyed him, then surely someone with very little old knowledge would have done better?</em> <a href="#9a8b7c6d-5e4f-4a3b-9c2d-1e0f9a8b7c6d-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 3 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/a-tale-of-two-clouds/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4304</post-id>	</item>
+		<item>
+		<title>Condemn Alpöge and Anthropic’s anti-scientific behavior</title>
+		<link>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</link>
+					<comments>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 14:13:01 +0000</pubDate>
+				<category><![CDATA[Initiatives]]></category>
+		<category><![CDATA[AI companies]]></category>
+		<category><![CDATA[Initiative]]></category>
+		<category><![CDATA[Open letter]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4608</guid>
+
+					<description><![CDATA[An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://alozano.clas.uconn.edu/">Álvaro Lozano-Robledo</a>, Professor at the <a href="http://www.math.uconn.edu/">University of Connecticut</a></p>
+
+
+
+<p class="wp-block-paragraph">[This post is, essentially, the transcript of <a href="https://youtu.be/z8LU6oyhloM?si=ry9P9yBYIYVSryGd">a video I have made on the subject</a>, which is illustrated with images and relevant documents. People requested a way to add their names in support to this letter – <a href="https://mathandcobb.org/cosign/"><strong>it can be co-signed here</strong></a>.]</p>
+
+
+
+<p class="wp-block-paragraph"><strong>TL,DR: The mathematical community should condemn the anti-scientific behavior of Levent</strong> <strong>Alpöge and Anthropic. Individual mathematicians should not be complicit in the Labs race to the bottom and stop collaborating with Alpöge. The Lean community should not cooperate and process Lean code that has been maliciously obfuscated.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Enough is enough. It is time for the community to condemn the anti-scientific behavior of Levent Alpöge, his unprofessional antics, his lack of transparency, and his lack of respect for the rest of the mathematical community. And this is just not about Alpöge. Anthropic should explain why they are allowing this mockery of science and mathematics to happen by one of their employees, and perhaps their second most well-known employee after their CEO. The community deserves better than having to try to parse historic announcements made in incomprehensible tweet form, by someone that cannot put together enough words to make one coherent sentence. To be clear, this document does not defend OpenAI either – I have been openly <a href="https://youtu.be/xskySq2_xqI?si=GK_Dg0ySgiftXvzJ">critical of both big Labs</a> for quite some time now.</p>
+
+
+
+<p class="wp-block-paragraph">The latest and last drop in the bucket is that he has released the 14.5M lines of Leanslop files for the proofs Claude found of ABC, Vojta, ERH, etc., in a highly obfuscated way that makes even the Lean unreadable to a human, unless a model is used to crack the codenames that have been given to the theorems therein.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized wp-duotone-default"><img data-recalc-dims="1" decoding="async" width="699" height="298" data-attachment-id="4609" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-f8146383/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-f8146383.png?fit=699%2C298&amp;ssl=1" data-orig-size="699,298" data-comments-opened="1" data-image-title="image-f8146383" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-f8146383.png?fit=699%2C298&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-f8146383.png?resize=699%2C298&#038;ssl=1" alt="" class="wp-image-4609" style="aspect-ratio:2.3421052631578947;width:534px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-f8146383.png?w=699&amp;ssl=1 699w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-f8146383.png?resize=300%2C128&amp;ssl=1 300w" sizes="(max-width: 699px) 100vw, 699px" /></figure>
+
+
+
+<p class="wp-block-paragraph">But this is just the last and latest of a long list of unprofessional and disrespectful announcements by Levent, which started long ago when he announced the counterexample to the Jacobian conjecture, for example. Why is this unprofessional and disrespectful? Because the Jacobian conjecture was 87 years old, and many mathematicians, including some today, including graduate students and postdocs, were still working in that area. <a href="https://plover.com/~mjd/misc/icm2026_schedule.html?utm_source=chatgpt.com#:~:text=A%20Result%20on%20the%20Jacobian%20Conjecture">Here is an abstract from the ICM</a> from a mathematician who was going to present work on the jacobian conjecture just days after Levent’s “cute tweet”. You may think that his tweets are just quirky or funny, but they are just disrespectful and harmful to those who work in that area – and any mathematician can tell you that. Levent knows that. He spent enough years within the community to know that much.</p>
+
+
+
+<p class="wp-block-paragraph">To be clear: the issue is not that Levent scooped other mathematicians by disproving the Jacobian conjecture. The issue here is the lack of humility and modesty, and the lack of acknowledgement of all the previous mathematicians who have worked on this problem, whose work has undoubtedly been used to train the models as it respects this and any other open problem. Interestingly, when AxiomMath released a proof of ERH in some cases (before he did), Alpöge complained that the usual norms among mathematicians were not being followed.</p>
+
+
+
+<figure class="wp-block-image size-large is-resized wp-duotone-default"><img data-recalc-dims="1" decoding="async" width="1024" height="850" data-attachment-id="4614" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-e78196ab/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab.png?fit=1159%2C962&amp;ssl=1" data-orig-size="1159,962" data-comments-opened="1" data-image-title="image-e78196ab" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab.png?fit=1024%2C850&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab-1024x850.png?resize=1024%2C850&#038;ssl=1" alt="" class="wp-image-4614" style="aspect-ratio:1.2080200501253133;width:482px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab.png?resize=1024%2C850&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab.png?resize=300%2C249&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab.png?resize=768%2C637&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-e78196ab.png?w=1159&amp;ssl=1 1159w" sizes="(max-width: 1000px) 100vw, 1000px" /></figure>
+
+
+
+<p class="wp-block-paragraph">A long list of discoveries by Claude have been announced via appalling tweets by Alpöge, in most cases implying this to be his own work and discovery – in the absence of transparency of his methods and access to unreleased technology. Some mathematicians who had implied the findings were just the work of LLM have shared with me in private irate messages and conversations with Levent, who was raging because people were not giving him enough credit.</p>
+
+
+
+<p class="wp-block-paragraph">And many of the examples and proofs he has found using Claude have come without the proper credit and attribution we owe to those whose work is used. For example, Alpöge and Howell found elliptic curves of rank 30 and 31, exploiting the work of Elkies and Klagsbrun, without saying so. Only after an independent researcher (Samuel Li) reconstructed the examples did Levent come to X to give an incomprehensible answer covering up his lack of transparency and unethical scientific behavior.</p>
+
+
+
+<figure class="wp-block-image size-large is-resized wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="576" data-attachment-id="4613" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-ece3d223/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223.png?fit=1192%2C670&amp;ssl=1" data-orig-size="1192,670" data-comments-opened="1" data-image-title="image-ece3d223" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223.png?fit=1024%2C576&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223-1024x576.png?resize=1024%2C576&#038;ssl=1" alt="" class="wp-image-4613" style="aspect-ratio:1.778181818181818;width:489px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223.png?resize=1024%2C576&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223.png?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223.png?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ece3d223.png?w=1192&amp;ssl=1 1192w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></figure>
+
+
+
+<p class="wp-block-paragraph">His announcements in the Spring and Summer drew enough attention that OpenAI and Alpöge/Anthropic started a race to the bottom to try to find a proof of a Millenium problem, spending unlimited resources to scoop each other, and then make a spectacle of themselves, hurling accusations of plagiarism at each other. Indeed, Alpöge accused OAI of stealing “his work” and trying to steal the credit and priority that he so much desires – for work produced by Claude.</p>
+
+
+
+<figure class="wp-block-image size-large is-resized wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="514" data-attachment-id="4610" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-654ebe5d/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?fit=1148%2C576&amp;ssl=1" data-orig-size="1148,576" data-comments-opened="1" data-image-title="image-654ebe5d" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?fit=1024%2C514&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?resize=1024%2C514&#038;ssl=1" alt="" class="wp-image-4610" style="aspect-ratio:1.995850622406639;width:481px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?resize=1024%2C514&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?resize=300%2C151&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?resize=768%2C385&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-654ebe5d.png?w=1148&amp;ssl=1 1148w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></figure>
+
+
+
+<p class="wp-block-paragraph">It is worth pointing out that, regardless of Alpöge’s behavior, many of us supported Buckmaster and Alpöge at the time, and signed a related letter <a href="https://mathandai.org/">warning of a severe misalignment</a>. That letter should not be misconstrued as an endorsement of Alpöge’s tactics.</p>
+
+
+
+<p class="wp-block-paragraph">His announcements went from tweet form, to slop natural language proofs, to just Lean proofs in the case of perhaps the most important announcement of our lifetime – a claimed proof of the Riemann hypothesis – without providing any human readable understanding of the ideas that go into the proof. Moreover, his Lean proofs are not nicely curated Lean code, or show any attempt at simplifying the proof by Claude in any way. No, they were comprised of 17M of Leanslop, which was quickly reduced by others to some 70K lines of code after just a few days – showing that he did not even attempt to simplify Claude’s Lean work in his rush for priority and credit.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://x.com/marcusgnt/status/2132650617617199433?a=f-MZ_jCh1W2Py3HafE0&amp;s=20">Like Kisin points out here</a>, just releasing Lean proofs is anti-scientific. Not even an attempt to explain the conceptual framework of the proof is anti-scientific – a proof which of course he doubtfully understands, since this is the work of who knows how many Claude tokens. That is, the Lean proof of RH is the work of an unreleased model, and using an undisclosed amount of resources, that is probably in the tens if not hundreds of millions of dollars. <a href="https://hexagonmath.org/pdf/2611.00637v1">Now we know that Alpöge probably spent some $4M</a> to find Hadamard matrices, so just imagine what he spent to find a proof of RH.</p>
+
+
+
+<p class="wp-block-paragraph">And then came the announcement of the ABC conjecture, and another 40 huge conjectures in diophantine geometry. This time there was no slop natural language, there was not even a remark.pdf with some incoherent explanation of how this came to be.</p>
+
+
+
+<figure class="wp-block-image size-large is-resized wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="465" data-attachment-id="4615" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-51b865f2/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?fit=2048%2C930&amp;ssl=1" data-orig-size="2048,930" data-comments-opened="1" data-image-title="image-51b865f2" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?fit=1024%2C465&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?resize=1024%2C465&#038;ssl=1" alt="" class="wp-image-4615" style="aspect-ratio:2.2017543859649122;width:502px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?resize=1024%2C465&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?resize=300%2C136&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?resize=768%2C349&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?resize=1536%2C698&amp;ssl=1 1536w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-51b865f2.png?w=2048&amp;ssl=1 2048w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Alpöge just posted Lean files with the formalized statements of the theorems he claimed to have proved, or rather the theorems Claude had found, but that he wanted to claim credit and priority on, by releasing just Lean statements – presumably because he knew OpenAI had similar results already that may be announced at any moment. Levent’s announcement did come with yet another incomprehensible tweet where he dropped some bizarre statements about meeting the integers for the first time, and alluded to having constructed absolute shtukas (something that Scholze for example was trying to do and lecturing about).</p>
+
+
+
+<p class="wp-block-paragraph">That was on Dec 7 and then we didn’t hear another word about it until Dec 13. <a href="https://x.com/mathandcobb/status/2131200346697466319?a=jKH3nJMIcntcnFu6Yac&amp;s=20">In the meantime, some of us asked when should we expect the proofs</a>, and we got no response. In fact I got blocked by him on X for asking, since my tweet did get some traction. While not answering any scientific questions about the drop of statements, he did have time to jump on X to write some incoherent rant about the chemical composition of tears (which is <a href="https://www.reddit.com/r/copypasta/comments/8s8iw0/cry_is_free/">a meme in the gaming community</a> to make fun of those who complain – therefore mocking those of us that were rightfully irritated by the lack of details being shared by Levent).</p>
+
+
+
+<figure class="wp-block-image size-full is-resized wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="920" height="552" data-attachment-id="4611" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-ee288eb3/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ee288eb3.png?fit=920%2C552&amp;ssl=1" data-orig-size="920,552" data-comments-opened="1" data-image-title="image-ee288eb3" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ee288eb3.png?fit=920%2C552&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ee288eb3.png?resize=920%2C552&#038;ssl=1" alt="" class="wp-image-4611" style="aspect-ratio:1.668;width:417px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ee288eb3.png?w=920&amp;ssl=1 920w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ee288eb3.png?resize=300%2C180&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-ee288eb3.png?resize=768%2C461&amp;ssl=1 768w" sizes="auto, (max-width: 920px) 100vw, 920px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Why did Alpöge finally say something on Dec 13? Because on Dec 12, OpenAI made a new huge announcements of ChatGPT results, which included ABC, Vojta, Zilber-Pink, and the full ERH, which Levent had claimed on the 7th. So it is unclear who was trying to scoop who, but Alpöge would not have his priority claim spoiled, so he went on X to drop another incoherent text, which presumably claims he had timestamps on his Claude proofs. However, <a href="https://x.com/Jack______M/status/2132952919708492059?a=wn7K4w2muD012KOeAGA&amp;s=20">as someone has pointed out</a>, his RFC timestamps in the latest drop do not support any claim that the code is a month old. Not that it matters – priority and credit lose all meaning when the proofs are found using a model.</p>
+
+
+
+<p class="wp-block-paragraph">And then on Dec 12 Alpöge sent <a href="https://math.mit.edu/~drew/alpoge-anon-claude/">the Lean proofs to Drew Sutherland to be verified</a>. No human readable proof in sight, just 14.5M lines of Leanslop. And to make matters a million times worse, not just Lean, but obfuscated Lean, deliberately stripping names of folders, files, and theorems in Lean, replaced by random strings in order to make the code harder to understand.</p>
+
+
+
+<p class="wp-block-paragraph">Once the obfuscation was clear, <a href="https://x.com/littmath/status/2132604778156785948?a=Q8jxFrx9qf18WzRLaBM&amp;s=20">X erupted with calls of anti-scientific behavior towards Alpöge and Anthropic</a>. And to make matters even worse, Levent himself replied with an even more obfuscating and incoherent message, that does not even begin to explain why the files were obfuscated in this way.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1012" height="623" data-attachment-id="4612" data-permalink="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/image-0b223265/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png?fit=1012%2C623&amp;ssl=1" data-orig-size="1012,623" data-comments-opened="1" data-image-title="image-0b223265" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png?fit=1012%2C623&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png?resize=1012%2C623&#038;ssl=1" alt="" class="wp-image-4612" style="aspect-ratio:1.6262295081967213;width:496px;height:auto" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png?w=1012&amp;ssl=1 1012w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png?resize=300%2C185&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png?resize=768%2C473&amp;ssl=1 768w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></figure>
+
+
+
+<p class="wp-block-paragraph">His explanation is &#8220;programmatic replacement ensures externalizability asap&#8221; means that Anthropic is in control and was worried that his release would provide details of an unreleased model, and therefore they had to obfuscate the code. These are excuses for anti-scientific behavior that result from the unethical tactics of competitive private labs fighting to preserve their bottom line.</p>
+
+
+
+<p class="wp-block-paragraph">This has to stop. Anthropic needs to answer why they are letting him be the ambassador for their latest unreleased model and Claude’s math findings, and Alpöge has to stop this onslaught of unprofessional behavior. What could be the most historic moment in the history of mathematics is being overshadowed by the bizarre antics and behavior of someone who is using an unreleased model, and undisclosed gargantuan resources, and engaging in a war of giant labs, while leaving scorch-earth mathematics in their path. The damage will take decades to repair by the mathematical community.</p>
+
+
+
+<p class="wp-block-paragraph">This has to stop.</p>
+
+
+
+<p class="wp-block-paragraph">Oh, and the mythical definition of Shtukas? <a href="https://mathoverflow.net/questions/518553/would-a-shtuka-over-operatornamespec-bbb-z-prove-effective-results-in-numbe/519575#519575">It is not in this obfuscated Lean slop</a>. Maybe in the next dumpster fire.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 15 December 2026</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/feed/</wfw:commentRss>
+			<slash:comments>45</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4608</post-id>	</item>
+		<item>
 		<title>There is no royal road</title>
 		<link>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/</link>
-					<comments>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/#respond</comments>
+					<comments>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/#comments</comments>
 		
 		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
 		<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
@@ -111,7 +371,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4345</post-id>	</item>
@@ -225,7 +485,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4380</post-id>	</item>
@@ -384,7 +644,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/15/on-the-new-industrial-revolution-with-math-related-remarks/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4343</post-id>	</item>
@@ -521,7 +781,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4341</post-id>	</item>
@@ -643,7 +903,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>14</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">3696</post-id>	</item>
@@ -1047,112 +1307,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4080</post-id>	</item>
-		<item>
-		<title>An Open Letter to the Leaders of the Artificial Intelligence Industry</title>
-		<link>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/</link>
-					<comments>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Creative writing]]></category>
-		<category><![CDATA[Initiatives]]></category>
-		<category><![CDATA[AI companies]]></category>
-		<category><![CDATA[Open letter]]></category>
-		<category><![CDATA[Satire]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3940</guid>
-
-					<description><![CDATA[“Dear Esteemed CEOs of AI Companies, and in particular, Mr. Altman and Mr. Amodei, We, the international mathematical community, would be most grateful if your remarkable AI capabilities could be directed towards finding a definitive cure for male pattern baldness, rather than towards resolving our most cherished conjectures. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://quentin.gazda.fr">Quentin Gazda</a>, Research assistant (maître de conférences) at Institut Mathématiques de Jussieu-Paris Rive Gauche (IMJ-PRG)</p>
-
-
-
-
-
-<p class="wp-block-paragraph">Dear Esteemed CEOs of AI Companies, and in particular, Mr. Altman and Mr. Amodei,</p>
-
-
-
-<p class="wp-block-paragraph">We, the international mathematical community, would be most grateful if your remarkable AI capabilities could be directed towards finding a definitive cure for male pattern baldness, rather than towards resolving our most cherished conjectures.</p>
-
-
-
-<p class="wp-block-paragraph">We sincerely hope that this modest request will find its way into the appropriate hands.</p>
-
-
-
-<p class="wp-block-paragraph">With our deepest gratitude and highest consideration,</p>
-
-
-
-<p class="wp-block-paragraph"><em>The International Mathematical Community</em></p>
-
-
-
-<p class="wp-block-paragraph"><strong>AI Disclosure.</strong> I have not used AI for this text.</p>
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 23 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3940</post-id>	</item>
-		<item>
-		<title>AI-generated proofs commentary</title>
-		<link>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/</link>
-					<comments>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Initiatives]]></category>
-		<category><![CDATA[Digestion]]></category>
-		<category><![CDATA[Evaluation]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4384</guid>
-
-					<description><![CDATA[“It is clear by now that the AI revolution has forced mathematicians to rethink their activity quite in depth. A good way to start this rethinking is by assessing lucidly the capacity of frontier AI models, and by not underestimating once more their future evolution. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a>, Professor at Sorbonne Université and NYU Courant</p>
-
-
-
-<p class="wp-block-paragraph">It is clear by now that the AI revolution has forced mathematicians to rethink their activity quite in depth. A good way to start this rethinking is by assessing lucidly the capacity of frontier AI models, and by not underestimating once more their future evolution. Such an assessment, which is the goal of this project, will hopefully help the mathematical community try to retake control over its destiny.</p>
-
-
-
-<p class="wp-block-paragraph">The recent AI-generated proofs, among them OpenAI’s forced Navier–Stokes blowup and its release of 6 October, caused a lot of uproar, and the papers were for instance called “incomprehensible”, “alien”, or “toxic waste”.</p>
-
-
-
-<p class="wp-block-paragraph">Once experts had had time to study them, I emailed some of them that I knew had been looking into them, with the same open-ended questions and requesting only informal answers. I thank the contributors, who agreed to let me reproduce their commentaries.</p>
-
-
-
-<p class="wp-block-paragraph">I am aware that we’re only at the beginning of this reading and digestion process, and so I plan on adding some others (if you wish to contribute, please contact me directly by email — mylastname at cims dot nyu dot edu).</p>
-
-
-
-<p class="wp-block-paragraph">To read the commentaries, together with my personal takeaways, please go to <a href="https://serfatysylvia.github.io/AI-proofs-commentary/">AI-generated proofs commentary</a>.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 6 December 2026, revised 8 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/11/ai-generated-proofs-commentary/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4384</post-id>	</item>
 	</channel>
 </rss>

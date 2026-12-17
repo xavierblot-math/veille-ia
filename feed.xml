@@ -6,7 +6,39 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 04:42:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 04:42:57 +0000</lastBuildDate>
+<item>
+<title>Digest — 17 December 2026 (3 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-17</link>
+<guid isPermaLink="false">veille-ia-2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
+<h3>Proofs and Prompts (Álvaro Lozano-Robledo) — <a href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/">Condemn Alpöge and Anthropic’s anti-scientific behavior</a></h3>
+<ul>
+<li>An open letter (transcript of a video, with a co-signing form) in which the UConn number theorist calls on the community to condemn how Levent Alpöge and Anthropic have announced Claude’s results, and asks the Lean community not to process deliberately obfuscated code.</li>
+<li>Main grievances, as the author tells them: results announced by tweet without explanation; the ABC/Vojta/ERH statements released as bare Lean statements on 7 Dec, with proofs only after OpenAI’s 12 Dec announcement of overlapping results; and ~14.5M lines of Lean sent to Drew Sutherland with file and theorem names replaced by random strings.</li>
+<li>He also says prior work was not credited (rank-30/31 elliptic curves relying on Elkies–Klagsbrun), and cites Kisin’s view that releasing only Lean, with no conceptual account, is anti-scientific. He notes the RH Lean proof was quickly cut by others from ~17M to ~70K lines.</li>
+<li>He presents this as part of a priority race between labs. He says he criticises OpenAI too, and that his earlier support for the Buckmaster–Alpöge letter on misalignment was not an endorsement of these tactics.</li>
+<li>👉 A sharply worded, one-sided piece, but a key document in the current dispute over credit, transparency and formal proofs in the AI-and-mathematics debate.</li>
+</ul>
+<h3>Proofs and Prompts (Camille Bonvin &amp; Jean-Pierre Eckmann) — <a href="https://proofsandprompts.com/2026/12/16/a-tale-of-two-clouds/">A tale of two clouds</a></h3>
+<ul>
+<li>Two Geneva physicists reread Fred Hoyle’s 1957 novel <em>The Black Cloud</em>, in which a super-intelligent cloud absorbs the whole of human knowledge, as a parable for today’s AI.</li>
+<li>Their claim: like the Cloud, AI can take in everything yet misses what matters to us, such as music (it asks for Beethoven’s op. 106 to be played 30% faster) or love, possibly because it lacks a body.</li>
+<li>In the other direction, the scientists who try to absorb the Cloud’s knowledge die of overload. The authors' lesson: don’t compete with AI on storage, ask it the questions that interest you.</li>
+<li>They end optimistically: humans adapt to their inventions, and AI won’t replace the unpredictability of human discovery.</li>
+</ul>
+<h3>Proofs and Prompts (anonymous, tenure-track assistant professor in Finland) — <a href="https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/">There is no royal road</a></h3>
+<ul>
+<li>An essay on why the recent LLM proof of RH is so hard to understand. Fully reduced proofs look almost random; understanding lives in the web of well-chosen definitions and lemmas, which the LLM proof does not supply.</li>
+<li>Image: a time traveller from the future wrote RH’s proof using only today’s ideas. We now have a tower without foundations, and building the theory beneath it will be human work. The author doubts LLMs can do this, since theories reflect how human minds process mathematics.</li>
+<li>On the future: mathematicians will adapt rather than disappear, mathematics becomes more of a team sport, and priority will matter less. Philosophically, meaning has always been made by humans.</li>
+<li>Personal practice: back to the blackboard. The author finds LLM explanations shallow and prone to giving a false sense of understanding, and ends with Euclid’s “no royal road to geometry”.</li>
+<li>👉 Worth reading in full for its thoughts on understanding versus verification, which also bear on PhD supervision.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 16 December 2026 (3 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-16</link>
@@ -771,29 +803,6 @@
 <li>Core claim: mathematics bundles contemplation of beauty with ego and ambition (Hardy, Conway, and a recent Gowers post are cited). AI threatens the achievement side far more than the beauty side.</li>
 <li>The essay resists reducing everything at stake to vanity: wanting to struggle with hard problems and leave a mark is part of being human. It closes on an exchange with a harmonic-analysis professor, who notes the "thin line between ambition … and pride".</li>
 <li>👉 A candid student's-eye view, useful context for thinking about PhD supervision and the motivations of younger mathematicians.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 17 November 2026 (2 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-17</link>
-<guid isPermaLink="false">veille-ia-2026-11-17</guid>
-<pubDate>Tue, 17 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
-<h3>Proofs and Prompts (Michael Goldman) — <a href="https://proofsandprompts.com/2026/11/16/do-we-still-need-mathematical-journals/">Do We Still Need Mathematical Journals?</a></h3>
-<ul>
-<li>Part of the publishing series. A CNRS research director (LAMA, Paris-Est Créteil) answers his title question with a clear "no".</li>
-<li>He takes Michael Clarke's five functions of journals in turn. arXiv already handles dissemination and registration. Validation was always shaky, and he now trusts an LLM audit more than a human referee's. Filtration happens through arXiv, colleagues and seminars long before publication, given median AMS acceptance delays of 12–17 months.</li>
-<li>That leaves designation, a proxy for hiring and promotion, which the IMU, CNRS and DORA statements already reject. He also points to a seldom-mentioned role: acceptance is one of the few pieces of positive feedback in academic life, which may matter for colleagues' mental health.</li>
-<li>Cost: about €78M a year of French public money goes on subscriptions, roughly half of it to Elsevier, which he says would pay for basic LLM plans for every French researcher. As alternatives he names arXiv plus Hexagon, We Need ABP, the Bourgain Project, and Gowers-style platforms where preprints are discussed. He will stop pushing co-authors to submit, but advises non-tenured people not to follow his example.</li>
-<li>👉 A French, CNRS-centred view that bears directly on refereeing and on career advice for students.</li>
-</ul>
-<h3>Proofs and Prompts (Eric Dolores-Cuenca) — <a href="https://proofsandprompts.com/2026/11/16/update-on-a-new-type-of-paper-mill/">Update on a new type of paper mill</a></h3>
-<ul>
-<li>A Yonsei postdoc follows up on his earlier post about AI-enabled paper mills. He moves the focus to what editors and institutions can do.</li>
-<li>He compares the situation to the Wells Fargo scandal, where pressure on workers led to fraud and only a change of culture fixed it. In mathematics, he cites Clarivate dropping the field from its 2023 highly-cited list over paid-affiliation schemes.</li>
-<li>He points to the IMU–ICIAM report and recommendations on fraudulent publishing (Notices AMS, Oct. 2025; arXiv:2509.09877) as the right tools against paper mills. Hiring that counts only SCIE papers still creates the bad incentives.</li>
 </ul>
 ]]></description>
 </item>

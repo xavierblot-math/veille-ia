@@ -28,6 +28,269 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>Organising an AI seminar in your mathematics department</title>
+		<link>https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/</link>
+					<comments>https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[In practice]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Discussion]]></category>
+		<category><![CDATA[Initiative]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4509</guid>
+
+					<description><![CDATA[“For the past two months, Jack Thorne and I have been organising a seminar on AI and its practical impact on our profession in the maths department at Cambridge. In this post, I will reflect on that experience and try to convince you to perhaps do the same in your department.” […]]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://jeflaga.com/">Jef Laga</a>, Research Fellow at <a href="https://www.joh.cam.ac.uk/">St John&#8217;s College, University of Cambridge</a></p>
+
+
+
+<p class="wp-block-paragraph">For the past two months, Jack Thorne and I have been organising a seminar on AI and its practical impact on our profession in the maths department at Cambridge. In this post, I will reflect on that experience and try to convince you to perhaps do the same in your department.</p>
+
+
+
+<p class="wp-block-paragraph">Mathematics is undergoing a transformation. Our norms, values and practices are up in the air, and there is a lot of uncertainty about where this is all going. Since the summer, I have been hungry for productive conversations around this, beyond the occasional throwaway comment at the coffee or lunch table. We need to make sure ideas and opinions about maths and AI don&#8217;t crystallise without a proper community conversation. After all, we are not passive observers: together we can decide what the future of the profession will look like. Many of these conversations are already happening on this blog and at large gatherings, but I thought it would be nice to think on a much smaller scale.</p>
+
+
+
+<p class="wp-block-paragraph">This led to the format of our seminar. Around twenty people attended it every week, from first-year PhD students to senior faculty members. We only advertised this in the number theory and geometry research groups, to keep numbers low enough to allow ample time for discussion and interaction. We discussed four themes: supervising and being a PhD student, the journal system, teaching and learning, and doing research. We kicked off each theme with a presentation sharing relevant studies, articles and the presenters’ own practical experiences. For example, during the publishing session, three journal editors shared some problems journals in the system are facing and their outlook on the future. The rest of the time was reserved for questions from the audience and small-group discussions. More than half of our seminar time was devoted to these interactions.</p>
+
+
+
+<p class="wp-block-paragraph">Simply grappling with these issues together gave me an increased sense of optimism that many people are thinking hard about them and are doing so in good faith. The seminar has helped me refine my thinking about the challenges we face, and I’m feeling much more equipped to tackle them than two months earlier. Other participants told me they shared these feelings, and early-career researchers mentioned they benefitted from hearing professors engaging with these topics.</p>
+
+
+
+<p class="wp-block-paragraph">If you think you and others in your department might benefit from structured conversations about maths and AI, my advice would be: don’t overthink it and go for it. The goal doesn’t need to be having perfect answers to every question we face: no one has them anyway. Figure out what works for your department, and get organised.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 9 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4509</post-id>	</item>
+		<item>
+		<title>Mathematics as a longue durée activity</title>
+		<link>https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/</link>
+					<comments>https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Personal experience]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<category><![CDATA[Writing]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4507</guid>
+
+					<description><![CDATA[“I am writing this essay in the aftermath of the open season declared by AI companies on prized open problems in mathematics. AI’s successes have persuaded some that the days of mathematics as a human-led activity are numbered. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://www.math.ucla.edu/~shekhar/">Chandrashekhar Khare</a>, Professor at <a href="https://www.ucla.edu/">UCLA</a></p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph">The exchanges with AI described in this essay took place in August and September 2026 using ChatGPT in an extended-reasoning mode. I have also used ChatGPT extensively in drafting and revising this essay, through the process of dictation, iteration, and resistance described below. The final wording remains my responsibility.</p>
+</div>
+
+
+
+<h2 class="wp-block-heading">Prelude</h2>
+
+
+
+<p class="wp-block-paragraph">I am writing this essay in the aftermath of the open season declared by AI companies on prized open problems in mathematics. AI’s successes have persuaded some that the days of mathematics as a human-led activity are numbered. I would like to suggest that mathematics might dry up without the subjectivity its human practitioners bring to it. LLMs have come up with some spectacular proofs within days or weeks, using methods that human beings developed over much longer periods. I feel that it is in this longue durée of mathematical thought—the slow development of ideas and points of view—that the sensibilities of mathematicians will continue to matter.</p>
+
+
+
+<p class="wp-block-paragraph">To make this point, I want to start with something more obviously subjective: the prose style of an author.</p>
+
+
+
+<p class="wp-block-paragraph">I began using AI as an aid to writing after an accident limited my ability to write by hand. I found it especially useful for emails. I could dictate in a rough, freewheeling way, with repetitions and loose ends. It would impose order and clear away obscurities. But arriving at drafts that have my voice requires resistance. I dictate something; it cleans it up and gives back generic prose. I have to push back against its formulations, often repeatedly.</p>
+
+
+
+<p class="wp-block-paragraph">This is quite different from my experience of using AI to do mathematics: it can sometimes, on its own, come up with a trick or a new idea that I had missed. Mathematical problems seem to offer it more traction. Its difficulty in coming up with a sentence that satisfies me seems tied to the particularity of my sensibility. Unless the sentence works for me, how can I hope it will appeal to my readers?<sup data-fn="d79f5661-895a-588a-b6b5-da76d821a516" class="fn"><a href="#d79f5661-895a-588a-b6b5-da76d821a516" id="d79f5661-895a-588a-b6b5-da76d821a516-link">1</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">I believe that sensibility plays a vital, though less apparent, role in mathematical work as well. Its role becomes clearer in work pursued over long stretches of time on questions that seem inaccessible, when little in what is known offers any guidance. One then moves under the influence of something more elemental: intuition, gut feeling and sensibility that keep one engaged and absorbed in the question even when one seems to be drawing no closer to the answer one set out to find.</p>
+
+
+
+<p class="wp-block-paragraph">A mathematician’s most original work grows out of a point of view that takes them beyond the exercise of talent and acquired skill. Such a point of view, as vital for a mathematician as for a painter or musician, typically emerges through sustained immersion in mathematical thought—Newton’s phrase “continual thought” comes to mind—that transforms knowledge and skill into a personal way of seeing and creating. The Langlands program is a compelling example of how such a vision can shape a vast body of mathematics. Even an individual proof can bear a recognisable personal stamp. When Johann Bernoulli recognised Newton’s hand in an anonymous solution to the brachistochrone problem, he likened it to recognising the lion by its claw.</p>
+
+
+
+<p class="wp-block-paragraph">There is also the element of play in mathematics: doing the “unnecessary”. Ramanujan mused about the numbers <math data-latex="\tau(n)"><semantics><mrow><mi>τ</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow><annotation encoding="application/x-tex">\tau(n)</annotation></semantics></math> in 1916 and came up with strange-looking observations and conjectures that intrigued mathematicians for decades and led to several theoretical developments. His musings acquired meanings and depths he could not have foreseen. Such play, together with sustained thought and the friction of working through difficult mathematics, helps us develop the points of view from which discoveries emerge.</p>
+
+
+
+<p class="wp-block-paragraph">The example from my own work below illustrates how sustained exploration of a problem, guided by instinct, can lead to unexpected discoveries even while the problem itself remains impregnable.</p>
+
+
+
+<h2 class="wp-block-heading">An illustrative mathematical episode</h2>
+
+
+
+<p class="wp-block-paragraph">After Jean-Pierre Wintenberger and I finished proving Serre’s modularity conjecture around 2009, I wanted to make a fresh start. That conjecture had been my principal motivation for more than a decade. The field of modularity was full of interesting developments, but I wanted to push in another direction.</p>
+
+
+
+<p class="wp-block-paragraph">Thinking about Serre’s conjecture had itself begun as an open-ended project. In my book <em>Chasing a Conjecture</em>, which recounts my work towards its proof, I described the freedom that drew me to it:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">I wanted to try and work on something that was open-ended. […] This prompted me to start thinking, soon after I joined TIFR, about the most central question in my field: Serre’s conjecture. By its very nature this would be chancy work, almost like panning for gold.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">Wintenberger and I began thinking about the Leopoldt conjecture, a problem in number theory formulated in 1962. I have been thinking about it for the last fifteen years, and I am no closer to proving it now than when I began. Yet the effort has led to new mathematics in joint work with Srikanth Iyengar and Jeffrey Manning, and more recently also with Fred Diamond, that might not otherwise have arisen.</p>
+
+
+
+<p class="wp-block-paragraph">Known results on Leopoldt’s conjecture used transcendental number theory. I wondered whether automorphic forms and congruences between them could offer another approach. Wintenberger and I began with a criterion of Iwasawa’s. We found other questions equivalent to the conjecture and struggled with them for a long time, but the approach led nowhere.</p>
+
+
+
+<p class="wp-block-paragraph">In a conversation, Andrew Wiles pointed me to a method in his celebrated paper on Fermat’s Last Theorem. In earlier readings of his paper, I had overlooked this part of the argument. It had been superseded by later techniques, but for my purposes its directness seemed useful.</p>
+
+
+
+<p class="wp-block-paragraph">Two paths forked from this conversation. On one, we tried to adapt Wiles’s method, which relied on <em>congruence modules</em>, to a setting related to Leopoldt’s conjecture. On the other, we tried to understand Wiles’s argument more closely and apply it in greater generality.</p>
+
+
+
+<p class="wp-block-paragraph">On the first path, inspired by the crucial role congruence modules played in Wiles’s argument, Srikanth, Jeff and I sought to generalise their definition to our situation. We hoped that extending it to the more general notion of a <em>congruence module in higher codimension </em>would help us adapt Wiles’s method to make progress on Leopoldt’s conjecture.</p>
+
+
+
+<p class="wp-block-paragraph">The definition arose from a mathematical necessity in the approach we were pursuing. It has not helped us make progress on Leopoldt’s conjecture. But once we had defined <em>congruence modules in higher codimension</em>, we were led to ask what broader number-theoretic meaning this algebraic invariant might have. Exploring that question has led to some of our progress towards the Tamagawa number conjecture of Bloch–Kato for adjoint motives of modular forms, in joint work with Fred, Srikanth and Jeff.</p>
+
+
+
+<p class="wp-block-paragraph">Playing a part in creating a viable definition has been a very satisfying experience for me. It is a bit like creating a character and then seeing it make its way in the world. If a machine had simply been asked to make progress on the Bloch–Kato conjecture, it seems unlikely to me that it would have arrived directly at this definition: there may not have been enough signal in the literature to guide it.<sup data-fn="ea0f190c-7e27-5138-a1cc-844e72792ef7" class="fn"><a href="#ea0f190c-7e27-5138-a1cc-844e72792ef7" id="ea0f190c-7e27-5138-a1cc-844e72792ef7-link">2</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Meanwhile, I was pursuing the second path. I wanted to develop a version of Wiles’s argument that would give simpler proofs of generalisations of his results that had been established by more sophisticated methods, and also yield effective bounds that those methods had not provided. I remember J. W. S. Cassels describing his mathematical taste as “aggressively lowbrow” during a course I attended in Cambridge. I share this taste.</p>
+
+
+
+<p class="wp-block-paragraph">Stefan Patrikis joined me in this effort. We followed Wiles’s approach, but examined the interaction between the rings and modules involved more closely than was needed under the hypotheses of the original argument. This allowed us to obtain information without requiring the strong freeness properties that Wiles had invoked.</p>
+
+
+
+<p class="wp-block-paragraph">Here too, the classical congruence modules seemed to be the right tool. But to extend the argument further, we appeared to need an additional fact about them that we could not prove. Our work had led to a question in commutative algebra, which I discussed with ChatGPT over several exchanges without resolving it.</p>
+
+
+
+<p class="wp-block-paragraph">After Stefan and I had written our paper and submitted it to a journal, I gave it to ChatGPT and explained exactly why we needed an answer to this question. This time it suggested a way of bypassing the step involving congruence modules that had held us up in finding a more general result. The suggestion looks promising, though it still needs to be worked out and checked. ChatGPT zeroed in on a key structure in our situation that we had not fully exploited.</p>
+
+
+
+<p class="wp-block-paragraph">This was clearly an insight, and one we had missed. My reaction was bittersweet. I was happy to have a possible way around what had seemed the main obstruction, but I kicked myself a little for not having seen it. The congruence module had been a fruitful clue, yet perhaps my focus on it had also blinkered me.</p>
+
+
+
+<p class="wp-block-paragraph">To quote again from my book:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Much human effort would be saved if there were a <em>yaksha</em>—a creature neither of heaven nor of the earth—who specialized in telling people when they were on the wrong track, counselling them that what they were trying could simply never work.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">One should beware of what one wishes for, especially now that LLMs may hover around us like ever-present <em>yakshas</em>. Had I been given the AI suggestion when I first began thinking about Wiles’s method, seeing how to bypass congruence modules on one path might have led us to think they were not relevant on the other path as well. I might then never have done the joint work on the Bloch–Kato conjecture, which grew out of the new definition of <em>congruence modules in higher codimension</em>.</p>
+
+
+
+<p class="wp-block-paragraph">In my book I described the importance of this long-term engagement:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">The French term longue durée, used in historical studies that emphasized long-term historical structures over short-term studies of cause and effect, seemed relevant and key to understanding the development of mathematical ideas. To trace the arc of an idea needed longitudinal studies. […] Most good ideas in mathematics emerged from years of thinking and fiddling around with certain themes and idées fixes.</p>
+</blockquote>
+
+
+
+<h2 class="wp-block-heading">A conclusion of sorts</h2>
+
+
+
+<p class="wp-block-paragraph">The most compelling problems in mathematics—the ones that can utterly consume a person—are often ahead of their time. The mathematics around them must first develop, and this may take decades and the work of many people. Even within one person’s work, repeated unsuccessful attempts can gradually change an approach. In my book I described this process:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">I learnt later that this was common practice amongst mathematicians, to keep trying ideas that may not have worked but which one could not let go of. Wiles has compared mathematical research to evolution: one keeps trying something that does not work, but over time there are minute changes in the way one thinks about it. One keeps coming back to it periodically and failing, but never failing in the same way twice, as each time, one unconsciously introduces a new variant of the method. This is inevitable as one cannot remember exactly what one had tried before that had not worked. An idea that ultimately works might emerge from this process, a variant of the original idea arrived at by constantly fiddling around.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">This preoccupation with a problem over generations of mathematicians may work in the way that the elements weather a landscape. Such problems can inspire us in very indirect ways, leading us to develop theoretical ideas that seem to forsake the problem and then sometimes solve it almost as an afterthought.<sup data-fn="3fe188d2-69c0-578d-9a2b-47abbe4bfc11" class="fn"><a href="#3fe188d2-69c0-578d-9a2b-47abbe4bfc11" id="3fe188d2-69c0-578d-9a2b-47abbe4bfc11-link">3</a></sup> To me, this seems to arise from mathematics being a way of relating to the world, a sensibility that makes possible such long-term, open-ended thinking. We cannot help doing mathematics, just as a certain response to the world leads a person to paint, or sing, or compose music.</p>
+
+
+
+<p class="wp-block-paragraph">AI could become a powerful ally in this evolutionary process. My hope is that it will sustain and enrich this exploration without usurping it.</p>
+
+
+
+<p class="wp-block-paragraph">If instead AI companies swipe problems off our desks, we could lose the sustained exploration through which we discover what to focus on, guided by our interests, experience, expertise, and, perhaps most importantly, an emerging point of view. My hunch is that we would then become mathematically disenfranchised, and mathematics itself could slowly wither.</p>
+
+
+
+<h2 class="wp-block-heading">Note on quotations</h2>
+
+
+
+<p class="wp-block-paragraph">The extended quotations from my book <em>Chasing a Conjecture </em>(Juggernaut Books, New Delhi, 2025) are drawn, in order, from “Prospecting for Gold” (p. 177), “Escaping Pasadena” (the yaksha passage), “Breaking Through in Strasbourg” (pp. 245–246), and “Escaping Pasadena” again (p. 115).</p>
+
+
+
+<p class="wp-block-paragraph">I would like to thank Don Blasius for his generous help in improving this essay through numerous helpful comments and suggestions. I would also like to thank Anoop Prasad for encouraging me to clarify the distinction between the classical definition of congruence modules and its generalizations in our work.</p>
+
+
+
+
+
+
+<ol class="wp-block-footnotes"><li id="d79f5661-895a-588a-b6b5-da76d821a516">I remember a well-known Indian classical vocalist saying in an interview that if he was not absorbed in his own recital, how could he hope his listeners would be? <a href="#d79f5661-895a-588a-b6b5-da76d821a516-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="ea0f190c-7e27-5138-a1cc-844e72792ef7">Whenever I suggest that a machine might or might not be able to do something, I am only guessing. Only time will tell what machines, on their own or in collaboration with humans, will be capable of. <a href="#ea0f190c-7e27-5138-a1cc-844e72792ef7-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="3fe188d2-69c0-578d-9a2b-47abbe4bfc11">The way Fermat’s Last Theorem was proved is a striking example of this. <a href="#3fe188d2-69c0-578d-9a2b-47abbe4bfc11-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 7 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4507</post-id>	</item>
+		<item>
 		<title>Who Will Pay for Understanding?</title>
 		<link>https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/</link>
 					<comments>https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/#comments</comments>
@@ -106,7 +369,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/feed/</wfw:commentRss>
-			<slash:comments>22</slash:comments>
+			<slash:comments>39</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4347</post-id>	</item>
@@ -832,7 +1095,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/feed/</wfw:commentRss>
-			<slash:comments>103</slash:comments>
+			<slash:comments>120</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4608</post-id>	</item>
@@ -1334,246 +1597,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4341</post-id>	</item>
-		<item>
-		<title>Why and how to decouple mathematical careers from research evaluation?</title>
-		<link>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/</link>
-					<comments>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Initiatives]]></category>
-		<category><![CDATA[Community]]></category>
-		<category><![CDATA[Norms]]></category>
-		<category><![CDATA[PhD students]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=3696</guid>
-
-					<description><![CDATA[Will it remain possible to distinguish human-produced mathematical research results from AI output? If not, we should make mathematical careers independent of research evaluation. This would be a painful step, but may be necessary to protect the mathematical community from predominantly recruiting AI impostors. Here is a sketch of how it could work.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://gaati.org/rahm/">Alexander D. Rahm</a>, professor at the <a href="https://gaati.org/about/en/">GAATI Mathematics Laboratory of Université de la Polynésie Française</a></p>
-
-
-
-<p class="wp-block-paragraph">At a moment where it is questionable if it will remain possible to distinguish human-produced mathematical research results from AI output, it should be taken into consideration whether to make mathematical careers independent of research evaluation. This would be a painful step (especially for people like me, who have throughout most of their adult life seen the meaning of their life in contributing to mathematical research), but in order to protect the mathematical community from predominantly recruiting AI impostors with few mathematical skills in their own brain, it is an option well worth considering. Here is a sketch of how it could work to decouple mathematical careers from research evaluation, keeping human mathematics alive.</p>
-
-
-
-<p class="wp-block-paragraph">Disclaimer: This sketch is made for the discipline of theoretical mathematics, restricted to those institutions which conduct research on it.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>1.) Creating new ranking criteria for job candidates.</strong></p>
-
-
-
-<p class="wp-block-paragraph">Publication lists have been the central element in evaluating candidates to be hired or promoted on mathematical jobs, and they are in danger to be flooded with AI produced publications.</p>
-
-
-
-<p class="wp-block-paragraph">As already suggested in a report released by mathematicians at a recent Harvard-led summit, the requirement for PhD theses to contain new results could be dropped<sup data-fn="1b0b2576-9c89-4543-babc-aae1c504f88e" class="fn"><a href="#1b0b2576-9c89-4543-babc-aae1c504f88e" id="1b0b2576-9c89-4543-babc-aae1c504f88e-link">1</a></sup>.</p>
-
-
-
-<p class="wp-block-paragraph">In exchange, PhD students could take a national written and/or oral exam (open to foreign candidates), in which they would have to find, without access to any electronic device, proofs for statements from advanced subjects in a mathematical discipline of their choice (into the study of which they would put the emphasis of their PhD studies).</p>
-
-
-
-<p class="wp-block-paragraph">For example, in France’s higher education system, there are yearly national competitions such as the “Agrégation”, which examines the Master degree knowledge of the candidates, and ranks them<sup data-fn="24b67e65-240b-44b6-bba5-9915dce5e67d" class="fn"><a href="#24b67e65-240b-44b6-bba5-9915dce5e67d" id="24b67e65-240b-44b6-bba5-9915dce5e67d-link">2</a></sup>.</p>
-
-
-
-<p class="wp-block-paragraph">For PhD students, one could develop a similar competition of written and/or oral exams, but with more advanced and specialized topics.</p>
-
-
-
-<p class="wp-block-paragraph">In the United States of America, there are qualifying exams in the PhD programs, which could be reorganized by the AMS such that PhD candidates and examiners visit other institutions, in order to produce qualifying exam grades according to some national quality standards.</p>
-
-
-
-<p class="wp-block-paragraph">This would yield yearly national rankings of the candidates on the job market. Based on these rankings, candidates could be hired as university faculty straight after the completion of their doctoral studies.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>2.) Creating new ranking criteria for promotions.</strong></p>
-
-
-
-<p class="wp-block-paragraph">For the faculty members who are eligible for a promotion, a peer review of their teaching could be carried out by external colleagues, in order to rank them against their local colleagues (this would avoid involving evaluation by students, which is very problematic because it incites to lower the quality standards).</p>
-
-
-
-<p class="wp-block-paragraph">A teaching peer review has the obvious downside that impressions on the reviewers are very subjective. This could be somewhat averaged out by having a dozen of reviewers (if possible from different institutions) in the back row of the room of a sample class with real students, and letting them submit their feedback anonymously. So the teacher would know who were the reviewers, but not who wrote which review &#8211; the reviewers would then hopefully feel free to express their impressions frankly, and over the dozen of reviews, a somehow meaningful average grade could come out.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>3.) Postponing research training.</strong></p>
-
-
-
-<p class="wp-block-paragraph">As PhD students would no more be evaluated on research (they would mainly spend their time on preparing themselves for the qualifying exams, respectively national exams), they won’t be expected to have developed research skills. Instead, each newly hired faculty member (in a category where scientific research is expected) should pick a research mentor, and start their research studies during the first two years, in which they will work half time teaching. Every two years, there shall be a “research thesis defense”, in which they present the progress they have made. One proposal on how to organize such “research thesis defenses” is made <a href="https://proofsandprompts.com/2026/11/01/a-new-system-of-accreditation/">here</a>.</p>
-
-
-
-<p class="wp-block-paragraph">Candidates who do not have a strong thesis defense shall get their workload shifted into teaching and administration, with no expectation to do research. They can however reach the rank of full professor, because this only depends on their teaching peer-review. There could be a second (and maybe even a third) chance to enter into research, maybe 10 years after the last failed thesis defense, providing again two years with the halved teaching and administration load to prepare another thesis defense.</p>
-
-
-
-<p class="wp-block-paragraph">Candidates who perform excellently in their thesis defense, shall get recommendation letters for research semesters, sabbatical years and post-doctoral stays at different universities. Instead of hiring post-docs who are temporary staff before reaching a faculty position, in this setting mathematics departments would hire post-docs who are faculty of a different university and pay for a teaching replacement. As an alternative, the new department could pay post-docs a temporary salary, while their home institution puts them on unpaid leave and hires a teaching replacement.</p>
-
-
-
-<p class="wp-block-paragraph">In hiring processes where there are no suitable external candidates, the post-doc position could be attributed as research semesters to a faculty member of the same university.</p>
-
-
-
-<p class="wp-block-paragraph">This system will make many mathematicians drop out of research rather quickly (but without making them feel punished), and considerably lower the production of journal articles. However, as the present volume of mathematical publications is already so huge that no human could read even all the parts of it concerning her/his mathematical discipline, impacts on mathematics would be unlikely to be significant.</p>
-
-
-
-<p class="wp-block-paragraph">Conversely, those mathematicians who do want to dedicate themselves to research and put the necessary efforts into it, will have the paid work-time to do it properly, and the opportunity to participate in the growth of human knowledge.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>4.) One could consider to increase the age limit for the Fields medal by three years.</strong></p>
-
-
-
-<p class="wp-block-paragraph">This would compensate for starting the research training approximately three years later, which is currently the time expected in many places to be spent on the preparation of a written PhD thesis (even though there are of course variations).</p>
-
-
-<ol class="wp-block-footnotes"><li id="1b0b2576-9c89-4543-babc-aae1c504f88e"><a href="https://current.fas.harvard.edu/stories/solving-urgent-math-problem-how-educate-grad-students-amid-ai-disruptions">Harvard-led summit report on graduate mathematics education and AI</a>. <a href="#1b0b2576-9c89-4543-babc-aae1c504f88e-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="24b67e65-240b-44b6-bba5-9915dce5e67d">French <em>Agrégation</em>: <a href="https://en.wikipedia.org/wiki/Agr%C3%A9gation">general overview</a> and <a href="https://fr.wikipedia.org/wiki/Agr%C3%A9gation_de_math%C3%A9matiques">mathematics examination</a>. <a href="#24b67e65-240b-44b6-bba5-9915dce5e67d-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 13 November 2026, revised 7 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">3696</post-id>	</item>
-		<item>
-		<title>You are an adult, and I cannot keep holding your hand</title>
-		<link>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/</link>
-					<comments>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[AI companies]]></category>
-		<category><![CDATA[Critique]]></category>
-		<category><![CDATA[Ethics]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4097</guid>
-
-					<description><![CDATA[I believe this is a symptom of another, more insidious incorrect narrative: that whether or not to use LLMs in your research is a personal choice, and either choice should be respected equally by the community. Unfortunately, this view is irreparably flawed for a very simple reason: some choices are bad choices.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">A postdoc</p>
-
-
-
-<p class="wp-block-paragraph">I’ve noticed a narrative emerging recently which suggests that as a community, we need to ensure we aren’t too vocal about our AI concerns lest we incentivise undesirable behavior. In conversations both online and offline, over and over I have heard colleagues suggest that any public criticism of LLM use in research is a problem because it incentivises people to lie in their AI disclosures. I have encountered multiple claims that any measure which asks people to adhere to certain restrictions or reporting requirements in aspects of their LLM use is useless or purely symbolic because <a href="https://proofsandprompts.com/2026/10/19/contribution-credit-and-community/">someone might ignore them</a>. I have even heard suggestions that criticizing unscrupulous or undisclosed AI use in research is unfair to early career researchers, who stand to gain the most from engaging in these practices, because <a href="https://proofsandprompts.com/2026/10/24/on-disclosure-and-shame/">such criticism might make them feel bad about their actions</a>. I would like to offer a counternarrative:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>It is completely reasonable to expect a human adult not to commit professional misconduct.</strong></p>
-
-
-
-<p class="wp-block-paragraph">Even when it would benefit them to do so. Even if people might get mad at them.</p>
-
-
-
-<p class="wp-block-paragraph">I bring this up not because it’s a complicated issue (see the bold text above) but because I believe it’s a symptom of another, more insidious incorrect narrative: that whether or not to use LLMs in your research is a personal choice, and either choice should be respected equally by the community. This is often presented as a sort of common-sense, middle-ground position (see, for example, the recent <a href="https://cn.math.cnrs.fr/Doc/Advice_CR2027.pdf">CNRS competition advice</a> which state that candidates will not be discriminated against for using AI in their research nor for refusing to use it). I can see why this narrative would be appealing; adopting it allows one to avoid taking a side. Unfortunately, this view is irreparably flawed for a very simple reason:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Some choices are bad choices. Good choices and bad choices should not be respected equally.</strong></p>
-
-
-
-<p class="wp-block-paragraph">“Now hold on,” you might be worrying. “Criticizing people’s individual choices is generally an unproductive strategy when dealing with a systematic issue. In the environmental movement, we realized long ago that shaming regular people for their personal fossil fuel consumption doesn’t have a meaningful impact on emissions, and it does give people the impression that the movement is too overwhelming to participate in.”</p>
-
-
-
-<p class="wp-block-paragraph">True. Criticizing people’s individual choices is generally an unproductive strategy when engaging <em>with the public</em> on a systematic issue. We are not the public in this situation, however. When I say to a colleague, “I think it is irresponsible for you to use LLMs in your research,” I am not saying to my neighbor, “I think it is irresponsible for you to drive your car to work.” I am a researcher, saying to another researcher, “I think it is irresponsible for you to use your position as a trusted public figure to launder this company’s reputation.” Does my neighbor’s car make a difference? In the grand scheme of things, no. Did the scientists who helped oil companies deny climate change make a difference? Yes, and the resulting blow to public trust also paved the way for a sequence of public health disasters and threats to democracy. We, trained STEM experts as a whole, still have not regained that trust.</p>
-
-
-
-<p class="wp-block-paragraph">I am not the first to say this, and I am sure I will not be the last, but I will reiterate it because it is of central importance: major AI companies are using their adoption in mathematics research as supporting evidence in a campaign to market their product as an alternative to skilled labor. There’s a lot I could say about the negative consequences we will all face if they succeed, but I think it’s more interesting to report the community’s views. At the time of writing, 67% of respondents to the <a href="https://community.futuresofmaths.com/">Future of Maths</a> poll agree with the assessment that technofeudalism is coming. 66% of us agree that LLMs are based on intellectual theft, 73% are concerned about the environmental effects of AI use, 84% fear that using LLMs will cause them to lose skills they currently possess, 68% believe that AI companies are deliberately disrupting the mathematical community for their own gain, and 83% think that AI-related issues for mathematics are of minor importance compared to the impact and risks of AI on society at large. I think that’s probably sufficient supporting evidence for the purposes of this post.</p>
-
-
-
-<p class="wp-block-paragraph">When you see major AI companies making an argument that their product must be better and smarter than humans because mathematicians are using it for their research, and you proceed to use it for your research, you are joining their public relations team. You are lending your professional credibility to their cause. Each of us was given an incredible opportunity, often using public money, to spend years studying a topic that most of us see beauty and wonder in. Most people never get that opportunity. Because you received this incredible opportunity and they did not, they are counting on you to represent mathematical happenings to them fairly and accurately. Ask yourself what you are communicating to them now. Is it your honest professional opinion that based on its performance in research mathematics, AI can and should replace humans? Is it your professional opinion that a Lean certificate confirming the Riemann Hypothesis is worth taking a step towards global technofeudalism? If not, you should probably not give AI companies the opportunity to present your views this way.</p>
-
-
-
-<p class="wp-block-paragraph">I cannot tell you that complicity in this marketing campaign violates the professional ethical standards of mathematics because we don’t officially have any. Using public money on AI licenses seems to me like it ought to be in violation of many grant agencies’ ethics policies, but they seem unwilling to enforce this, and I cannot make them. All I can say is that if you’re allowing AI companies to use you as a marketing tool, I think you’re betraying the public trust placed in you, I think you’re doing serious and active harm to society, and I think that’s pretty fucked up.</p>
-
-
-
-<p class="wp-block-paragraph">I have heard a lot of arguments about this, and after spending the last several months coddling my grown adult colleagues, I am out of patience.</p>
-
-
-
-<p class="wp-block-paragraph">“But I’m worried about my job security if I don’t publish enough papers!” Me too. I was worried about my job security before AI, and I’m sure I’ll be worried about it until the day they finally kick me out of here. You and I both knew this was an unstable career when we chose to pursue it. Abusing your current position for personal career gain is professional misconduct, and anxiety is not an excuse for it.</p>
-
-
-
-<p class="wp-block-paragraph">“But I think in an ideal world it could be used for some things without causing any problems!” That’s not relevant. We live in this world, where it is causing lots of problems.</p>
-
-
-
-<p class="wp-block-paragraph">“But people will be mad at me!” Probably. Sometimes doing the right thing means people will be mad at you. Doing something you know is wrong because you want to fit in with other people who are doing it is called succumbing to peer pressure, and it’s pretty universally regarded as something to be avoided.</p>
-
-
-
-<p class="wp-block-paragraph">“But I don’t want to have to prove lemmas!” Then why did you become a mathematician?</p>
-
-
-
-<p class="wp-block-paragraph">“But aren’t you curious what the answers to your favorite questions are?” Of course. Principles of research ethics don’t stop applying because you really really want to know.</p>
-
-
-
-<p class="wp-block-paragraph">I am not saying any of this because I am trying to make people who use LLMs in their research feel bad. I am saying it because it is true and important. If the points I’m raising here do make you feel bad, that is for you to investigate. You are an adult. If you do not know how to recognize your own conscience by this point in your life, I do not know how to help you.</p>
-
-
-
-<p class="wp-block-paragraph">There is exactly one counterpoint I am still sympathetic to.</p>
-
-
-
-<p class="wp-block-paragraph">“I don’t think anything I do will matter. Nothing any of us does matters. The world will keep on turning towards technofeudalism, and I am powerless to stop it. Public trust in experts is already hopelessly eroded. I wake up every day and feel like half the people around me are living in a completely different reality. I am not trained to do the kind of collective organizing or political advocacy we need right now; none of us are. It is too late, it is too much, and I am so tired.”</p>
-
-
-
-<p class="wp-block-paragraph">I do not have a perfect answer for this, but I’ll try my best. There’s a common saying that bravery is not the absence of fear but the choice to do the right thing despite it. I would like to offer an addition:</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Hope is not the absence of despair, but the choice to do the right thing despite it.</strong></p>
-
-
-
-<p class="wp-block-paragraph">I wish I could tell you your despair is unwarranted, but I can’t. I feel it too. Please join me in doing the right thing anyway.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 28 November 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/feed/</wfw:commentRss>
-			<slash:comments>82</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4097</post-id>	</item>
 	</channel>
 </rss>

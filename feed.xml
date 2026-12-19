@@ -6,7 +6,32 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:42:51 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 04:42:45 +0000</lastBuildDate>
+<item>
+<title>Digest — 19 December 2026 (2 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-19</link>
+<guid isPermaLink="false">veille-ia-2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
+<h3>Proofs and Prompts (Jef Laga) — <a href="https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/">Organising an AI seminar in your mathematics department</a></h3>
+<ul>
+<li>A Cambridge research fellow reports on a two-month departmental seminar on AI and the profession, co-run with Jack Thorne, and encourages other departments to copy it.</li>
+<li>Format: about twenty participants (from first-year PhD students to senior faculty), recruited only from number theory and geometry to keep it small; four themes — PhD supervision, journals, teaching, research — each opened by a short presentation (e.g. three journal editors on publishing), with over half the time left for small-group discussion.</li>
+<li>Takeaway: such structured conversations left participants more optimistic and better equipped, and junior people valued hearing senior colleagues engage; his advice is not to overthink it.</li>
+<li>👉 A ready-made template for a similar seminar at Polytechnique or in the French community, with PhD supervision as one explicit theme.</li>
+</ul>
+<h3>Proofs and Prompts (Chandrashekhar Khare) — <a href="https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/">Mathematics as a longue durée activity</a></h3>
+<ul>
+<li>The UCLA number theorist (co-prover of Serre's modularity conjecture with Wintenberger) argues that a mathematician's personal sensibility and point of view, built up over years, is what will keep mattering as AI labs go after famous open problems.</li>
+<li>Case study: fifteen years of unsuccessful work on Leopoldt's conjecture still produced new mathematics, namely congruence modules in higher codimension (with Iyengar and Manning), which then fed into progress on Bloch–Kato for adjoint motives of modular forms (with Diamond). He doubts a machine aimed straight at Bloch–Kato would have found that definition.</li>
+<li>On a second line of work (with Patrikis, refining Wiles's method), ChatGPT proposed a way around an obstruction they had missed, which still has to be checked. His reaction is bittersweet: had that shortcut come early, it might have steered him away from the fruitful path altogether.</li>
+<li>Conclusion: AI should support long, open-ended exploration and not "swipe problems off our desks", or mathematicians risk becoming disenfranchised. The essay includes an explicit AI-use disclosure and quotes his book <em>Chasing a Conjecture</em>.</li>
+<li>👉 Worth reading in full: a first-hand, nuanced account from a leading arithmetic geometer.</li>
+</ul>
+<p><em>Source note: all monitored feeds fetched successfully.</em></p>
+]]></description>
+</item>
 <item>
 <title>Digest — 18 December 2026 (2 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-18</link>
@@ -781,28 +806,6 @@
 <li>She doesn't dismiss AI results (citing the May 2026 OpenAI counterexample on Erdős unit distances and the October batch of model-generated manuscripts), but asks how young mathematicians will develop taste and judgment if they can skip every difficulty.</li>
 <li>Also raises collective effects: output-per-time becoming a hiring metric, paid tools widening inequalities between countries, and dependence on commercial providers.</li>
 <li>👉 Directly relevant to PhD supervision — a doctoral student's view of what training should protect.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 19 November 2026 (2 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-19</link>
-<guid isPermaLink="false">veille-ia-2026-11-19</guid>
-<pubDate>Thu, 19 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
-<h3>Proofs and Prompts (Anonymous) — <a href="https://proofsandprompts.com/2026/11/18/why-the-future-of-mathematics-belongs-to-human-judgment/">Why the Future of Mathematics Belongs to Human Judgment</a></h3>
-<ul>
-<li>Thesis: once AI can produce correct theorems and new conjectures at scale, the scarce resource is no longer proofs but human attention, so judging which results matter becomes the mathematician's central job.</li>
-<li>Picks up Tao's "Math 2.0" idea: the "conjecture era" built on problems humans chose ends, and AI companies are blamed for trading on famous conjectures while ignoring why the community valued them.</li>
-<li>Draws on Poincaré's "Mathematical Creation" (invention as discernment) and Liu Cixin's story <em>The Poetry Cloud</em>, where generating every possible poem still fails to pick out the good ones.</li>
-<li>Pictures mathematicians as "cartographers of significance" mapping machine output, and urges people to choose problems they themselves value rather than chase the conjectures AI labs advertise; links earlier P&amp;P posts on AI and PhD supervision.</li>
-</ul>
-<h3>Proofs and Prompts (Tiago Veríssimo) — <a href="https://proofsandprompts.com/2026/11/18/mathematics-from-deductive-science-to-actually-an-experimental-science/">Mathematics: From Deductive Science to Actually an Experimental Science</a></h3>
-<ul>
-<li>A Newcastle PhD student argues that as AI takes over theorem proving, human work shifts to "mathematical experimentation": exploring phenomena that strike you as curious and handing the results to an AI workflow that formalises them.</li>
-<li>He separates computational experiments (working out examples) from "conceptual experiments", hunches tested in dialogue with AI, which he likens to vibe coding.</li>
-<li>Suggests judging researchers, and even hiring, grants and journal reports, on the taste behind their lines of experiment; he reads today's unease as an "epistemic flip" against career incentives built around proving theorems.</li>
 </ul>
 ]]></description>
 </item>

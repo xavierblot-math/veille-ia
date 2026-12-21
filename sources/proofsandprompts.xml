@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Sat, 19 Dec 2026 11:17:02 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 09:25:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,488 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad</title>
+		<link>https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/</link>
+					<comments>https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Cryptography]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<category><![CDATA[Safety]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4519</guid>
+
+					<description><![CDATA[This essay is about recent restrictions on the usage of frontier LLMs for cryptography research. Its thesis is simple: although the safety concerns motivating the restrictions are legitimate, they could nevertheless be catastrophic for the public cryptographic research on which Internet security depends.]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://web.eecs.umich.edu/~paulgrub/">Paul Grubbs</a>, Assistant Professor of EECS at University of Michigan</p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph"><em>AI was used to revise the text, but the underlying ideas are the author&#8217;s.</em></p>
+</div>
+
+
+
+<p class="wp-block-paragraph"><em>Originally posted on <a href="https://web.eecs.umich.edu/~paulgrub/essay.html">the author’s website</a> on 8 December 2026.</em></p>
+
+
+
+<p class="wp-block-paragraph">Large language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery. Cryptography, and in particular cryptanalysis, is no exception. The events of the past several months have made this abundantly clear: AI-assisted cryptanalytic discoveries have already been deemed sufficiently serious to prompt urgent calls from the US government for migration away from widely deployed cryptography.</p>
+
+
+
+<p class="wp-block-paragraph">In the wake of these discoveries, there have been increasingly sweeping proposals to restrict the use of LLMs for cryptographic research. What appears to have begun as internal restrictions at frontier AI laboratories has evolved into a matter of increasing government involvement. The precise scope of these restrictions, and the mechanisms by which they would be enforced, remain unclear.</p>
+
+
+
+<p class="wp-block-paragraph">But I am already hearing from colleagues whose attempts to use frontier models for ordinary academic cryptographic research are being rebuffed, in some cases for work that these same models would readily have assisted with only weeks ago. Even as this essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography.</p>
+
+
+
+<p class="wp-block-paragraph">The thesis of this essay is simple: although the safety concerns motivating these restrictions are legitimate, the restrictions now being contemplated could be nothing short of a catastrophe for public cryptographic research. Over the long term, they could allow the National Security Agency to accomplish in one fell swoop what it has sought at various points over the past half-century: the strangulation of independent, and especially academic, research in cryptography.</p>
+
+
+
+<p class="wp-block-paragraph">The NSA could win the next Crypto War without firing a shot, all in the name of AI safety.</p>
+
+
+
+<p class="wp-block-paragraph">In the remainder of this essay, I&#8217;ll explain the timeline of recent interactions between governments, the tech industry, AI labs, and academic cryptographers. I&#8217;ll then explain why these proposed restrictions would be so damaging, suggest some alternate approaches, and end by giving the reader some suggestions on next steps.</p>
+
+
+
+<ol><li><a href="#section-1">Timeline and proposals</a></li><li><a href="#section-2">Impact of restrictions</a></li><li><a href="#section-3">What&#8217;s the right approach?</a></li><li><a href="#section-4">What can I do about this today?</a></li></ol>
+
+
+
+<h2 class="wp-block-heading" id="section-1">1. Timeline and proposals</h2>
+
+
+
+<p class="wp-block-paragraph">On December 2, the NSA <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">called for an immediate transition to post-quantum cryptography</a>, citing previously undisclosed discoveries by frontier AI companies affecting deployed cryptographic systems. The same day, the White House, NSA, and CISA issued a <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf">joint statement</a> acknowledging the discoveries, and a group of major technology companies <a href="https://www.anthropic.com/news/joint-statement-cryptography">endorsed</a> accelerated migration.</p>
+
+
+
+<p class="wp-block-paragraph">Within days, the conversation turned from migration to restriction. The Financial Times reported on December 4 that the NSA had asked frontier labs to pause their cryptographic investigations and confine further work to small teams cooperating with the agency.</p>
+
+
+
+<p class="wp-block-paragraph">On December 5, OpenAI and Anthropic <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">jointly acknowledged</a> undisclosed weaknesses in deployed cryptography, and announced restrictions on access to their findings, the withholding of their research methods, and additional safeguards on their models.</p>
+
+
+
+<p class="wp-block-paragraph">On December 6, <a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models">Axios</a> reported that these discussions between government and industry had been under way since the summer, and <a href="https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/">Reuters</a> reported that the NSA is weighing security clearances for sensitive AI-assisted cryptographic research, limits on commercial users&#8217; cryptanalytic capabilities, and privileged NSA access to discoveries.</p>
+
+
+
+<p class="wp-block-paragraph">The same day, Sam Altman <a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=75s">endorsed</a> government authority over sensitive cryptographic research and its dissemination. On December 7, the <a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html">New York Times</a> identified elliptic-curve cryptography as an area of concern.</p>
+
+
+
+<p class="wp-block-paragraph">On December 8, Microsoft president Brad Smith <a href="https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/">proposed</a> that certain dangerous AI capabilities, explicitly including the ability to break encryption, might be reserved for government institutions and national laboratories (<a href="https://www.yahoo.com/news/politics/articles/microsoft-president-says-deploying-ai-142030038.html">AP</a>). He also called for <a href="https://www.usnews.com/news/top-news/articles/2026-12-08/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse">mandatory government testing</a> of advanced models and customer verification requirements for cloud providers.</p>
+
+
+
+<p class="wp-block-paragraph">The NSA <a href="https://kfgo.com/2026/12/08/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies/">responded</a> that its collaboration with AI laboratories is meant to protect their research and personnel from foreign espionage, and denied that it seeks to slow technological progress. (They then said that they have a very nice bridge they can sell us for a reasonable price.)</p>
+
+
+
+<p class="wp-block-paragraph">In short, what began as a muted buzz of discussion has crescendoed into a deafening roar from frontier labs, major industry players like Brad Smith, and the government. Incredibly, even as this essay was being drafted, Anthropic announced <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">new restrictions on cryptography</a>.</p>
+
+
+
+<p class="wp-block-paragraph">The scope of the new restrictions is still unclear, but Anthropic&#8217;s own announcement concedes that the safeguards, which apply to all customers, &#8220;may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic&#8217;s Usage Policy now prohibits &#8220;using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.&#8221; The new safeguards cover &#8220;research aimed at finding new ways to break widely used cryptography, such as attacks on today&#8217;s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,&#8221; and they apply to &#8220;all customers, including those in the Cyber Verification Program.&#8221; According to Anthropic, the changes &#8220;aren&#8217;t intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code,&#8221; and are expected to &#8220;affect less than 0.006% of sessions on Opus.&#8221; Anthropic also acknowledges that the safeguards may &#8220;flag permitted work by mistake.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic&#8217;s announcement chills me to the bone. Next I&#8217;m going to try to make the case that you should feel the same.</p>
+
+
+
+<h2 class="wp-block-heading" id="section-2">2. Impact of restrictions</h2>
+
+
+
+<p class="wp-block-paragraph">Broad restrictions on LLM-assisted cryptographic research would be an unmitigated disaster. To understand why, it is worth considering their effects on both industry and academia, over both the short and long term.</p>
+
+
+
+<h3 class="wp-block-heading">Industry</h3>
+
+
+
+<p class="wp-block-paragraph">In the near term, poorly designed model safeguards would almost certainly impede efforts to mitigate the very cryptanalytic discoveries that prompted these safeguards in the first place. Understanding the implications of a cryptanalytic result, identifying vulnerable systems, evaluating alternative constructions, and designing secure replacements are all activities for which frontier LLMs could be enormously valuable.</p>
+
+
+
+<p class="wp-block-paragraph">To deprive the engineers responsible for securing the Internet of these tools, at precisely the moment when they are most needed, would be an extraordinary own goal.</p>
+
+
+
+<p class="wp-block-paragraph">Over the longer term, American technology companies, and in particular their research laboratories, risk becoming considerably less innovative than their foreign counterparts because they have been denied access to modern scientific instruments. I suspect that companies like Google and Oracle will be able to negotiate exceptions for themselves, obtaining access to versions of frontier models with fewer restrictions. Smaller companies, startups, and independent researchers will be shit out of luck.</p>
+
+
+
+<p class="wp-block-paragraph">Among other things, this would constitute a substantial new barrier to entry in the information security industry.</p>
+
+
+
+<h3 class="wp-block-heading">Academia</h3>
+
+
+
+<p class="wp-block-paragraph">In the near term, the consequences for academia will appear comparatively trivial. A bunch of cranky assholes, your author chief among them, will bitch and moan about having to go back to working out their proofs with pen and paper and reading LaTeX package documentation. Nobody outside the field will notice or care. Why would they?</p>
+
+
+
+<p class="wp-block-paragraph">In the medium term, some American cryptographers may decamp to European universities, where they hope to enjoy fewer restrictions on their research and free health care. Others will leave academia for frontier AI laboratories, where they will conduct increasingly secretive, effectively classified cryptographic research, punctuated by the occasional global shitstorm when the existence of a particularly interesting result becomes public knowledge.</p>
+
+
+
+<p class="wp-block-paragraph">Some of the best young cryptographers from around the world, many of whom would ordinarily come to the United States for their graduate studies, will instead elect to study elsewhere or stay in their home countries. Xi Jinping will be happy.</p>
+
+
+
+<p class="wp-block-paragraph">It is the long-term consequences for academia, however, that I find genuinely frightening.</p>
+
+
+
+<p class="wp-block-paragraph">As LLMs become increasingly powerful scientific instruments, the expectations placed upon scientists will evolve accordingly. Academic researchers will be expected to produce more results, pursue more ambitious research programs, and accomplish things that would have been prohibitively labor-intensive only a few years earlier. The competition for faculty positions, research funding, and talented graduate students will reflect this new reality.</p>
+
+
+
+<p class="wp-block-paragraph">Cryptographers, starved of the same resources available to their peers in adjacent disciplines, will publish less, raise less money, and recruit fewer students. Computer science departments will become less interested in hiring cryptographers, who will appear considerably less productive than researchers in other areas of computer science. The most ambitious undergraduates will gravitate toward fields in which the possibilities for scientific discovery are expanding, rather than contracting.</p>
+
+
+
+<p class="wp-block-paragraph">As the number of academic cryptographers dwindles, fewer universities will be able to offer courses in cryptography, or even competently teach the subject as part of broader courses in computer security. This, in turn, will diminish the pool of prospective cryptographers and security engineers.</p>
+
+
+
+<p class="wp-block-paragraph">Over the course of a generation, a self-reinforcing process of institutional decline could effectively extinguish public cryptographic scholarship in the United States, which has for decades been the world&#8217;s preeminent center of cryptographic research.</p>
+
+
+
+<p class="wp-block-paragraph">On the bright side, our great research universities will have a few hundred thousand extra dollars to put toward football coach buyouts.</p>
+
+
+
+<p class="wp-block-paragraph">Xi Jinping and J. Edgar Hoover dance a merry jig together in hell.</p>
+
+
+
+<h3 class="wp-block-heading">Why can&#8217;t cryptographers simply use models from other providers?</h3>
+
+
+
+<p class="wp-block-paragraph">Perhaps we can. There are increasingly capable models produced by Chinese and European laboratories, and there is already some evidence that Chinese frontier laboratories are willing to make their models available to cryptographers.</p>
+
+
+
+<p class="wp-block-paragraph">But aside from the present disparities in research capabilities between these models and the best American models, there is no particular reason to assume that restrictions will remain confined to American model providers.</p>
+
+
+
+<p class="wp-block-paragraph">A government sufficiently concerned about the cryptanalytic capabilities of commercially available LLMs might well contemplate restrictions on any provider offering access to American customers, analogous in spirit to the controls on cryptographic software that we saw during the original Crypto Wars.</p>
+
+
+
+<p class="wp-block-paragraph">Whether such restrictions are legally or practically feasible is a separate question. It would be extraordinarily shortsighted to predicate the future of an American scientific discipline on the assumption that the US government will permit its practitioners to circumvent restrictions on domestic scientific instruments by purchasing access to their foreign equivalents.</p>
+
+
+
+<h3 class="wp-block-heading">Won&#8217;t comparably capable open-weight models be available in six months anyway?</h3>
+
+
+
+<p class="wp-block-paragraph">Maybe. I sincerely hope so. The availability of sufficiently powerful open-weight models would considerably ameliorate many of the problems I am describing.</p>
+
+
+
+<p class="wp-block-paragraph">But running these models at the scale required for serious scientific research is expensive, and the model itself is only one component of a sophisticated LLM-assisted research system. The frontier laboratories are investing enormous sums not only in developing better models, but also in developing the reasoning infrastructure, agentic scaffolding, tool integrations, and inference-time techniques that allow those models to solve difficult problems. Reproducing this infrastructure is not a weekend project.</p>
+
+
+
+<p class="wp-block-paragraph">Furthermore, a relatively consistent lag between open-weight and proprietary models, even one of only six months, could have increasingly significant consequences for scientific competitiveness as the capabilities of these systems improve. Six months is a long time in a rapidly advancing research field, particularly if the researchers with access to the best models are themselves using them to accelerate the development of subsequent generations of models.</p>
+
+
+
+<p class="wp-block-paragraph">There is also no guarantee that the present relationship between proprietary and open-weight model capabilities will persist. It would be prudent for cryptographers to invest in open-weight models, but profoundly imprudent to assume that their existence absolves us of the need to preserve access to frontier models.</p>
+
+
+
+<h3 class="wp-block-heading">Cryptographers got along perfectly well without LLMs until eighteen months ago. Why should this be such a big deal?</h3>
+
+
+
+<p class="wp-block-paragraph">This is perhaps the most superficially reasonable objection to my argument.</p>
+
+
+
+<p class="wp-block-paragraph">In the short term, many of us have already substantially reorganized our research workflows around the availability of LLMs, and frontier models in particular. Forcing us to undo this work, or to develop alternative workflows using less capable tools, would constitute a tremendous collective waste of time.</p>
+
+
+
+<p class="wp-block-paragraph">But this is not my principal concern. The fundamental problem is one of relative, rather than absolute, scientific productivity.</p>
+
+
+
+<p class="wp-block-paragraph">Imagine that a new mathematical instrument becomes available tomorrow that increases the research productivity of mathematicians tenfold. Imagine further that the government, for whatever reason, decides that algebraic geometers are not permitted to use this instrument.</p>
+
+
+
+<p class="wp-block-paragraph">The algebraic geometers have not become any worse at algebraic geometry. They can still produce beautiful mathematics using the same methods they have used for decades. But they now inhabit a scientific ecosystem in which everyone else is operating under an entirely different set of expectations about what a researcher can accomplish in a given amount of time.</p>
+
+
+
+<p class="wp-block-paragraph">How many talented young mathematicians will choose to study algebraic geometry under these circumstances? How many departments will prioritize hiring algebraic geometers? How many interdisciplinary grant proposals will be written with algebraic geometers as collaborators?</p>
+
+
+
+<p class="wp-block-paragraph">Academic cryptography does not exist in a vacuum. We compete with other scientists for students, money, jobs, institutional resources, and intellectual attention. It is entirely possible to destroy an academic discipline without prohibiting its practice, simply by denying its practitioners the means to remain competitive with their peers.</p>
+
+
+
+<h3 class="wp-block-heading">Surely the proposed restrictions will affect only cryptanalysis of deployed schemes, and not ordinary academic cryptographic research?</h3>
+
+
+
+<p class="wp-block-paragraph">There is something about cryptography and cryptanalysis that I suspect is poorly understood outside our discipline: they are not two independent scientific activities. They are, in a very important sense, the same activity.</p>
+
+
+
+<p class="wp-block-paragraph">Just as an architect must understand what makes buildings fall down in order to design buildings that do not fall down, a cryptographer must deeply understand how cryptographic constructions fail in order to design constructions that do not fail. An understanding of cryptanalysis is not an optional component of a cryptographer&#8217;s education. It is a prerequisite for doing competent cryptographic research.</p>
+
+
+
+<p class="wp-block-paragraph">Indeed, modern cryptography&#8217;s emphasis on the methodology of provable security has baked the construction of attacks into the intellectual DNA of the entire discipline. A cryptographer attempting to prove the security of a new construction will typically do so by demonstrating how an attack on that construction can be transformed into an attack on some underlying cryptographic primitive or hardness assumption.</p>
+
+
+
+<p class="wp-block-paragraph">In other words, when I sit down to prove that my new cryptographic construction is secure, a substantial part of my job is to design a cryptanalytic attack. This is not a metaphor, nor is it merely analogous to designing an attack. It is quite literally what I am doing.</p>
+
+
+
+<p class="wp-block-paragraph">There is a second, equally important point. One of the most valuable contributions of public cryptographic research is the discovery of previously unanticipated ways in which deployed cryptographic systems can fail. Some of the most consequential breakthroughs in the history of our discipline have involved not the development of better algorithms for solving familiar mathematical problems, but the identification of entirely new ways of thinking about what it means for a cryptographic system to be secure.</p>
+
+
+
+<p class="wp-block-paragraph">Consider Paul Kocher&#8217;s seminal work on side-channel attacks, or Serge Vaudenay&#8217;s work on padding oracle attacks. Both emerged from the independent, public cryptographic research community. Both fundamentally changed our understanding of the security of cryptographic systems. Both had enormous consequences for the security of deployed systems, and ultimately for the security of the Internet.</p>
+
+
+
+<p class="wp-block-paragraph">Would an academic attempting to undertake either of these investigations today, with the assistance of a frontier LLM, be able to do so under the restrictions now being contemplated? Would the model participate in a line of inquiry whose express purpose was to discover previously unknown vulnerabilities in ubiquitous cryptographic protocols? And if not, how exactly are we supposed to discover the next class of vulnerabilities before our adversaries do?</p>
+
+
+
+<p class="wp-block-paragraph">Nor is this a hypothetical concern. Anthropic&#8217;s new safeguards cover &#8220;research aimed at finding new ways to break widely used cryptography, such as attacks on today&#8217;s standard algorithms, their post-quantum replacements, or the design of secure communication protocols.&#8221; Read the list carefully: its third item is not attacks on protocols, but &#8220;the design of secure communication protocols&#8221; itself.</p>
+
+
+
+<p class="wp-block-paragraph">Taken at its word, Anthropic&#8217;s policy places constructive protocol design, the bread and butter of applied cryptography, within the scope of its cryptanalysis safeguards. And even on the most charitable reading, the restriction is defined by the aim of the research rather than by a list of named schemes, and research aimed at finding new ways to break widely used cryptography is precisely what Kocher and Vaudenay were doing.</p>
+
+
+
+<p class="wp-block-paragraph">Finally, designing effective model safeguards is extraordinarily difficult. The AI safety community knows this better than anyone. Even a narrowly written restriction on cryptanalysis of widely deployed schemes could have an enormous practical footprint if the model cannot reliably distinguish between a legitimate mathematical investigation, a security proof, an attempt to improve a cryptographic standard, and an effort to compromise a deployed system.</p>
+
+
+
+<p class="wp-block-paragraph">Any argument for these restrictions that depends upon model safeguards being able to make these distinctions with high reliability is, in my view, simply not grounded in the present reality of AI safety.</p>
+
+
+
+<h3 class="wp-block-heading">The next Crypto War</h3>
+
+
+
+<p class="wp-block-paragraph">We should understand the NSA&#8217;s reported proposals for what they represent: the beginnings of a new Crypto War, one whose battleground is the scientific landscape, and consequently the public Internet, of the future.</p>
+
+
+
+<p class="wp-block-paragraph">I believe the potential stakes of this conflict are considerably higher than those of the fights over Chat Control, exceptional access legislation, or even the key escrow mandates and export controls of the 1990s. They are higher, too, than those of the battles over the freedom to publish cryptographic research in the 1970s and 1980s.</p>
+
+
+
+<p class="wp-block-paragraph">Those earlier controversies were principally concerned with who could possess cryptographic knowledge, who could disseminate it, and who could put it to use. What is now being contemplated goes a step further.</p>
+
+
+
+<p class="wp-block-paragraph">It is the prospect of government and corporate control over access to the instruments by which new cryptographic knowledge is created.</p>
+
+
+
+<p class="wp-block-paragraph">In a world in which frontier AI systems are indispensable instruments of mathematical discovery, the institutions that control access to these systems will exercise enormous influence over what scientific research can take place, who can undertake it, and whose interests that research will ultimately serve.</p>
+
+
+
+<p class="wp-block-paragraph">A sufficiently restrictive regime for AI-assisted cryptographic research could accomplish something that the opponents of public cryptography have never previously been able to accomplish: the effective elimination of independent scientific expertise capable of keeping pace with the cryptographic capabilities of the state.</p>
+
+
+
+<p class="wp-block-paragraph">The most privacy-hating, jackbooted, hippie- and commie-hating, J. Edgar Hoover portrait-hanging government thug of the dark days before the Church Committee would have positively drooled at the prospect of such a capability.</p>
+
+
+
+<p class="wp-block-paragraph">That the NSA reportedly feels empowered even to contemplate it should frighten anyone who cares about the future of privacy, the security of the Internet, or the independence of scientific research.</p>
+
+
+
+<h2 class="wp-block-heading" id="section-3">3. What&#8217;s the right approach?</h2>
+
+
+
+<p class="wp-block-paragraph">I don&#8217;t know. But backroom handshake deals between Dario, Sam, and Uncle Sam are not the answer.</p>
+
+
+
+<p class="wp-block-paragraph">A good start would be to develop a framework for responsible model safeguards in collaboration with academic and industry cryptographers, with narrowly tailored restrictions that do not impede clearly legitimate research and development. [It is a bitter irony that, for all their public pronouncements about &#8220;pacing the frontier&#8221;, AI companies are perfectly willing to make hasty ill-considered decisions when faced with government pressure. Pacing indeed.] Frontier laboratories should also establish accessible programs through which independent researchers can obtain access to models without these restrictions. Such access should not require US citizenship or a government security clearance, nor should it be contingent on personal relationships with researchers at frontier labs.</p>
+
+
+
+<p class="wp-block-paragraph">Over the longer term, frontier AI laboratories should invest in developing deep and sustained relationships with the scientific communities whose work is affected by AI safety restrictions. This is not a problem unique to cryptography: researchers in virology, nuclear engineering, aerospace engineering, and other fields are likely to confront similar challenges.</p>
+
+
+
+<p class="wp-block-paragraph">These communities possess considerable expertise not only in the substance of their respective disciplines, but also in managing the risks attendant to scientific discovery.</p>
+
+
+
+<p class="wp-block-paragraph">The scientists whose livelihoods and disciplines are affected by AI safety policies should have a meaningful role in developing them. They should not simply be presented with the outcome of private negotiations between a handful of technology executives and government officials.</p>
+
+
+
+<h2 class="wp-block-heading" id="section-4">4. What can I do about this today?</h2>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re reading this essay and you are convinced by my argument, please share it as widely as possible to anyone who will listen. I do not care about receiving personal credit for it; i only want the message disseminated. [You have my permission to share it anonymously if you choose, or even claim it is your writing! As long as people read it!]</p>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re a cryptographer in academia or industry, my advice is: hope for the best, prepare for the worst.</p>
+
+
+
+<p class="wp-block-paragraph">Hope for the best. Even the frontier AI laboratories acknowledge the importance of legitimate public cryptographic research. They do, after all, occasionally have things they would like to keep secret from sophisticated adversaries. The laboratories themselves have begun contributing to the cryptographic literature, as exemplified by Flashprove and CryptanalysisBench. They have a vested interest in the continued health of our discipline.</p>
+
+
+
+<p class="wp-block-paragraph">Moreover, as several observers have pointed out, it is far from clear that the NSA has the legal authority to impose the restrictions reportedly under consideration. Of course, if the agency can secure the voluntary cooperation of the frontier laboratories through private agreements, as it seems likely they have already done, it hardly needs such authority.</p>
+
+
+
+<p class="wp-block-paragraph">Prepare for the worst. A Mac Studio equipped with the highest-end M5 Ultra, 512 GB of unified memory, and a 1 TB SSD currently costs $22,299. For running very large open-weight models on a single machine, it is one of the most compelling hardware platforms available for building a locally controlled LLM-assisted cryptographic research and reasoning system.</p>
+
+
+
+<p class="wp-block-paragraph">If you are pessimistic about how the current situation will resolve itself, and you have the research funds to spare, buy one of these machines and start learning how to build your own AI research tools. (Buy a fast external SSD while you&#8217;re at it. These models are really fucking big.)</p>
+
+
+
+<p class="wp-block-paragraph">Open-weight models may lag behind the best proprietary models, and building effective research agents around them is a nontrivial undertaking. But developing the expertise and infrastructure to do AI-assisted cryptographic research without the continuing permission of a frontier laboratory is a worthwhile investment in the independence of our discipline.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 9 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4519</post-id>	</item>
+		<item>
+		<title>The Industrialization of Mathematics</title>
+		<link>https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/</link>
+					<comments>https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Automation]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[Labour]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4513</guid>
+
+					<description><![CDATA[“I seek to answer the most critical question for prospective mathematicians of my generation: will AI automate away our jobs? To do so, I propose the following perspective: that the AI revolution befalling mathematics mirrors the same process of industrialization that has affected nearly every corner of society over the past three centuries. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph">Anonymous undergraduate student</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“[T]he free university, historically the fountainhead of free ideas and scientific discovery, has experienced a revolution in the conduct of research<math data-latex="\ldots"><semantics><mo lspace="0em" rspace="0em">…</mo><annotation encoding="application/x-tex">\ldots</annotation></semantics></math> For every old blackboard there are now hundreds of new electronic computers. The prospect of domination of the nation’s scholars by<math data-latex="\ldots"><semantics><mo lspace="0em" rspace="0em">…</mo><annotation encoding="application/x-tex">\ldots</annotation></semantics></math> project allocations and the power of money is ever present and is gravely to be regarded.”</p>
+<cite>Dwight D. Eisenhower, January 17, 1961</cite></blockquote>
+
+
+
+<p class="wp-block-paragraph">Will AI automate away our jobs? I do not know, but any attempt to answer the question must recognize automation for what it is: an economic phenomenon. By doing so, we can draw upon the past three centuries of economic history and theory. We can spot fallacious arguments and avoid making extreme claims.</p>
+
+
+
+<p class="wp-block-paragraph">The level of employment in any industry is determined by the amount of goods being produced, and the number of people producers allocate to the production of those goods. The former is dictated by supply and demand, but the latter is not so straightforward. In essence, when deciding who or what gets funding, producers will allocate their next dollar to whoever (or whatever) can make the most effective use of that dollar. An alternative way of putting this, which will surely seem overcomplicated at first, is that the optimal allocation of resources to labor (humans) and capital (clankers) is determined by i) how the marginal product of labor (what an hour of a human mathematician’s work gets you) compares to the marginal product of capital (what a Claude token gets you) and ii) how the marginal cost of labor (a mathematician’s wage) compares to the marginal cost of capital (the cost of Claude tokens). A similar analysis holds for each <em>action</em> that goes into producing a good. (In this case, those actions may be literature review, idea generation, proof-writing, exposition, etc.)<sup data-fn="fn-5d17f5a4-4482-4251-b386-3407e1c98208" class="fn"><a href="#fn-5d17f5a4-4482-4251-b386-3407e1c98208" id="fn-5d17f5a4-4482-4251-b386-3407e1c98208-link">1</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Now, I present two cases. The first is the worst case: the fate of farmers. In 1860, a full 53% of the US labor force was employed in agriculture. Today, that number is around 2%. What on earth happened? By the framework introduced earlier, we should look for changes in the amount of produce demanded, changes in the marginal product of capital or labor, or changes in the marginal cost of capital or labor. On the demand side: the amount of farming we need has an upper and a lower bound. The average amount of food consumed per day per person is never going to be 5,000 calories, nor is it going to be 0. In addition, because of the industrialization process, the opportunity cost for a worker to enter agriculture increased: they could make more money by working in factories or services, so producers had to offer higher wages to compensate. In other words, the marginal cost of labor increased. Finally, technological advances led to the proliferation of cheap fertilizer, electricity, and agricultural equipment: it became cheaper and more productive to use machinery.&nbsp; In other words, it was a perfect storm: demand for farming did not increase enough to offset the effects of industrialization; machinery became more productive at a faster rate than people; and hiring became more expensive as the cost of purchasing machinery dropped.</p>
+
+
+
+<p class="wp-block-paragraph">On the other end of the spectrum are bank tellers. Despite the introduction of ATMs, the number of bank tellers in the United States <em>increased faster than the population grew</em> from the 1970s to the 2000s. Because banks could serve more people in less time, some opened new branches, which required more tellers. And there were some tasks, like customer service, that ATMs simply could not perform. Thus, even though the number of bank tellers increased dramatically, the job did fundamentally change: tellers largely moved towards the actions where they had an advantage over ATMs.</p>
+
+
+
+<p class="wp-block-paragraph">Even if mathematicians are not unemployed, may we become nothing more than deslopification agents? Or will mathematics go the same way as some natural sciences already have, where the barrier to entry is so high that most discoveries are either made or funded by large organizations? I don’t have an answer, but any serious attempt at a forecast must answer the following questions:</p>
+
+
+
+<ol class="wp-block-list">
+<li>What do employers want? Are universities primarily concerned with the number of theorems produced by their faculty, applying mathematics to real problems, or is it a cultural activity akin to chess? In the former case, automation may take a greater toll; in the latter case, observe that chess is more popular than ever, despite the fact that my phone can crush any human chess player. In industry, the question is even more complicated.</li>
+
+
+
+<li>What actions can LLMs perform <em>at what cost?</em> Observers sometimes seem to get too focused on what actions LLMs <em>can</em> perform, but this is only part of the problem. If every token spent could produce a Fields Medal-winning discovery, but cost a trillion dollars, math would still not be automated.</li>
+
+
+
+<li>How are mathematicians going to react? If fear of automation causes mathematicians to jump ship, there may be fewer academic mathematicians, though there could be a shift toward industry.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">In any case, the nature of scientific inquiry is being irrevocably changed. Eisenhower’s lament rings true as ever, but perhaps we can find solace in the fact that, as a society, we have been here before.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 9 December 2026, revised 20 December 2026.</p>
+
+
+<ol class="wp-block-footnotes"><li id="fn-5d17f5a4-4482-4251-b386-3407e1c98208">For more detail, see chapter 4 of Cahuc and Zylberberg’s “Labor Economics”. <a href="#fn-5d17f5a4-4482-4251-b386-3407e1c98208-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4513</post-id>	</item>
+		<item>
 		<title>Get on board or get out</title>
 		<link>https://proofsandprompts.com/2026/12/19/get-on-board-or-get-out/</link>
 					<comments>https://proofsandprompts.com/2026/12/19/get-on-board-or-get-out/#comments</comments>
@@ -71,7 +553,7 @@
 <ol class="wp-block-footnotes"><li id="fn-7d12b83e-0b90-4904-b5dc-ffa47968b66c">I initially dashed this off in a few minutes after reading the latest posts here, and the kind folks at P&amp;P gently convinced me to sandoff the most abrasive edges. Don&#8217;t blame them for any that remain. A lot are gone. <a href="#fn-7d12b83e-0b90-4904-b5dc-ffa47968b66c-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="fn-ec85cf08-13b1-4408-bea3-b7f9e4c71989">If you are early in your career, I sympathize with you, but I urge you to consider the possibility that credit ought to be less of a concern than landing a position, and these are not the same thing, especially not anymore. The musical chairs game will probably have at least as many openings as it has previously, because of Jevons&#8217; paradox. If you avoid using useful tools, you will lose the game. I am a bottleneck in my work now and could use some help. <a href="#fn-ec85cf08-13b1-4408-bea3-b7f9e4c71989-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="fn-12972cec-1ce0-4283-81fd-1375d5fdaffd">If you cannot afford decent models, I am truly sorry and I hope you can find a way to get access. There are such ways, and if they are insufficient then I urge you to post here! <a href="#fn-12972cec-1ce0-4283-81fd-1375d5fdaffd-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/19/get-on-board-or-get-out/feed/</wfw:commentRss>
-			<slash:comments>32</slash:comments>
+			<slash:comments>46</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4644</post-id>	</item>
@@ -318,7 +800,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/19/ai-mathematics-and-literature/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2132</post-id>	</item>
@@ -1382,211 +1864,9 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/feed/</wfw:commentRss>
-			<slash:comments>128</slash:comments>
+			<slash:comments>134</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4608</post-id>	</item>
-		<item>
-		<title>There is no royal road</title>
-		<link>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/</link>
-					<comments>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Reactions]]></category>
-		<category><![CDATA[Future]]></category>
-		<category><![CDATA[Philosophy]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4345</guid>
-
-					<description><![CDATA[“I claim no originality in this post, many of the things I say have already been said by people smarter than me and more eloquently. Despite the gloomy tone, this is intended as an optimistic piece for anyone with existential suffering. What are we to make of the recent proof of RH or other proofs by LLMs? […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph">Anonymous, Tenure-track assistant professor in Finland</p>
-
-
-
-<p class="wp-block-paragraph">I claim no originality in this post, many of the things I say have already been said by people smarter than me and more eloquently. Despite the gloomy tone, this is intended as an optimistic piece for anyone with existential suffering.</p>
-
-
-
-<p class="wp-block-paragraph">What are we to make of the recent proof of RH or other proofs by LLMs? It is clear that these proofs are extremely difficult to understand. I will attempt an explanation (post-mortem) for why this is.</p>
-
-
-
-<p class="wp-block-paragraph">Mathematics is reductionist and in principle any proof, no matter how complex, can be reduced to a sequence of axioms and logical symbols. When we do this to a complex proof, the sequence of axioms obtained will be hard to distinguish from a (pseudo)random sequence at a quick inspection, apart from syntax.</p>
-
-
-
-<p class="wp-block-paragraph">Consider Wiles’s proof of Fermat’s last theorem. In order to discover this proof, Wiles relied on some of the most sophisticated constructions at the time and contributed many more. Applying the reductionist strategy, this proof can be broken down to a sequence of axioms and logical symbols in a way that we can be sure that even Fermat could have been able to follow every step. (Of course, it would not be necessary to reduce all the way to the axioms but certainly quite far down). Surely no one would suggest that Fermat, having read the proof, would have understood the proof. A mathematical proof is more than the sum of its parts, to use a cliché. What is important is the web of structures and substructures between our carefully chosen definitions and lemmas.</p>
-
-
-
-<p class="wp-block-paragraph">To me the recent proof of RH appears like a random sequence of mathematical ideas developed in the past decades. Almost as if a time traveling mathematician from the future where RH had been solved had come to visit our times and, being of twisted sense of humor, had decided to write down a proof of RH using nothing but the ideas available at our time. Even though we will likely soon after great toil (poor Fermat!) have understood every step in this sequence, no one can claim any time soon to have a deep understanding of the proof in the sense that we usually mean.</p>
-
-
-
-<p class="wp-block-paragraph">The situation is rather goofy: the high-rise building has been constructed except that we now need to build foundations for the wobbly tower. Developing the necessary theories will require great effort from human mathematicians and at least so far, the LLMs have been less than impressive in this regard. I see no reason to believe that LLMs could be trained to do so, after all, the mathematical theories we construct have choices and preferences that are based fundamentally on how the human mind processes mathematics. You and I are not LLMs.</p>
-
-
-
-<p class="wp-block-paragraph">Will mathematicians be needed in the future?</p>
-
-
-
-<p class="wp-block-paragraph">This question is actually two questions within one, a practical and a philosophical. I will have a go at both of them without really answering either.</p>
-
-
-
-<p class="wp-block-paragraph">In the practical aspect, the industrial revolution meant the extinction of many historic professions. Many occupations had to adapt but did not disappear entirely. I believe we are in the second case and not the first, for the reasons discussed above and our role in society will change.</p>
-
-
-
-<p class="wp-block-paragraph">Mathematics has been changing for a long time already and instead of individual brave heroes it is becoming more of a team sport, not to detract anything from the bravery of the individuals. Importance of priority in having the first proof of a result will be lessened and this is not necessarily a bad thing. Some of the favorite papers of mine contain no new results but novel ways to prove old results. No one knows definitively what our part will look like, and I certainly do not claim to know, but I also believe we will have some agency in deciding how our future will look like.</p>
-
-
-
-<p class="wp-block-paragraph">The philosophical aspect concerns also other disciplines besides just mathematics. I will give a philosophical answer despite this not being my expertise. Apologies for my naïveté.</p>
-
-
-
-<p class="wp-block-paragraph">Human life in this world has always been absurd and it is comforting to realize that nothing has changed in this regard. What has changed is that we have been reminded of the absurdity of it all, a fact that we had blissfully forgotten in our day-to-day lives. But fear not, for this bleak awakening also offers salvation.</p>
-
-
-
-<p class="wp-block-paragraph">All meaning in life is created by us humans, whether it be meaning in proofs or otherwise. This does not reduce the significance of our purpose in any way, on the contrary, it makes it all the more important as it is the only thing we can be sure of. We will be able to create new meanings in this strange new world and our hard-gained abilities will help us in fulfilling this new purpose we create. I am not saying that we should not mourn what is being lost. I certainly am devastated and any humor (attempted) in this essay is merely my way of coping. I wish I had concrete solutions to offer, I will try my best but this will take a much longer thought.</p>
-
-
-
-<p class="wp-block-paragraph">For the time being I try to focus on improving my own understanding of mathematics using the classic stare at the blackboard method. For this I have found LLMs counterproductive as their explanations are often superficial and can easily fool us into a false sense of understanding. As Euclid said: “There is no royal road to geometry.” Improving one’s own abilities has always required courageous personal struggle, one that we will always be able to find fulfillment in, and this will never be taken away from us.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 2 December 2026, revised 7 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4345</post-id>	</item>
-		<item>
-		<title>Introducing MathHelm: A Place to discuss AI-generated papers</title>
-		<link>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/</link>
-					<comments>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Initiatives]]></category>
-		<category><![CDATA[Take part]]></category>
-		<category><![CDATA[Community]]></category>
-		<category><![CDATA[Initiative]]></category>
-		<category><![CDATA[The future of papers]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4380</guid>
-
-					<description><![CDATA[“Mathematics depends on our regular conversations with colleagues and with the wider public. They help us share ideas, deepen our collective understanding, see where the field stands, and decide what to explore next. They also keep us connected. As technology changes rapidly, talking through uncertainty and supporting one another matter for our well-being and our shared effort to understand the universe. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://sites.google.com/view/ruixiang-zhang/home">Ruixiang Zhang</a>, Associate Professor at University of California, Berkeley</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">This message was originally written in Chinese by the founders. The author used GPT-6 Astra and Gemini-4 Carbon to translate it into English and polish the text. The author then double checked the whole text and made minor further adjustments.</p>
-</div>
-
-
-
-<p class="wp-block-paragraph"><em>An earlier version, without the appendix, appeared on <a href="https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/">Terence Tao’s blog</a>.</em></p>
-
-
-
-<p class="wp-block-paragraph">Mathematics depends on our regular conversations with colleagues and with the wider public. They help us share ideas, deepen our collective understanding, see where the field stands, and decide what to explore next. They also keep us connected. As technology changes rapidly, talking through uncertainty and supporting one another matter for our well-being and our shared effort to understand the universe.</p>
-
-
-
-<p class="wp-block-paragraph">On October 6, 2026, OpenAI released 722 mathematical manuscripts generated by an internal AI model, claiming significant results across many research areas. This release will undoubtedly bring significant changes to the mathematical community, even though most of these papers were not verified by us humans and among them, many results did not have a companion lean-verification.</p>
-
-
-
-<p class="wp-block-paragraph">Like many others, I was interested in several of these papers. I also found the whole collection intimidating. Their presentation often differ from the scholarly conventions I knew, and I could not quickly assess most of the arguments on my own. It was natural that I wanted to discuss with colleagues, but often felt hesitant to speak before I felt confident in my judgment. Sometimes I wasn’t even sure whom to discuss with. A few colleagues felt the same way. Together, we created <a href="https://mathhelm.org/">MathHelm</a>: a place to share comments, ask questions, and think together on massive AI-generated papers, including these 722 papers and other similar papers following them.</p>
-
-
-
-<p class="wp-block-paragraph">Each of us has the expertise to assess only a small part of such a broad collection. Useful discussions are already appearing online: explanations of an idea, questions about a proof, or missed connections to earlier or ongoing work. People&#8217;s comments are scattered and easy to miss. Bringing them together saves time for everyone and gives the community a clearer picture.</p>
-
-
-
-<p class="wp-block-paragraph">MathHelm is open to researchers worldwide, with discussions primarily in English. We invite mathematical researchers to register under their real names and discuss AI-generated papers and related mathematical questions. Comments can address correctness, readability, originality, main results, or key ideas. We hope everyone could be as objective and specific as possible, and include references where appropriate. You can also upload your own PDF notes.</p>
-
-
-
-<p class="wp-block-paragraph">The forum was founded by the scientific committee listed below and operates on a nonprofit basis to serve the mathematical community. It focuses on mathematical content and takes no predetermined position for or against AI. Our policy prohibits any organization from using forum content to train AI models.</p>
-
-
-
-<p class="wp-block-paragraph">Our guiding principle is simple:</p>
-
-
-
-<p class="wp-block-paragraph">Mathematicians have no obligation to check AI-generated papers. But if you happen to read part of one, your observations may be valuable to the whole community.</p>
-
-
-
-<p class="wp-block-paragraph">Even small comments such as a question about the proof method, an explanation of a single step, or a useful reference can help. You do not need a verdict on an entire paper to join the conversation.</p>
-
-
-
-<p class="wp-block-paragraph">Whatever tools we use, mathematics should remain a shared human pursuit: people should be able to understand its ideas, question its claims, and help shape its future. We hope MathHelm can offer a little steadiness in this age of rapid change, and a place to keep learning from one another.</p>
-
-
-
-<p class="wp-block-paragraph has-small-font-size">MathHelm Scientific Committee: Xinyi Yuan (Peking University, Chair), Yi Ni (California Institute of Technology), Liang Xiao (Peking University), Yuan Yuan (Westlake University), Ruixiang Zhang (University of California, Berkeley), Fan Zheng (ICMAT–CSIC, Spain)</p>
-
-
-
-<h2 class="wp-block-heading">Appendix: A Personal Note on How MathHelm Began</h2>
-
-
-
-<p class="wp-block-paragraph">Not long after that first wave of AI-generated manuscripts appeared, I spent an evening trying to read several papers I was interested in, and found myself quite lost. The historical background was difficult to identify, and I could not immediately see how the work connected to the questions and ideas mathematicians had been pursuing for years. The next day, I happened to see a colleague describing the exact same feeling on social media. It made me wish there were an easier way for people reading these pages to find one another.</p>
-
-
-
-<p class="wp-block-paragraph">MathHelm grew out of conversations among a few friends who wanted that kind of exchange. We began by thinking about somewhere we could ask naive questions and exchange comments regularly, even before we fully understood what we were reading. As newer preprints kept appearing—on topics ranging from local smoothing and Navier–Stokes to the Riemann Hypothesis—we kept adding them, and we plan to keep doing so as new preprints catch the community&#8217;s attention. Along the way, we realized others might find a shared space useful right now too, so we decided to put something simple online in our spare time and open it to everyone.</p>
-
-
-
-<p class="wp-block-paragraph">Our initial group simply grew out of those friendships; it is small, and we hope the forum will soon grow far beyond our own circle to reflect the full breadth of the mathematical community. Whether or not you know any of us—and if you are an independent researcher without a university email, just drop us a note so we can get you set up—we hope you will feel at home joining in and helping shape the conversation. You do not need a formal referee report to post here. A quick remark, a gut impression, or simply letting off a little steam is just as welcome; we value that kind of human warmth for its own sake, simply as colleagues talking to one another. And of course, you should feel just as free to disagree with us as with anyone else.</p>
-
-
-
-<p class="wp-block-paragraph">Right now, our role is small: keeping the site running, adding papers as they come out, and asking everyone—ourselves included—to treat one another with courtesy. If the forum grows and our role comes to carry more weight, we want the community to hold us accountable for how we use it. We welcome questions and criticism now, too, both on MathHelm and elsewhere online. If something seems unfair or could be done better, please tell us. We would like to learn from you.</p>
-
-
-
-<p class="wp-block-paragraph">— Ruixiang Zhang, on behalf of the MathHelm team</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 1 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4380</post-id>	</item>
 	</channel>
 </rss>

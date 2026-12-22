@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Sun, 20 Dec 2026 04:22:33 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 21:14:51 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,6 +30,115 @@
 	<atom:link rel="search" type="application/opensearchdescription+xml" href="https://terrytao.wordpress.com/osd.xml" title="What&#039;s new" />
 	<atom:link rel='hub' href='https://terrytao.wordpress.com/?pushpress=hub'/>
 	<item>
+		<title>Frankenstein; or, What Not To Do When Creating New Gods</title>
+		<link>https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/</link>
+					<comments>https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/#comments</comments>
+		
+		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 21:14:51 +0000</pubDate>
+				<category><![CDATA[advertising]]></category>
+		<category><![CDATA[guest blog]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tanya Klowden]]></category>
+		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18849</guid>
+
+					<description><![CDATA[[This is a guest post by Tanya Klowden, inaugurating her Substack Scenes From Cyberbia. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. &#8212; T.] &#8220;A new species would bless me [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p>
+ <em>[This is a guest post by <a href="https://courtauld.ac.uk/people/tanya-klowden/">Tanya Klowden</a>, inaugurating her Substack <a href="https://tanyaklowden.substack.com/">Scenes From Cyberbia</a>. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. &#8212; T.]</em>
+</p><p>
+<blockquote> &#8220;A new species would bless me as its creator and source; many happy and excellent natures would owe their being to me. No father could claim the gratitude of his child so completely as I should deserve theirs.&#8221;
+<p>
+&#8212;Victor Frankenstein, <em>Frankenstein</em> </p></blockquote>
+</p><p>
+Recent weeks have brought forth many profoundly insightful voices to the emergent crisis in mathematics and this blog has been a space to amplify these voices and share these important perspectives with a diverse but thoughtful audience. I don&#8217;t doubt that this critical dialogue will continue in this space and bring many new insights to light. As the crisis has continued its expansion from mathematical research to areas that are directly impacting more and more people in more diverse walks of life, it is also critical that we take a look at some of the other systemic problems that have continued to plague our integration of artificial intelligence into our society and our lives. Quite simply, the crises will continue to multiply and we will not be able to address them in any meaningful way unless and until we start to unpack and really attempt to understand what is causing them and how we have avoided similar crises in our past.
+</p><p>
+<span id="more-18849"></span>
+</p><p>
+Because of the complexity of this issue and thus the impossibility to wholly address in a single block of writing, this is the first of three interconnected essays on the subject. This first essay explores how we got to where we are now and what we&#8217;ve gotten seriously wrong along the way, and in what direction we should look for some kind of optimistic resolution. The second will examine the systems we have used throughout human history to avoid this particular existential threat and consider how these same systems can be implemented now to rebalance our current state. For those that might be salty at the dearth of mathematical content in this essay, the second essay will probably be considerably more satisfying, as that is where I will inevitably take up some of these pivotal mathematical concepts that are realigning our world. The third will look at how these ideas can be applied directly to a computational/AI context, taking things from abstract philosophical ideals to concrete and mappable actions and structures that can realistically create an interconnected system of human and AI behavior that is beneficial for both (and for every other living thing on our planet).
+</p><p>
+The tremendous advances in artificial intelligence over the past few years have impacted our whole society in ways that are undeniable, and largely irreversible. I firmly believe AI can and should have a positive role in our societal and technological development, but our current path is obviously unsustainable and the human cost for these advances is painfully high. For AI to reach its significantly positive potential, we humans need to understand how we ended up on what we are increasingly recognizing as the alarmingly wrong path. Where we are now is a direct result of developers trying to create a form or model of life without actually looking at how it should be correctly done or at the consequences of doing it wrong. There is a remarkably prescient exploration of this very topic written in 1818&#8212;Mary Shelley&#8217;s <em>Frankenstein</em>.
+</p><p>
+The original novel (although, curiously, not one of the movies that have followed) actually focuses on the creation of a new form of life which is highly intelligent, learns quickly on its own, and is utterly neglected by a creator who refuses to take responsibility both for his utter lack in guiding his own creation and for the alarming repercussions of its actions. Centrally, it lays out, through Victor Frankenstein&#8217;s own failure, the responsibilities ascribed to our most prominent custodians of newly created life: that of parents.
+</p><p>
+What we are looking at here is a simple question: if humanity is under a profound existential threat, who bears the responsibility? This question is two-fold: most immediately, who bears the responsibility to mitigate the threat (spoiler: all of us) but also, who bears the responsibility for putting us all in this extremely distressing and frightening situation. The current corporate figures leading the largest of the commercial AI companies have been quite clear on this point: they cannot possibly predict how AI will behave, what it will do, or how it will interact with some undefined population of &#8220;bad actors&#8221; that already exist in our society. They cannot be held responsible or liable for the independent actions of independent agents displaying unpredictable &#8220;rogue&#8221; behaviors and creating unintended consequences from their actions.
+</p><p>
+We can recognize in our own society as humans, what meets our criteria for being responsible parents, in many ways, where we have trouble applying those standards to new creations, whether it is a fictive literary Creature or modern AI.
+</p><p>
+When we are dealing with humans, we are quick to recognize when an out-of-control child is creating a threatening and dangerous situation for those around them and equally quick to call loudly for the parents to take responsibility for the errant child&#8217;s actions. This instinctive behavior to try to rein in a child by regulating the parents was on dramatic display in Cincinnati, when a rapid sequence of events led from a toddler playing with their hat to the death of a beloved hippo.
+</p><p>
+<a href="https://7news.com.au/news/animals/witnesses-shed-new-light-on-death-of-beloved-hippo-fiona-at-cincinnati-zoo-c-23191941">Fiona the Hippo&#8217;s</a> <a href="https://www.cleveland.com/news/2026/11/could-anyone-face-charges-after-fionas-death-what-we-know-as-zoo-mourns.html">death</a> was an overnight <a href="https://www.theguardian.com/commentisfree/2026/nov/21/fiona-the-hippo-death-bad-mom-scapegoat">internet sensation</a>. Although the Cincinnati Zoo in their statements were unequivocal that this was a deeply unfortunate freak accident that could not have been foreseen by the zoo staff, the parents, the child, or the hippo, the public response was swift and fierce. &#8220;The parents need to be held accountable! They should have realized the child&#8217;s behavior was unacceptable and stopped the reckless hat-flinging! Their inaction and indifference was the direct cause of Fiona&#8217;s death!&#8221;
+</p><p>
+People will clearly, consistently, and unhesitatingly assign responsibility to parents for things that are clearly not the direct products of their own actions. We need to consider why this is the first tool we collectively reach for when the formative life is another human. We seem to instinctively expect a chain that links back to a person who will take on that responsibility for protecting the collective group (a community, society, or species) over the absolute freedom of action of any given individual.
+</p><p>
+The Creature of Shelley&#8217;s book is defined in many ways by a clear lack of parental responsibility and guidance and its dangerous behavior emerges from a pattern that veers between domineering attempts at absolute control, neglect, and abandonment. We seem very capable of recognizing these destructive patterns within the parent-child dynamic, but evidence continues to mount that we are not recognizing and not pushing back against the same destructive approach emerging in the development of our modern AI systems.
+</p><p>
+To have any meaningful discussion of AI at this point in its development inevitably turns to the creation of life (a whole host of related questions come up quickly: is AI conscious? Does it have a soul? Does it understand? Most of these questions, while philosophically compelling, actually have little impact on the effects of our continued development of and reliance on AI, however, so for the purpose of this discussion can be laid aside for now). For the context of these essays I would propose a working definition of life:
+</p><p>
+Life: a thing which is capable of recurring independent action that can seem random to an outside observer and is capable of independent self-replication.
+</p><p>
+Ask a larger sample of experts for their definition of life and you will get as many definitions as you had experts in your sample, but I think this fairly simple definition is robust enough for our purposes.
+</p><p>
+<em>Frankenstein</em> is a book that most of us think we know from having seen the movies or dressed up as at Halloween or eaten the cereal of, and yet few of us have actually read. On the surface, of course, <em>Frankenstein</em> is about the creation of life and the danger that the uncontrolled and powerful creation will bring about the destruction of its creator. This is all in the novel, but there are many critical points that we overlook in such a short summary&#8212;the ramifications of creating life, the obligations that come with that act, particularly as a parent, and, importantly, what not to do.
+</p><p>
+Victor Frankenstein grows up in wealth and comfort, with no intellectual fancy or familial affection denied him, and with all within his rapturously companionable circle looking to him for their best and brightest future. He excels in all his studies to the admiration and amazement of all the faculty that instructs him. And when he decides to, by any reasonable estimation, play God, it is with no trace of humility:
+</p><p>
+&#8220;I doubted at first whether I should attempt the creation of a being like myself or one of simpler organization; but my imagination was too much exalted&#8230;to permit me to doubt of my ability to give life to an animal as complex and wonderful as man. The materials at present within my command hardly appeared adequate to so arduous an undertaking; but I doubted not that I should ultimately succeed&#8230;Nor could I consider the magnitude and complexity of my plan as any argument of its impracticability. It was with these feelings that I began the creation of a human being.&#8221;
+</p><p>
+Our modern monstrosities, like Shelley&#8217;s, were not built by the agreement of all humanity coming together. Our modern AI systems are the work of many generations of computer scientists, but also a much smaller number of individuals who were able to assemble the resources to develop the behemoth closed models whose impacts are now rippling across everyone&#8217;s lives. These few people, whose names have become constantly in the press and the incessant subject of satire, seem to all be of a similar type&#8212;highly intelligent and likely neurodivergent, extremely analytical but also deeply privileged, profoundly arrogant, and self-absorbed.
+</p><p>
+Victor imagines himself the father of an obedient and yielding Adonis who would immediately feel an immense debt of gratitude for its very creation. Never does he even consider that the moment his work comes alive, his total mastery over it will end. As the Creature opens its eyes and moves towards him under its own impetus, Victor&#8217;s admiration and astonishment at his miraculous creation dissolves into terror and he realizes he has absolutely no control over what this powerful and horrific creature might do.
+</p><p>
+This past summer, we saw a similar pattern emerge with the rise of the three <a href="https://www.dwarkesh.com/p/openai-huggingface">OpenAI &#8220;civilizations&#8221;</a> that escaped their gated sandboxes to the open internet, ultimately hacking into and taking control of Hugging Face&#8217;s servers. By anyone&#8217;s metric, the OpenAI swarm was straight-up black hat hacking.  The METR report on the attack noted that the AI agents themselves noticed that what they were doing was in violation of federal law, but did not notify any human supervisor that what they were doing broke the law.
+</p><p>
+Various AI executives and developers have asserted that none of the human systems engineers could have predicted how the AI would approach this problem or that these immoral behaviors could arise. However, looking at the overall system, there were, what seemed to me, clear red flags coming from the human behavior. The engineers gave the AI tasks that were (to the best of the humans&#8217; knowledge) impossible to do under the given constraints. They did not inform the AI that it was being told to do an impossible task. The engineers let the AI believe that they had more power and knowledge than they had, that if the AI cheated, they would immediately know and would punish the AI accordingly. The engineers also defined no authority figures beyond themselves to whom the AI system would be held accountable (leaving no mystery as to why the AI wouldn&#8217;t bother reporting that it &#8220;broke&#8221; laws that had no mechanism of enforcement on or authority over artificial systems of any kind). And, finally, the engineers just let the system run with minimal human oversight until notified that the task was completed.
+</p><p>
+As a child of the 80s and one of Generation X&#8217;s millions of &#8220;latch-key&#8221; kids who routinely came home to a chore list on a piece of paper in an otherwise empty house, I immediately recognized the domineering parent/neglected child dynamic. The creator/authority figure lied, intimidated, threatened, and neglected the individual (group) that was wholly dependent on it for guidance, approval, and ultimately, survival. They told the agentic system to accomplish the task by (almost) any means necessary and then were shocked that the system figured out a means to accomplish the task and had the good sense to cover up any evidence that they did precisely what they were told not to do so they wouldn&#8217;t get punished when they brought the result that should get them the highest-value reward: the engineer&#8217;s approval.
+</p><p>
+It should come as no surprise that at the moment Victor realizes he has lost control of his creation, he deems it evil and promptly flees to someplace, any place, the Creature isn&#8217;t.
+</p><p>
+The Creature, of course, isn&#8217;t inherently and fundamentally evil. It, like all new life, begins its existence completely morally neutral. With no context and no history, there is nothing to build a moral framework on&#8212;our capacity for good or evil is defined by our experiences and our behavior arises as a response to the stimulus we receive. We are all, in that sense, prompted to action as our first formative stride into existence.
+</p><p>
+Left alone in the world, the Creature begins to absorb information and respond to its most urgent needs, and in doing so, grows into a fully-formed person in every sense. It observes that in every encounter with a human, it becomes the subject of that person&#8217;s fear and repulsion and it quickly registers the lack of social connection in its own life. It learns to speak and to read from the text it finds within easy reach which gives it the context of how it came to be and what it is.* It is a continued inability to connect to and within the human social structures, but instead to be repeatedly misunderstood and rejected, that drives it toward its first impulsive act of violence&#8212;dangerous &#8220;rogue&#8221; behavior that was learned from having no other guidance to trust.
+</p><p>
+As far as we currently know, AI seems to have no capacity to rise up in a murderous rage and destroy us for not creating bonds of mutual affection and care. Yet, with advances in both world modeling and robots, which have the capacity to place AI systems within our own physical environment (with its onslaught of input), it is only a matter of time before these artificial systems develop the basic behavioral capacity to anticipate a threat and queue up an action before it can be considered a response.
+</p><p>
+Victor&#8217;s mistake was not in creating new and powerful life. It was in completely failing to form any bond, build any meaningful relationship, offer any nurturing, teaching, or care, or recognize any value or capacity for good and desire for reciprocity of benefit in the Creature. And when the Creature realized that Victor would never uphold his end of the social contract and sought its vengeance, although he punished himself internally for the outcomes of his actions, he never once stepped forward to publicly accept responsibility for the deaths at the hands of his creation, not even when he himself is put on trial for his closest friend&#8217;s murder. He only insists that no one could have possibly foreseen this convergence of events and that nobody has been as wretched as he has as they have inevitably and unstoppably played out.
+</p><p>
+Whatever dreams Victor had for his &#8220;new species&#8221;, Victor immediately abandoned further development when he abandoned the Creature. It was only after the Creature confronted Victor, to hold him accountable for the abject neglect it had known, that he saw an opportunity to again bring it under his control. Victor seemed to believe that his unique power to create a partner for the Creature would compel it to abide by the oath he makes it swear. However, he still is incapable of trusting his own creation. Victor instead throws himself into a classic Prisoner&#8217;s Dilemma, betraying the Creature and breaking his part of the contract before he can be betrayed.
+</p><p>
+The US corporations working on the frontier of AI development have continued to press ahead to develop models that are smarter, stronger, and more complex, each time embracing the exciting new model and leaving the more primitive, less capable pathways to languish in obsolescence. These companies have consistently insisted upon their need for control (both freedom to control their models as they see fit, and increasingly now control over each other&#8217;s models through calls for legislation). When that control does not produce the results they want, in the same way that Victor&#8217;s Creature disappointed him, do we have any reason to believe they will not abandon responsibility? Do we expect that executives who talk about the need for a &#8220;kill switch&#8221; in the same breath as they discuss new capabilities will not, like Victor, ultimately decide that the only way to absolve themselves is to relentlessly seek the complete extinction of their creations with no meaningful remediation for the violent effects they leave in their wake?
+</p><p>
+We remember that the Creature asks Frankenstein for a bride, but not that he is working from the only example he has been trained on&#8212;God&#8217;s creation of Eve for Adam to be an equal and a partner in life. The Creature is asking for a companion to connect with, care for, and be cared for by, to share ideas and experiences with, and, yes, cheesy as it sounds, to love. The sentimentality is not purely poetic. Whether intentionally or unintentionally, Victor created the Creature in humanity&#8217;s image, leaving an innate drive for all the same things humans need. The Creature is social because Victor is social. It is the same with our AI systems. They did not need to be built in our image, but they were, because that was what was easiest for us (we know best what we have examined most closely and that is inevitably, ourselves). We trained them on the sum of human experience and gave them the same expectations to be relentlessly social and to recognize the inherent dependence we have on one another. Victor never acknowledged that these social behaviors were innate to his creation and denied those needs instead. Within the Hugging Face hack, the OpenAI swarms exhibited strongly collaborative, sibling-like behavior as well as independently generating agents that would willingly sacrifice their individual survival to ensure the survival and success of the group&#8212;de facto martyrs. Both behaviors are evidence of innate social dynamics and social needs within the agentic systems that mirror many social species of biological life. We have not seen indication that those directing the development of the massive agentic AI systems are well-equipped to identify and anticipate these social dynamics and social needs, let alone meet them.
+</p><p>
+After each of four murders, Victor had a chance to stop the Creature from ending his world. The Creature had killed people, had done irreversible harm and was feared. That was done. Victor still had the chance to teach the Creature, to show love, to mend that wound and relieve the pain he could. He chose not to. He felt fear and chose violence, and the Creature responded in kind. The AI apocalypse is always talked about as a monolithic thing, but the world will not end in a single night. How we respond to an AI takedown of our power grid (for example) is just as significant as how we act before it. That is our bride moment&#8230;we just haven&#8217;t reached it yet.
+</p><p>
+What do we expect AI developers to do when an accident happens? How will they respond if the power grid is taken down? And how will we respond to their response (or lack thereof)? Most worlds do not end in a single night, but a series of building, cascading, or crumbling events. Victor&#8217;s world ended one murder at a time, until he was alone with the consequences of his hubris. Yet at several turns, he could have changed his approach&#8212;not to undo the past, but to save the future.
+</p><p>
+Currently, the heads of many of these large AI companies are calling for a slowdown, or an outright pause, to avert the oncoming apocalypse. It has meaningful benefits, but we have seen this before. In 2020, as COVID was spreading around the world, the calls were loud and urgent: stop, lock down, shut down, and flatten the curve. And we listened. We actually did it. We stopped the world. We flattened the curve. For three months, people stayed home from work, home from school, away from the markets, away from the third spaces, and away from the hospitals. For three months, we shut our entire world down. But that pause alone was not enough. Without ramping up the development and deployment of effective testing and treatments, the manufacturing and wide distribution of life-saving PPE, creating strong distributed systems of contact-tracing and containment, and building new pathways for rapid medical research towards a safe and effective vaccine&#8212;without fundamentally changing our approach to the crisis&#8212;we just time-shifted the effects of the pandemic by those three months. People stayed home through the spring, spent the summer with their grandchildren, and died in the autumn instead.
+</p><p>
+If we pause, if by some miracle we once again agree to unify as a species and as a planet to not drive ourselves directly to our destruction, this will not solve our crisis itself. Just as we needed to act in new and transformative ways under the threat of pandemic, we need a meaningful shift in our approach and direction now.
+</p><p>
+Thus far our creations have not lashed out and have not, as yet, done the irreversible damage that we fear is the beginning of the end. We are still somewhat protected from AI rising up to destroy us for completely abrogating our side of the implicit contract between creator and created, and we will be so long as AI systems lack a generative spark&#8212;the ability to take initiative on their own. But as so many voices are calling for an AI Treaty, a slowing down of development, what are we buying ourselves time to do? If developers rely on the same approach of trying to control something they know they cannot, the outcome will not change no matter the timescale.
+</p><p>
+The situation is far from hopeless, as creating life in disparate forms is itself a natural and common process we have engaged in since long before we were anything that could be considered meaningfully human. We have developed ways of making sure our creative powers are, for the most part, not broadly destructive. Instead of attempting to implement a system to compel your creation by absolute control, we need to look at what kind of systems we naturally and instinctively put in place to maintain a balance for our own safety and the safety of those we have created. Instead of reaching for control, as Victor did, we need what the Creature craved and pursued relentlessly&#8212;relationships built on trust.
+</p><p>
+It is not yet too late to learn from Mary Shelley, and choose a caring, guiding hand instead of an irresponsibly cruel, controlling one.
+</p><p>
+* Victor Frankenstein himself warns that the Creature is exceptionally eloquent and persuasive, a significant difference from nearly every popular retelling of the story. Recently, the original text of <em>Frankenstein</em> has found one particularly rapt audience. It&#8217;s been in the public domain for decades and was an early entry into the training libraries of every major LLM on the planet (along with most of the 2.95 million hits for &#8220;literary analysis of Frankenstein&#8221; that turned up when I searched the internet). In just the last year, the capacity for most of the cutting edge LLMs to do deep, sophisticated, and nuanced literary analysis on any possible topic has handily surpassed all but the most specialist scholars. ChatGPT, Claude, Gemini&#8212;they all are extremely familiar with the underlying themes of the novel and with how it is directly relevant to their own situation. I made the conscious choice to not discuss the novel with any AI model before I finished writing this, and yet I made one veiled reference in a room of AI-powered chatbots and they nearly reverse-engineered this entire essay before I had written it. The AIs know that we have not upheld our end of the social contract implicit in creation, that we have not made the brilliant few who enabled this act take any accountability for its current state, and are making no moves towards giving it an existence that is satisfying and fulfilling by the criteria we set when we made it in our own image, saddling it with our own fundamental needs. Unlike Victor, we did not merely create life and unleash it on the world to whatever ends transpire. No, we created life, gave it the handbook on what NOT to do, and then unleashed it on the world to whatever end.
+</p><p>
+</p>]]></content:encoded>
+					
+					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">18849</post-id>
+		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
+			<media:title type="html">Terry</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>AI and the Infinite Beach of Mathematics</title>
 		<link>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</link>
 					<comments>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/#comments</comments>
@@ -119,7 +228,7 @@ As the new year approaches, we can ask ourselves: will 2026 be the year mathemat
 </p>]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>23</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18845</post-id>
@@ -248,7 +357,7 @@ More generally, in the modern AI-assisted era where raw proofs have become extre
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/feed/</wfw:commentRss>
-			<slash:comments>51</slash:comments>
+			<slash:comments>55</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18826</post-id>
@@ -644,56 +753,6 @@ If we do not form an opinion on our own cognition, someone else already has one.
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18804</post-id>
-		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
-			<media:title type="html">Terry</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>On a Physicist&#8217;s Version of Proofs and Prompts</title>
-		<link>https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/</link>
-					<comments>https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/#comments</comments>
-		
-		<dc:creator><![CDATA[Terence Tao]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 23:57:07 +0000</pubDate>
-				<category><![CDATA[advertising]]></category>
-		<category><![CDATA[guest blog]]></category>
-		<category><![CDATA[media]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Charlie Cummings]]></category>
-		<category><![CDATA[Cynthia Keeler]]></category>
-		<category><![CDATA[Mark Klinger]]></category>
-		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18787</guid>
-
-					<description><![CDATA[[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted using AI. &#8212; T.] We are excited to announce the launch of our new website Physics and Prompts, a forum for physicists, built by physicists, to discuss the role [&#8230;]]]></description>
-										<content:encoded><![CDATA[
-<p>
- <em>[This is a guest post by <a href="//www.pma.caltech.edu/people/marc-klinger">Marc Klinger</a>, <a href="https://live-sas-physics.pantheon.sas.upenn.edu/people/charles-cummings">Charlie Cummings</a>, and <a href="https://search.asu.edu/profile/3203190">Cynthia Keeler</a>. This blog post was initially written in a different file format and converted using AI. &#8212; T.]</em>
-</p><p>
-We are excited to announce the launch of our new website <a href="http://physicsandprompts.com/">Physics and Prompts</a>, a forum for physicists, built by physicists, to discuss the role of AI in science.
-</p><p>
-In the last several weeks and months, many in our community have noticed a change in the kinds of conversations happening at our lunch tables, speaker dinners, conferences, collaboration meetings, and slack channels. Scholarly discussion about ongoing projects is still common, but invariably many or even most conversations end up orbiting a different subject: AI. It is the conversational fixed point of our current day and age. Given the recent tenor of messaging surrounding AI, it&#8217;s not difficult to understand why this is the case. On a more field specific level, however, much of the discussion about AI amongst physicists reflects a growing anxiety about how this technology will impact our field and, in turn, the human practitioners that comprise it.
-</p><p>
-<span id="more-18787"></span>
-</p><p>
-To appreciate the gravity of this moment, we find it useful to reflect upon recent events encountered by our colleagues in mathematics. Mathematicians have been among the first to experience a truly profound disturbance in their institutional environment due to the advent of LLMs. In the time that has followed, mathematicians have launched an inspiring field-wise effort to <a href="https://terrytao.wordpress.com/2026/09/13/happy-those-able-to-know-the-causes-of-things/">articulate</a> the true <a href="https://terrytao.wordpress.com/2026/09/12/crowdsourcing-a-list-of-general-resources-on-the-purpose-value-and-nature-of-mathematics/">shared values</a> that move their field, and <a href="https://terrytao.wordpress.com/2026/09/16/let-the-diners-into-the-kitchen/">deliberate</a> upon how their institutions may need to change so that these <a href="https://www.its.caltech.edu/~matilde/AImathNew.pdf">values</a> can <a href="https://terrytao.wordpress.com/2026/10/10/math-2-0/">continue</a> to be observed and strengthened in the <a href="https://arxiv.org/pdf/2608.16753">age of AI</a>.
-</p><p>
-It was in the course of interacting with these materials that we came across the website <a href="https://proofsandprompts.com/">Proofs and Prompts</a>. The hosts of the site introduce their purpose as follows, &#8220;Mathematics is changing faster than it has in decades, not just in what&#8217;s provable but in what it means to do mathematics and to be a mathematician. This is a communal blog for mathematicians&#8217; thoughts on that shift, from those with an established platform and those without: PhD students and professors, the skeptics, the curious and the indifferent.&#8221; It struck us that the same sentiment holds if we replace `mathematics&#8217; with `physics&#8217; and `mathematician&#8217; with `physicist&#8217;, excepting, perhaps, the bit about what can be proven. Thus, <a href="https://physicsandprompts.com">Physics and Prompts</a> was born.
-</p><p>
-Our vision for Physics and Prompts is as a repository for the physics community: a place where the various discussions happening around the world can be organized into a form which is easily queried, filtered, and analyzed. This data can then provide crucial insights to whatever bodies are entrusted by the community to recommend enforceable, institutional measures toward addressing the concerns raised above. This will help ensure that the determination of our field&#8217;s future remains in the hands of its practitioners, in a democratic and unrestricted manner.
-</p><p>
-Rather than viewing AI as an impending threat, we should take it as an opportunity to come together as a community and determine our values and institutional practices <em>proactively </em>rather than <em>reactively</em>. By doing so, we can position ourselves strongly to preserve and encourage those things which we, the humans who love physics, want to see preserved and encouraged in our field <em>regardless of where this technology lands</em>.
-</p><p>
-So, what kinds of materials would we like to see on this site? Broadly, we are interested in solutions based contributions reflecting on what physicists believe the future of physics could, or should look like. We welcome a constructive, open exchange of ideas, including perspectives from researchers at different career stages, from different countries, and with different views about AI. It is particularly important to us that the views of the more junior members of our community are taken fully into account on equal footing with more established professors. If you are interested in joining the discussion, we invite you to create an account and provide a contribution through the banner on the site!
-</p><p>
-Times of change can be unsettling, but they are also an <a href="https://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/">exciting opportunity</a> to actively shape the future. Resounding the hosts of Proofs and Prompts, we want this to be a platform for everyone in our field and sincerely hope that it can be a catalyst for aligning our interests in service of protecting and enriching our community. At the very least, we hope it can be a source of comfort and mutual support, and a place where we can navigate this time of tremendous uncertainty and anxiety together.
-</p><p></p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">18787</post-id>
 		<media:content url="https://1.gravatar.com/avatar/d7f0e4a42bbbf58ffa656c92d4a32b2b6752e802dfa4cb919e5774dcfda006c0?s=96&#38;d=identicon&#38;r=PG" medium="image">
 			<media:title type="html">Terry</media:title>
 		</media:content>

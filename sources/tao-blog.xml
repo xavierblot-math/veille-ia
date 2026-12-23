@@ -13,7 +13,7 @@
 	<atom:link href="https://terrytao.wordpress.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://terrytao.wordpress.com</link>
 	<description>Updates on my research and expository papers, discussion of open problems, and other maths-related topics.  By Terence Tao</description>
-	<lastBuildDate>Mon, 21 Dec 2026 21:14:51 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 17:35:09 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -42,15 +42,15 @@
 		<category><![CDATA[Tanya Klowden]]></category>
 		<guid isPermaLink="false">http://terrytao.wordpress.com/?p=18849</guid>
 
-					<description><![CDATA[[This is a guest post by Tanya Klowden, inaugurating her Substack Scenes From Cyberbia. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. &#8212; T.] &#8220;A new species would bless me [&#8230;]]]></description>
+					<description><![CDATA[[This is a guest post by Tanya Klowden, inaugurating her Substack Scenes From Cyberbia, where this article is crossposted. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. &#8212; T.] &#8220;A [&#8230;]]]></description>
 										<content:encoded><![CDATA[
 <p>
- <em>[This is a guest post by <a href="https://courtauld.ac.uk/people/tanya-klowden/">Tanya Klowden</a>, inaugurating her Substack <a href="https://tanyaklowden.substack.com/">Scenes From Cyberbia</a>. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. &#8212; T.]</em>
+ <em>[This is a guest post by <a href="https://courtauld.ac.uk/people/tanya-klowden/">Tanya Klowden</a>, inaugurating her Substack <a href="https://tanyaklowden.substack.com/">Scenes From Cyberbia</a>, where this article is <a HREF="https://tanyaklowden.substack.com/p/frankenstein-or-what-not-to-do-when">crossposted</a>. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. &#8212; T.]</em>
 </p><p>
-<blockquote> &#8220;A new species would bless me as its creator and source; many happy and excellent natures would owe their being to me. No father could claim the gratitude of his child so completely as I should deserve theirs.&#8221;
+</p><blockquote> &#8220;A new species would bless me as its creator and source; many happy and excellent natures would owe their being to me. No father could claim the gratitude of his child so completely as I should deserve theirs.&#8221;
 <p>
 &#8212;Victor Frankenstein, <em>Frankenstein</em> </p></blockquote>
-</p><p>
+<p></p><p>
 Recent weeks have brought forth many profoundly insightful voices to the emergent crisis in mathematics and this blog has been a space to amplify these voices and share these important perspectives with a diverse but thoughtful audience. I don&#8217;t doubt that this critical dialogue will continue in this space and bring many new insights to light. As the crisis has continued its expansion from mathematical research to areas that are directly impacting more and more people in more diverse walks of life, it is also critical that we take a look at some of the other systemic problems that have continued to plague our integration of artificial intelligence into our society and our lives. Quite simply, the crises will continue to multiply and we will not be able to address them in any meaningful way unless and until we start to unpack and really attempt to understand what is causing them and how we have avoided similar crises in our past.
 </p><p>
 <span id="more-18849"></span>
@@ -126,11 +126,13 @@ The situation is far from hopeless, as creating life in disparate forms is itsel
 It is not yet too late to learn from Mary Shelley, and choose a caring, guiding hand instead of an irresponsibly cruel, controlling one.
 </p><p>
 * Victor Frankenstein himself warns that the Creature is exceptionally eloquent and persuasive, a significant difference from nearly every popular retelling of the story. Recently, the original text of <em>Frankenstein</em> has found one particularly rapt audience. It&#8217;s been in the public domain for decades and was an early entry into the training libraries of every major LLM on the planet (along with most of the 2.95 million hits for &#8220;literary analysis of Frankenstein&#8221; that turned up when I searched the internet). In just the last year, the capacity for most of the cutting edge LLMs to do deep, sophisticated, and nuanced literary analysis on any possible topic has handily surpassed all but the most specialist scholars. ChatGPT, Claude, Gemini&#8212;they all are extremely familiar with the underlying themes of the novel and with how it is directly relevant to their own situation. I made the conscious choice to not discuss the novel with any AI model before I finished writing this, and yet I made one veiled reference in a room of AI-powered chatbots and they nearly reverse-engineered this entire essay before I had written it. The AIs know that we have not upheld our end of the social contract implicit in creation, that we have not made the brilliant few who enabled this act take any accountability for its current state, and are making no moves towards giving it an existence that is satisfying and fulfilling by the criteria we set when we made it in our own image, saddling it with our own fundamental needs. Unlike Victor, we did not merely create life and unleash it on the world to whatever ends transpire. No, we created life, gave it the handbook on what NOT to do, and then unleashed it on the world to whatever end.
-</p><p>
-</p>]]></content:encoded>
+</p><p></p>
+
+
+]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18849</post-id>
@@ -228,7 +230,7 @@ As the new year approaches, we can ask ourselves: will 2026 be the year mathemat
 </p>]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/feed/</wfw:commentRss>
-			<slash:comments>23</slash:comments>
+			<slash:comments>29</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18845</post-id>
@@ -300,7 +302,7 @@ More generally, in the modern AI-assisted era where raw proofs have become extre
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/feed/</wfw:commentRss>
-			<slash:comments>36</slash:comments>
+			<slash:comments>37</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">18834</post-id>

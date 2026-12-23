@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Sun, 20 Dec 2026 09:25:31 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 16:43:23 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,243 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>One Thousand Hours</title>
+		<link>https://proofsandprompts.com/2026/12/22/one-thousand-hours/</link>
+					<comments>https://proofsandprompts.com/2026/12/22/one-thousand-hours/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Evaluation]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<category><![CDATA[The future of papers]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4660</guid>
+
+					<description><![CDATA[“What papers in pure mathematics are worth publishing in the age of AI? Results that I would have been proud of producing last year can now be generated in a few hours. How can I ensure my research is meaningful, and I am not just using journals as a vanity press? […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://math.washu.edu/people/john-e-mccarthy">John E. McCarthy</a>, Professor of Mathematics at <a href="https://math.washu.edu/">Washington University in St. Louis</a></p>
+
+
+
+<p class="wp-block-paragraph">What papers in pure mathematics are worth publishing in the age of AI? Results that I would have been proud of producing last year can now be generated in a few hours. How can I ensure my research is meaningful, and I am not just using journals as a vanity press? How do I make responsible refereeing decisions—what is an appropriate standard for journals today, and in five years time?</p>
+
+
+
+<p class="wp-block-paragraph">I propose the following standard: a paper is worth publishing if it took one thousand hours of human time to produce. What one can accomplish in a thousand hours changes with technology. Today, with AI one can prove theorems more quickly, though writing up these theorems in a readable way takes just as long as it used to. In five years time, both parts may go much faster. But I think one thousand hours is a reasonable target to ensure that we have goals that are neither trivial nor non-attainable.</p>
+
+
+
+<p class="wp-block-paragraph">Twenty-some years ago, I was on an NSF panel with Juha Heinonen. We joked that we should have two standard responses to cut and paste into every review. If the proposer listed a lot of papers in the last 5 years, we would say “We recommend that the PI work on harder problems.” If the proposer had very few recent papers, we would say “We recommend that the PI work on easier problems.” The principle is the same: we should all be working at the edge of our abilities. Where that edge lies depends on both innate talent and available technology; but if you aren’t struggling, you are not pushing hard enough.</p>
+
+
+
+<p class="wp-block-paragraph">Where do I get the figure of 1000 hours? That is a convenient round number, of course, based on the following back-of-the-envelope estimation. I like to think of myself as a hard worker, but when I subtract the time spent teaching, advising, committee-working, refereeing, uploading letters of recommendation for undergraduates applying to graduate school where I have to carefully decide if their “emotional maturity” is outstanding, exceptional, or merely above average, etc, I probably manage about 1000 hours of research per year. I got my Ph.D. in 1989, thirty-seven years ago. During that time, I have written about 100 papers in pure math, most with 1 or 2 co-authors (the mean is about 2.4 authors per paper). I have also written 35 papers in other areas of science, but they tend to have many more authors, so let’s ignore them. Assuming all co-authors put the same number of hours in, I estimate each paper on average took about 920 hours work—hence the number 1000.</p>
+
+
+
+<p class="wp-block-paragraph">So here is my advice to mathematicians: publish papers that are interesting, well-written, and took considerable effort to produce. When I was an Assistant Professor, there was a meme about publishing papers: “Two a year or out on your ear”. Let me modify it to:</p>
+
+
+
+<p class="has-text-align-center wp-block-paragraph">Two a year or out on your ear,<br>More than four and you’re a bore.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 18 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/22/one-thousand-hours/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4660</post-id>	</item>
+		<item>
+		<title>A proposal for collaborative mathematics</title>
+		<link>https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/</link>
+					<comments>https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Initiatives]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Initiative]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4694</guid>
+
+					<description><![CDATA[Andrei Jaikin-Zapirain, Professor at ICMAT, and Ilya Kazachkov, Professor at the University of the Basque Country AI disclosure We used ChatGPT to draft this post in English. Some of the problems we would gladly have spent years working on can now be solved simply by typing the statement into an AI system. What do we [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://theworldofgroups.es/andrei-jaikin/">Andrei Jaikin-Zapirain</a>, Professor at <a href="https://www.icmat.es/">ICMAT</a>, and <a href="https://ilyakazachkov.github.io/">Ilya Kazachkov</a>, Professor at the <a href="https://www.ehu.eus/en/web/matematika-saila/home">University of the Basque Country</a></p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph"><em>We used ChatGPT to draft this post in English</em>.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">Some of the problems we would gladly have spent years working on can now be solved simply by typing the statement into an AI system. What do we do with the answer?</p>
+
+
+
+<p class="wp-block-paragraph">Many of our colleagues have written, here on <em>Proofs and Prompts</em> and elsewhere, about the consequences for our profession. We have to reconsider what constitutes a PhD in mathematics, what we claim when we put our names to a paper, how we assign credit and on what grounds we decide whom to hire.</p>
+
+
+
+<p class="wp-block-paragraph">One consequence worries us at least as much. We are losing some of the reasons we used to have for talking to one another.</p>
+
+
+
+<p class="wp-block-paragraph">Both of us knew from an early age that we wanted to be mathematicians. At the time we gave very little thought to the community we were joining. Later, when we had to move from one country to another, we came to appreciate how fortunate we were. Wherever we went, we could count on the help of other mathematicians.</p>
+
+
+
+<p class="wp-block-paragraph">We have always thought that our community struck a remarkably good balance between competition and collaboration. The very colleague who hoped to solve a problem before we did might happily spend an afternoon helping us with it.</p>
+
+
+
+<p class="wp-block-paragraph">In much of the mathematics we do, AI is already better at finding proofs than any of us. Once one of us can obtain a proof of a well-known conjecture by putting it to a new model, practically anyone with access to that model can do the same. There is little point in competing to be the first to press the button. We may simply end up rewarding whoever can afford to run several models in parallel or pay for a more capable one. The inequality of access to these resources deserves a separate discussion.</p>
+
+
+
+<p class="wp-block-paragraph">The effect on collaboration is less obvious. A good many collaborations begin with an email asking for help with a small point. We increasingly put these questions to a machine. It often gives a better answer than either of us could, and much sooner. The colleague to whom we would have written never finds out what we are working on.</p>
+
+
+
+<p class="wp-block-paragraph">For us this may mean one fewer exchange with an old friend. For somebody starting a PhD it may mean never meeting that colleague at all. A student can spend two years on a problem, see it settled one morning in a preprint on Hexagon and find that hardly anybody in the subject knows what they have been doing. The prospect of working in such isolation worries us as much as the uncertainty about the problem itself.</p>
+
+
+
+<p class="wp-block-paragraph">With so little to be gained from this kind of competition, we believe we ought to rely much more on collaboration. We can no longer take for granted that it will come about of its own accord.</p>
+
+
+
+<h2 class="wp-block-heading">Remeslennikov’s conjecture</h2>
+
+
+
+<p class="wp-block-paragraph">This post grew out of a conversation we had last week. On 14 December 2026, while working on a different problem, Ilya asked ChatGPT to prove <a href="https://ilyakazachkov.github.io/files/remeslennikov.pdf">Remeslennikov’s conjecture for free groups</a>. The conjecture asserts that, among finitely generated residually finite groups, a free group is determined by its finite quotients. It is one of the central problems in the study of profinite properties of groups.</p>
+
+
+
+<p class="wp-block-paragraph">ChatGPT produced what appears to be a proof. Ilya was delighted with the answer and rather less clear about what to do with it. Asking ChatGPT a question familiar to everyone in the subject seems a very slender claim to authorship. So, he got in touch with Andrei to discuss the draft.</p>
+
+
+
+<p class="wp-block-paragraph">While reading the AI-generated proof, we realised that many other results are within reach, such as the <a href="https://ilyakazachkov.github.io/files/Parafree.pdf">Strong Parafree Conjecture</a> and the profinite rigidity of Fuchsian groups (see, <a href="https://doi.org/10.5281/zenodo.25338563">this preprint</a>).</p>
+
+
+
+<h2 class="wp-block-heading">Sharing proofs and organising the work</h2>
+
+
+
+<p class="wp-block-paragraph">Like <a href="https://proofsandprompts.com/2026/11/02/please-stop-writing-papers-there-is-another-way/">Mathieu Lewin</a>, we see a close analogy with experimental data. We propose treating the mathematical output of AI as data to be shared. When a model suggests a promising argument, we should put the original output online straight away, say how we obtained it and indicate what has been checked. We would include any available formalisation in Lean. Andrei has begun sharing drafts on his page <a href="https://theworldofgroups.es/ai-produced-mathematical-texts/">AI-Produced Mathematical Texts</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Sharing a draft leaves us with a difficulty. Several of us may now be competing to write the first intelligible account of the same argument. This is precisely where we and our students are most likely to get in one another’s way.</p>
+
+
+
+<p class="wp-block-paragraph">It would be unfair to ask young mathematicians to take this risk before we do. Those of us with permanent positions should be the first to put our drafts online.</p>
+
+
+
+<p class="wp-block-paragraph">We would like it to be as easy to find out who <em>is working</em> on a question as it is to find out who <em>has worked</em> on it. We propose that mathematicians in each area announce their plans, form working groups and agree on how to divide the work. <a href="https://proofsandprompts.com/2026/11/01/collaborative-work-groups-on-exposition-problems/">Alexander Van Werde</a> has made a similar proposal, and <a href="https://proofsandprompts.com/2026/11/10/im-giving-my-theorems-away/">Jonathan Noel</a> has already put the idea into practice with <a href="https://proofsandpeople.org/">Proofs and People</a>.</p>
+
+
+
+<p class="wp-block-paragraph">We are trying this out in our own area with the <a href="https://theworldofgroups.es/profinite-groups/">Profinite Properties of Groups project</a>. We are writing a book together. A public table of contents could give the names of those working on each chapter and indicate where help would be welcome. If two chapters require the same argument, the authors can agree on a common formulation and decide where it belongs.</p>
+
+
+
+<p class="wp-block-paragraph">Some chapters will develop the subject from first principles. In others, the material is changing as we write. Had a doctoral student undertaken a month ago to write the chapter on the profinite rigidity of free groups, we would still want them to write it today. And on 14 December we would have known whom to send the draft to.</p>
+
+
+
+<h2 class="wp-block-heading">What we value</h2>
+
+
+
+<p class="wp-block-paragraph">After spending much of our lives trying to prove things, we find ourselves having to distinguish between two questions. What is a proof worth? How much credit do we deserve simply for obtaining it from an AI system? The proof may be of enormous mathematical value. Our answer to the second question is zero. It took rather more originality to ask Remeslennikov’s question in 1976 than it took Ilya to ask it again fifty years later.</p>
+
+
+
+<p class="wp-block-paragraph">A great deal of mathematics can go into the statement of a theorem. A well-chosen definition can give direction to a subject for years, and an unexpected result can change that direction altogether. It may take us two years to formulate the right lemma and a model two minutes to prove it.</p>
+
+
+
+<p class="wp-block-paragraph">We attach comparable importance to making sense of the proofs we already have. Even with a proof verified in Lean, we can be a long way from understanding why it works. Fitting it into a coherent account of the subject may involve going back to the original papers, reconciling different conventions and finding the example that explains the need for a hypothesis. It can take months to write a few pages of good exposition.</p>
+
+
+
+<p class="wp-block-paragraph">In writing the chapter on free groups, we may discover that several arguments use the same property of free groups in quite different guises. Isolating that property may suggest a definition and lead us to study a whole class of groups. We would be hard pressed to say at what point we had stopped writing an exposition and begun to build a theory.</p>
+
+
+
+<p class="wp-block-paragraph">For us, authorship of a paper or a chapter entails a substantial mathematical contribution and responsibility for the argument. We would expect any of the authors to be able to give a seminar on the work and discuss any part of the proof. When we use an AI-generated draft, we would acknowledge the system and the person who obtained it. That person qualifies for authorship on the same terms as anybody else.</p>
+
+
+
+<h2 class="wp-block-heading">A PhD in mathematics</h2>
+
+
+
+<p class="wp-block-paragraph">We would still suggest a specific problem at the beginning of a PhD. We see this as a natural way for a student to become familiar with a small area of mathematics. Our ambition for the student, however, goes beyond solving the problem.</p>
+
+
+
+<p class="wp-block-paragraph">Three years later, if a colleague wrote to us expressing an interest in working in this area, we would like to be able to reply, “I suggest you start by reading this thesis and then get in touch with its author.”</p>
+
+
+
+<p class="wp-block-paragraph">At the beginning of the PhD, it was we who suggested a problem to the student. By the end, whether or not that problem has been solved, we would hope to be asking the student which problems are worth working on next.</p>
+
+
+
+<p class="wp-block-paragraph">Suppose that, two years into the project, an AI system suggests a proof. The student may be the first to see how it overcomes a difficulty they have wrestled with for two years. They check the proof, sit down to write the last chapter of their thesis and realise that the key idea belongs in the first. They now have to rethink every chapter in between.</p>
+
+
+
+<p class="wp-block-paragraph">The real test of our proposal will come when we sit on a hiring committee. Are we prepared to recommend a candidate who has transformed our understanding of a subject, even if they were not the first to prove any of the theorems in their thesis?</p>
+
+
+
+<p class="wp-block-paragraph">We would give far more weight to the judgement of colleagues familiar with the work, expressed in their letters of recommendation, than to a list of papers and results. The reader of a chapter sees the definition the authors finally settled on. The people who spent six months struggling with three less satisfactory definitions know who suggested this one and what became possible as a result.</p>
+
+
+
+<p class="wp-block-paragraph">One of the attractions of writing a book together is that we may find ourselves writing just such a letter for a student we would otherwise never have met.</p>
+
+
+
+<p class="wp-block-paragraph">We do not know whether our proposals will work. But those of us who have been in the profession for many years should be aware of how easily our actions can make an already difficult situation worse. We owe it to the next generation to find ways of ensuring that young people continue to dream of becoming mathematicians.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 20 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4694</post-id>	</item>
+		<item>
 		<title>The Three Futures of Mathematics</title>
 		<link>https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/</link>
 					<comments>https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/#comments</comments>
@@ -219,7 +456,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4652</post-id>	</item>
@@ -344,7 +581,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/21/a-stranger-to-my-own-proof/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4648</post-id>	</item>
@@ -749,7 +986,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4519</post-id>	</item>
@@ -1121,7 +1358,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/19/ai-mathematics-and-literature/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2132</post-id>	</item>
@@ -1388,546 +1625,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4507</post-id>	</item>
-		<item>
-		<title>Who Will Pay for Understanding?</title>
-		<link>https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/</link>
-					<comments>https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Community]]></category>
-		<category><![CDATA[Profession]]></category>
-		<category><![CDATA[Understanding]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4347</guid>
-
-					<description><![CDATA[As machines become increasingly capable of producing mathematics, what happens to the people and institutions that sustain mathematical understanding? Who will pay for understanding when answers become cheap?]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://page.math.tu-berlin.de/~friz/">Peter K. Friz</a>, Professor of Mathematics at TU Berlin and WIAS</p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">The book was developed with substantial assistance from Claude under my direction, as detailed in its Note on Sources. ChatGPT assisted in selecting the excerpt and preparing this short contribution.</p>
-</div>
-
-
-
-<p class="wp-block-paragraph">Over the past few months, I have been trying to make sense of the changes taking place in our profession. The result is a book, <em>Grand Theft Math: The Battle for Knowledge in the Age of AI</em>, written primarily for non-mathematicians.</p>
-
-
-
-<p class="wp-block-paragraph">Much of the current debate concerns the ability of machines to prove theorems. In the book, I have tried to address a somewhat different question: what will happen to the culture and institutions that have made mathematical knowledge possible?</p>
-
-
-
-<p class="wp-block-paragraph">Let me share a passage from the epilogue:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">For much of human history, the power of knowledge depended on people who understood it—who could explain it, question it and teach others to use it. Machines may now discover things at a speed and scale we can scarcely imagine. Their reach will extend far beyond mathematics, into the decisions that shape our working lives, our health and our freedoms.</p>
-
-
-
-<p class="wp-block-paragraph">Our ability to understand this power and to question those who exercise it will help determine our future. Nobody can understand everything. But together we must preserve the capacity to ask why, to recognize when an answer fails, and to challenge those who would act upon it in our name.</p>
-
-
-
-<p class="wp-block-paragraph">We will hand machines more of the search for knowledge. But understanding needs people, institutions and time. A society impressed by effortless answers may discover how expensive those things are to replace.</p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">What I would particularly like to discuss with the mathematical community is how we might sustain this capacity for understanding when the economic value of producing mathematical results changes so radically.</p>
-
-
-
-<p class="wp-block-paragraph">Who will pay for understanding when answers become cheap?</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 4 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/feed/</wfw:commentRss>
-			<slash:comments>53</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4347</post-id>	</item>
-		<item>
-		<title>What Math Education Research Can Offer to the AI-Math Conversation</title>
-		<link>https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/</link>
-					<comments>https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[In practice]]></category>
-		<category><![CDATA[Lean]]></category>
-		<category><![CDATA[Norms]]></category>
-		<category><![CDATA[Teaching]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4356</guid>
-
-					<description><![CDATA[Drawing on mathematicians' responses to the OpenAI proof release and task-based interviews of undergraduate students interacting with LeanTutor, I argue two things: (1) productive human-AI interaction in mathematics must preserve mathematicians' agency and engage with existing sociomathematical norms, and (2) Lean code can be used not just to verify a theorem, but to better understand a mathematical argument.]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://manooshree.github.io/">Manooshree Patel</a>, PhD student in Math Education, MS student in EECS at <a href="https://www.berkeley.edu/">UC Berkeley</a><br>Developed with <a href="https://gireejar.github.io/">Gireeja Ranade</a> and <a href="https://bse.berkeley.edu/dor-abrahamson">Dor Abrahamson</a></p>
-
-
-
-<p class="wp-block-paragraph">For the past few years, I&#8217;ve worn two separate hats: one hat of a math education researcher and the other of an AI math researcher. While there are others who wear both too (Kevin Buzzard and Jeremy Avigad come to mind), I generally keep the personas separate, not seeing how one field could contribute to my understanding of the other. However, the recent advances in LLMs have sparked the AI for math community to suddenly ask the same questions that math education researchers have been chipping away at for decades: What is the role of a proof?<sup data-fn="136caa14-6cb5-4aca-bd93-db62f09b8711" class="fn"><a href="#136caa14-6cb5-4aca-bd93-db62f09b8711" id="136caa14-6cb5-4aca-bd93-db62f09b8711-link">1</a></sup> What does it mean to understand a proof?<sup data-fn="b0e392c4-c787-4594-8493-abb224940441" class="fn"><a href="#b0e392c4-c787-4594-8493-abb224940441" id="b0e392c4-c787-4594-8493-abb224940441-link">2</a></sup></p>
-
-
-
-<p class="wp-block-paragraph">AI models have demonstrated superhuman math capabilities through recent achievements: Anthropic&#8217;s Lean formalization of Fermat’s Last Theorem<sup data-fn="d0d09d3a-231d-450d-8be5-d9782d8d31e4" class="fn"><a href="#d0d09d3a-231d-450d-8be5-d9782d8d31e4" id="d0d09d3a-231d-450d-8be5-d9782d8d31e4-link">3</a></sup>, OpenAI’s announced proof and Lean formalization of finite-time blowup for the forced Navier-Stokes equations<sup data-fn="b44ac09f-462c-4e46-bc80-e330c2933b5e" class="fn"><a href="#b44ac09f-462c-4e46-bc80-e330c2933b5e" id="b44ac09f-462c-4e46-bc80-e330c2933b5e-link">4</a></sup>, Axiom Math&#8217;s formalization of CFSG<sup data-fn="84ef4b50-4570-490f-880a-5557c4ae6212" class="fn"><a href="#84ef4b50-4570-490f-880a-5557c4ae6212" id="84ef4b50-4570-490f-880a-5557c4ae6212-link">5</a></sup>, Alpöge&#8217;s Claude-assisted proof of the Riemann Hypothesis in Lean<sup data-fn="6b1b07ee-5cae-4df4-9056-49e91054b543" class="fn"><a href="#6b1b07ee-5cae-4df4-9056-49e91054b543" id="6b1b07ee-5cae-4df4-9056-49e91054b543-link">6</a></sup>, and most controversially, OpenAI’s release of 700+ proofs of research problems<sup data-fn="47f9dd46-c51b-4a49-bc27-c25778ac6033" class="fn"><a href="#47f9dd46-c51b-4a49-bc27-c25778ac6033" id="47f9dd46-c51b-4a49-bc27-c25778ac6033-link">7</a></sup>. The math community has been particularly divided over OpenAI&#8217;s enormous proof &#8220;dump&#8221;<sup data-fn="abee7bfa-34b6-46d2-b652-12f9a80fc1dc" class="fn"><a href="#abee7bfa-34b6-46d2-b652-12f9a80fc1dc" id="abee7bfa-34b6-46d2-b652-12f9a80fc1dc-link">8</a></sup>.</p>
-
-
-
-<p class="wp-block-paragraph">Some mathematicians are celebrating the advancements these frontier labs have brought about,</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“Mathematics has undoubtedly moved forwards this week.”</p>
-<cite>— Kevin Buzzard<sup data-fn="109a4489-714a-40b9-ac60-a4b38a3134f3" class="fn"><a href="#109a4489-714a-40b9-ac60-a4b38a3134f3" id="109a4489-714a-40b9-ac60-a4b38a3134f3-link">9</a></sup></cite></blockquote>
-
-
-
-<p class="wp-block-paragraph">but others are doubtful, anxious, and concerned.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“Today, something is lost forever&#8230; Today the machine came.”</p>
-<cite>— Giovanni Mongardi<sup data-fn="a3a2f2f0-49b2-423a-b1f7-e3e2f6b18313" class="fn"><a href="#a3a2f2f0-49b2-423a-b1f7-e3e2f6b18313" id="a3a2f2f0-49b2-423a-b1f7-e3e2f6b18313-link">10</a></sup></cite></blockquote>
-
-
-
-<p class="wp-block-paragraph">Many mathematicians&#8217; reactions don&#8217;t doubt the accuracy or significance of the mathematical breakthroughs, but rather raise more fundamental questions about what the discipline and culture of mathematics place value in. Proof education researchers have already tackled these questions about how the discipline operates in order to then initiate students into the practice of mathematics. They have spent their entire careers developing frameworks and definitions that explain how students approach, understand, construct, and verify proofs<sup data-fn="772cc5d4-ac61-4f53-9792-d9be6b4d7e4b" class="fn"><a href="#772cc5d4-ac61-4f53-9792-d9be6b4d7e4b" id="772cc5d4-ac61-4f53-9792-d9be6b4d7e4b-link">11</a></sup>. <strong>Applying these existing frameworks can help untangle the spectrum of responses AI-generated mathematics has evoked and provide new perspectives on how mathematicians and AI companies could move forward.</strong></p>
-
-
-
-<p class="wp-block-paragraph">I am interested in two issues:</p>
-
-
-
-<p class="wp-block-paragraph"><strong><em>Sociomathematical norms</em></strong>: The critical reactions to OpenAI&#8217;s proofs raise the question: What makes a mathematical proof acceptable to a community, beyond its technical correctness? Math education researchers have studied <em>sociomathematical norms</em> in classrooms, showing how the interpretation and acceptance of a “proof” depend on the norms of the community it is presented in. For more mathematicians to embrace AI-generated proofs, these proofs must adhere to the community&#8217;s existing sociomathematical norms.</p>
-
-
-
-<p class="wp-block-paragraph"><strong><em>Epistemic role of Lean proofs</em></strong>: Lean and other theorem provers have the potential to remove the “trust bottleneck”<sup data-fn="ee394539-f374-4ef5-b6c8-348a7e60aefc" class="fn"><a href="#ee394539-f374-4ef5-b6c8-348a7e60aefc" id="ee394539-f374-4ef5-b6c8-348a7e60aefc-link">12</a></sup> and reveal errors that human mathematicians may not spot in their proofs. Recently, AI companies have been using formal guarantees as a <em>sledgehammer</em> to demonstrate unequivocal correctness of a theorem. While this is valuable, I am interested in what affordances Lean can offer to mathematics practice beyond a binary verification signal. I believe Lean proofs can also help someone understand a proof better.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Overview</strong>: In this post, I bring together two different demonstrations of AI use in mathematics: OpenAI&#8217;s release of 700+ proofs, and my own research developing LeanTutor, a formally verified proof tutor for undergraduates<sup data-fn="acb98a92-3c10-49de-8971-402a589fa54f" class="fn"><a href="#acb98a92-3c10-49de-8971-402a589fa54f" id="acb98a92-3c10-49de-8971-402a589fa54f-link">13</a></sup>. I connect these two through theories and frameworks from math education, primarily Yackel and Cobb&#8217;s<sup data-fn="fedd120d-2e55-4e65-b4ff-184a33ed8472" class="fn"><a href="#fedd120d-2e55-4e65-b4ff-184a33ed8472" id="fedd120d-2e55-4e65-b4ff-184a33ed8472-link">14</a></sup> concept of <em>sociomathematical norms</em> and Harel and Sowder&#8217;s<sup data-fn="b912e717-bfd4-4cd9-9b10-7b2f28c4cc31" class="fn"><a href="#b912e717-bfd4-4cd9-9b10-7b2f28c4cc31" id="b912e717-bfd4-4cd9-9b10-7b2f28c4cc31-link">15</a></sup> <em>proof schemes</em>. Drawing on mathematicians&#8217; responses to the OpenAI proof release and task-based interviews of undergraduate students interacting with LeanTutor, <strong>I argue two things: (1) productive human-AI interaction in mathematics must preserve mathematicians&#8217; agency and engage with existing sociomathematical norms, and (2) Lean code can be used not just to verify a theorem, but to better understand a mathematical argument.</strong></p>
-
-
-
-<h2 class="wp-block-heading">Sociomathematical Norms</h2>
-
-
-
-<p class="wp-block-paragraph"><em>Imagine all of the mathematicians in the world in one classroom: the global classroom.</em> The professor of this course <em>explicitly</em> teaches their students about mathematical concepts and proof techniques. They also <em>implicitly</em> communicate mathematical norms and culture, important for inducting students into the practice of mathematics<sup data-fn="ef347e47-07bd-4130-b2da-8fe24652f543" class="fn"><a href="#ef347e47-07bd-4130-b2da-8fe24652f543" id="ef347e47-07bd-4130-b2da-8fe24652f543-link">16</a></sup>. As the semester goes on, the students calibrate personal understandings of the practices and norms that are accepted in the global classroom. Now, imagine the 700+ proofs OpenAI released as all being presented in one (very large) math textbook. The students in the global classroom find this textbook incomprehensible; the textbook authors used unfamiliar terminology and different ways of reasoning than they are used to. The textbook does not conform to the sociomathematical norms the students have been enculturated into, and as a result, encountering proofs that violate those expectations creates friction.</p>
-
-
-
-<p class="wp-block-paragraph">Math education researchers Erna Yackel and Paul Cobb<sup data-fn="cc8e6ec8-e998-4436-ae32-4b4403723c9d" class="fn"><a href="#cc8e6ec8-e998-4436-ae32-4b4403723c9d" id="cc8e6ec8-e998-4436-ae32-4b4403723c9d-link">17</a></sup> introduced <strong>sociomathematical norms</strong>—classroom norms that influence students’ mathematical practice. Sociomathematical norms regulate what counts as “mathematically <em>different</em>, mathematically <em>sophisticated</em>, mathematically <em>efficient</em>, and mathematically <em>elegant</em> in a classroom”<sup data-fn="1329ce03-d03d-4cec-8df9-7ca11733e805" class="fn"><a href="#1329ce03-d03d-4cec-8df9-7ca11733e805" id="1329ce03-d03d-4cec-8df9-7ca11733e805-link">18</a></sup>. In their seminal paper, Yackel and Cobb demonstrate how teachers and students interactively constitute and continually renegotiate the sociomathematical norms in a second-grade math classroom. Crucially, they argue that participating in and shaping the classroom&#8217;s microculture fosters students&#8217; intellectual autonomy in mathematics and leads to the “development of an inquiry mathematics tradition.” Since then, many researchers have demonstrated how sociomathematical norms dictate what “counts” as a proof in a given classroom<sup data-fn="9cf0349e-6695-4040-ab87-966d0ae604bb" class="fn"><a href="#9cf0349e-6695-4040-ab87-966d0ae604bb" id="9cf0349e-6695-4040-ab87-966d0ae604bb-link">19</a></sup>.</p>
-
-
-
-<p class="wp-block-paragraph">Stylianides<sup data-fn="264637f1-3412-46ff-b778-32f1e0d57901" class="fn"><a href="#264637f1-3412-46ff-b778-32f1e0d57901" id="264637f1-3412-46ff-b778-32f1e0d57901-link">20</a></sup> takes this idea a step further, placing the classroom community at the very center of his definition of proof. This echoes Thurston<sup data-fn="38e2593b-1759-4b8f-8e11-840e523d0363" class="fn"><a href="#38e2593b-1759-4b8f-8e11-840e523d0363" id="38e2593b-1759-4b8f-8e11-840e523d0363-link">21</a></sup> in his famous &#8220;On Proof and Progress in Mathematics&#8221; essay: &#8220;proofs depend on the audience. We prove things in a social context and address them to a certain audience.&#8221; For Stylianides, the audience is the classroom community, consisting primarily of students with the teacher holding special status. His definition is as follows:</p>
-
-
-
-<ol class="wp-block-list">
-<li>It uses statements accepted by the <em>classroom community</em> that are true and available without further justification</li>
-
-
-
-<li>It employs forms of reasoning that are valid and known to, or within the conceptual reach of, the <em>classroom community</em></li>
-
-
-
-<li>It is communicated with forms of expression that are appropriate and known to, or within the conceptual reach of, the <em>classroom community</em>.</li>
-</ol>
-
-
-
-<p class="wp-block-paragraph">The second and third parts of this definition highlight how a community&#8217;s sociomathematical norms constitute what counts as a valid argument. However, these norms are often implicit, making them difficult to identify outright. Carl<sup data-fn="ec237c9a-fdbd-4985-b698-9a00191b1fb8" class="fn"><a href="#ec237c9a-fdbd-4985-b698-9a00191b1fb8" id="ec237c9a-fdbd-4985-b698-9a00191b1fb8-link">22</a></sup> notes that sociomathematical norms become most apparent when they are violated. A recurring criticism of OpenAI&#8217;s proofs that surfaces violations of sociomathematical norms has been their <em>poor exposition</em> and <em>unreadability</em>.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“We should apply to AI-generated mathematical announcements the same standards of rigour, clarity, and exposition that we demand from human-generated papers.”</p>
-<cite>— Enrico Fatighenti</cite></blockquote>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“Finally, I felt anger after opening the paper and observing that it was mostly unreadable slop.”</p>
-<cite>— Tristan Humbert</cite></blockquote>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“I have heard from colleagues in other areas of math that they consider some of the papers released to be “unreadable”.”</p>
-<cite>— Sahana Balasubramanya</cite></blockquote>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“There are plenty of important poorly-written papers by humans — bad exposition has always been with us, and mathematicians have offered translation services for free many times before.”</p>
-<cite>— Kevin Buzzard</cite></blockquote>
-
-
-
-<p class="wp-block-paragraph has-small-font-size">Reactions from mathematicians on the unreadability and poor exposition of OpenAI&#8217;s released proofs. Quotes taken from Proofs and Prompts, 2026.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>The very idea that the released proofs are <em>unreadable</em> and have <em>poor exposition</em> implies that the mathematical community maintains a certain standard of readability and good exposition, interactively constituted</strong> by traditional mentorship structures (such as PhD students and their advisors), workshops and conferences, and the peer review process. It may be difficult to articulate precisely what makes a mathematical proof readable, but the criticisms of OpenAI&#8217;s proofs make clear that those expectations have not been met.</p>
-
-
-
-<p class="wp-block-paragraph">This brings us back to the third part of Stylianides’ definition of proof: the forms of expression used in a proof must be appropriate and within the conceptual reach of the community to which it is presented. In an essay predating the release of OpenAI’s proofs, Tao<sup data-fn="4cdc15f8-e4d3-419d-9bdd-3c1ec03787cd" class="fn"><a href="#4cdc15f8-e4d3-419d-9bdd-3c1ec03787cd" id="4cdc15f8-e4d3-419d-9bdd-3c1ec03787cd-link">23</a></sup> observes that “the spelling, grammar, and the formatting” of AI tools are nearly perfect, but “the writing very often dwells at length on trivialities while passing briefly through — or even actively obscuring — the most interesting and novel portions of the argument.” Tao echoes what Stylianides and Thurston have said before: good mathematical exposition is not merely a matter of technical correctness, but of understanding what an audience will find meaningful, interesting, and worth explaining.</p>
-
-
-
-<h3 class="wp-block-heading">LeanTutor</h3>
-
-
-
-<p class="wp-block-paragraph">In the same way that mathematicians are calling out the violations of sociomathematical norms in research papers, students are doing the same when using AI tools to assist them with their math homework. My research develops LeanTutor, an AI proof tutor for undergraduate-level proofs. Hundreds of students have tried LeanTutor and the recurring piece of feedback I have heard is that students felt LeanTutor was &#8220;stingy&#8221; and &#8220;pedantic,&#8221; asking for justifications of trivial statements or flagging changes in variables that students felt “a human TA would understand.” In these comments, students were demonstrating their understanding of a complete and &#8220;rigorous enough&#8221; proof in the context of their <em>classroom community</em> and reacting to LeanTutor&#8217;s violations of those norms.</p>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="4520" height="785" data-attachment-id="4349" data-permalink="https://proofsandprompts.com/patel-fig1-leantutor-system/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?fit=4520%2C785&amp;ssl=1" data-orig-size="4520,785" data-comments-opened="1" data-image-title="Patel Figure 1 LeanTutor system diagram" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?fit=1024%2C178&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?resize=4520%2C785&#038;ssl=1" alt="Flow diagram of the LeanTutor system. A user's natural-language proof goes into an NL pre-processor, then to an autoformalizer and prover that passes Lean code back and forth, then to an informalizer, which sends natural-language feedback back to the user." class="wp-image-4349" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?w=4520&amp;ssl=1 4520w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?resize=300%2C52&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?resize=1024%2C178&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?resize=768%2C133&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?resize=1536%2C267&amp;ssl=1 1536w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?resize=2048%2C356&amp;ssl=1 2048w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig1-leantutor-system.png?w=3000&amp;ssl=1 3000w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 1. </strong>Diagram of the LeanTutor system. A student inputs their proof in natural language, which passes through the NL pre-processor, autoformalizer, and the formal code is then checked by the Lean compiler. Then the autoinformalizer returns compiler output as natural-language error feedback.</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">Below, I share Vincent&#8217;s experience using LeanTutor, which was representative of the many students who accepted or challenged the system&#8217;s feedback based not on its mathematical accuracy, but on whether they considered it appropriate. I additionally chose to highlight Vincent&#8217;s experience because he was particularly cognizant that sociomathematical norms vary across different classrooms.</p>
-
-
-
-<p class="wp-block-paragraph">This interview with Vincent was collected as part of a larger study evaluating the educational impacts and user experience of LeanTutor. In Spring 2026, LeanTutor was deployed in EECS127, an upper-division linear algebra and optimization-based course, and used by about 200 students. Our research team conducted semi-structured clinical interviews with 27 students (such as Vincent), observing them complete 2–3 proofs in the LeanTutor system over the course of two hours. An HCI-focused analysis of all user interviews can be found in Guo et al.<sup data-fn="a0a22e16-0ed3-4fe4-858a-3f835e63f388" class="fn"><a href="#a0a22e16-0ed3-4fe4-858a-3f835e63f388" id="a0a22e16-0ed3-4fe4-858a-3f835e63f388-link">24</a></sup></p>
-
-
-
-<p class="wp-block-paragraph"><strong>Transcript Summary</strong>: Vincent completes three proofs during the interview (proofs two and three are two parts of the same theorem). He completes the first &#8220;warmup&#8221; proof on the first try. He also completes the second proof on his first attempt. After the second proof, LeanTutor provides optional proof improvements; the system suggests adding more justification for why his chosen vector satisfies the problem constraints. Vincent says he would have probably skipped through these if he were at home, &#8220;if it said it was correct and assumed it was like nitpicking.&#8221; But after reading through them, he agrees with one of the suggestions (&#8220;Yeah, that&#8217;s a good point. Should have included that constraint&#8221;) and even expresses surprise that LeanTutor did not reject his proof for omitting the detail: <em>&#8220;I would have thought that it would have like would have gotten mad about that… it&#8217;s true, but I didn&#8217;t say that it was. So technically I never said that I satisfied the second condition of the set.&#8221; </em>Despite beginning the interview with the prior that LeanTutor&#8217;s feedback was unnecessarily rigorous, Vincent was willing to consider and incorporate the suggestions.</p>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" decoding="async" width="2690" height="1820" data-attachment-id="4350" data-permalink="https://proofsandprompts.com/patel-fig2-leantutor-feedback/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?fit=2690%2C1820&amp;ssl=1" data-orig-size="2690,1820" data-comments-opened="1" data-image-title="Patel Figure 2 LeanTutor feedback on a student proof" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?fit=1024%2C693&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?resize=2690%2C1820&#038;ssl=1" alt="Screenshot of LeanTutor. The question asks for the maximum of x-transpose A x over unit vectors orthogonal to the top eigenvector of a symmetric matrix A. The student's proof is listed as numbered steps, some marked green and some yellow, under a red banner saying LeanTutor could not verify steps 1, 4, 6 and 11. The compiler panel on the right shows Claim 1 with the error that the student has not established that the vector x equals the linear combination of the eigenvectors." class="wp-image-4350" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?w=2690&amp;ssl=1 2690w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?resize=300%2C203&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?resize=1024%2C693&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?resize=768%2C520&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?resize=1536%2C1039&amp;ssl=1 1536w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig2-leantutor-feedback.png?resize=2048%2C1386&amp;ssl=1 2048w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 2. </strong>LeanTutor&#8217;s feedback on Vincent&#8217;s second attempt at the third proof. The compiler panel flags that he has not established that <math data-latex="x"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> equals the linear combination of eigenvectors, a step Vincent felt was “a given.”</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">Vincent attempts the third proof four times, until it is marked correct. On his second attempt, the system flags his first step because it is insufficiently justified (Figure 2). But Vincent felt &#8220;like it&#8217;s a given&#8221; and grounds his challenge of LeanTutor in how the instructors&#8217; solutions are typically written. Vincent evaluates LeanTutor&#8217;s feedback against his understanding of the classroom&#8217;s expectations of proof rigor, instead of unquestioningly accepting the correction.</p>
-
-
-
-<p class="wp-block-paragraph">At the end of the interview, Vincent reflects on the role of proof in different classrooms. Vincent says that in EECS127, &#8220;the proofs don&#8217;t matter as much as like the results.&#8221; He contrasts this with CS70, a discrete math and probability course in which first- and second-year computer science students are introduced to and expected to write rigorous proofs, which he claims is &#8220;very like theory-oriented.&#8221; Vincent demonstrates a sensitivity to the varying standards, or sociomathematical norms, of different courses and the different role a proof plays in the context of each course. Through these interactions, Vincent is not a passive recipient of LeanTutor&#8217;s assessments, but maintains his agency when negotiating—not the accuracy—but the appropriateness of LeanTutor&#8217;s feedback.</p>
-
-
-
-<h3 class="wp-block-heading">Human-AI Interaction in Mathematics</h3>
-
-
-
-<p class="wp-block-paragraph">The LeanTutor system is a research-level prototype and as someone who took EECS127 years ago, I do agree with students that its feedback was sometimes unnecessarily rigorous. Mindful of these limitations, the interviewers informed students that LeanTutor was still under development and could make mistakes. We believe this encouraged students to openly challenge LeanTutor&#8217;s suggestions. This gave the interviewers an insightful window into one of the most difficult aspects of writing proofs for students: knowing when their proof is &#8220;enough.&#8221; It also showcased a model of human-AI interaction in mathematics in which the human retained their agency and organically incorporated the AI tool into their existing mathematical practices and community norms.</p>
-
-
-
-<p class="wp-block-paragraph">This model of human-AI interaction presents an alternative way OpenAI could have generated their &#8220;textbook&#8221; of 700+ proofs for the <em>global classroom</em>. Rather than &#8220;dumping&#8221; hundreds of completed proofs for mathematicians to evaluate post hoc, they could have provided model access to the experts already working on the relevant research programs. Mathematicians would have brought their field&#8217;s norms of constructing and communicating the proofs. This approach would have likely produced proofs that were more easily understood, critically evaluated, and built upon by the math community.</p>
-
-
-
-<p class="wp-block-paragraph">Looking forward, AI tools will reflexively shape the norms and practices of many communities, much as they have transformed the practice of software engineering with more code being written than ever before<sup data-fn="63540608-5032-402e-9a12-118cb1c34532" class="fn"><a href="#63540608-5032-402e-9a12-118cb1c34532" id="63540608-5032-402e-9a12-118cb1c34532-link">25</a></sup>. Similarly, Terry Tao argues that we are in &#8220;the era of proof abundance,&#8221; in stark contrast to Math 1.0, the traditional pre-AI era of mathematics characterized by proof scarcity<sup data-fn="76cdef43-ffbe-440d-8205-d676918cb5ac" class="fn"><a href="#76cdef43-ffbe-440d-8205-d676918cb5ac" id="76cdef43-ffbe-440d-8205-d676918cb5ac-link">26</a></sup>. In light of this abundance, mathematicians are rethinking what it means to do mathematics and Tao proposes the Math 2.0 framework, which emphasizes mathematical understanding over problem solving. Indeed, we are already seeing mathematicians renegotiate sociomathematical norms in light of AI-generated mathematics. Axel Boldt<sup data-fn="f52213ff-e769-499d-9523-4a859527d998" class="fn"><a href="#f52213ff-e769-499d-9523-4a859527d998" id="f52213ff-e769-499d-9523-4a859527d998-link">27</a></sup> builds on the Leiden Declaration and proposes three <em>new norms</em> he believes authors who extensively use LLMs to generate mathematical work must adhere to.</p>
-
-
-
-<h2 class="wp-block-heading">The Epistemic Role of Lean</h2>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“If your code compiles, the mathematics is correct.”</p>
-<cite>— Kevin Buzzard<sup data-fn="c30231c7-4c8c-464a-89d0-b3509d467352" class="fn"><a href="#c30231c7-4c8c-464a-89d0-b3509d467352" id="c30231c7-4c8c-464a-89d0-b3509d467352-link">28</a></sup></cite></blockquote>
-
-
-
-<p class="wp-block-paragraph">When OpenAI announced their solution to the Navier-Stokes problem, many mathematicians did not understand the informal writeup, but the accompanying Lean proof left &#8220;little doubt now that the solution is correct&#8221;<sup data-fn="774c1bc2-e85d-4be9-a72c-22a04c94e47e" class="fn"><a href="#774c1bc2-e85d-4be9-a72c-22a04c94e47e" id="774c1bc2-e85d-4be9-a72c-22a04c94e47e-link">29</a></sup>. Lean&#8217;s correctness guarantee provides so much conviction that &#8220;Lean-pilled&#8221; readers of LLM-generated math papers are not deterred by incomprehensible writeups, as long as a Lean proof is present<sup data-fn="6f9c47fa-18d0-4baa-ab75-de4dffa3fb46" class="fn"><a href="#6f9c47fa-18d0-4baa-ab75-de4dffa3fb46" id="6f9c47fa-18d0-4baa-ab75-de4dffa3fb46-link">30</a></sup>. As formal verification of math proofs becomes cheaper due to LLMs&#8217; increasing autoformalization and proving capabilities, the long-standing vision of formalizing all of mathematics becomes more feasible. But mathematical writeups that humans do not understand, accompanied by massive formalizations spanning 13M<sup data-fn="ce62bb25-1591-41d4-9f30-1f3aedc85133" class="fn"><a href="#ce62bb25-1591-41d4-9f30-1f3aedc85133" id="ce62bb25-1591-41d4-9f30-1f3aedc85133-link">31</a></sup> or even 43M lines of code<sup data-fn="1e4af930-d4a5-4f3d-9394-598f28a779fc" class="fn"><a href="#1e4af930-d4a5-4f3d-9394-598f28a779fc" id="1e4af930-d4a5-4f3d-9394-598f28a779fc-link">32</a></sup> that humans cannot read, provide little signal outside of theorem correctness.</p>
-
-
-
-<p class="wp-block-paragraph">Taking the existence of a Lean proof as evidence that a theorem is true is akin to a student accepting that a theorem is true simply because their professor wrote it on the blackboard. Math education researchers Guershon Harel and Larry Sowder<sup data-fn="6937bd0c-8ee4-4c24-bbae-c40a956658c3" class="fn"><a href="#6937bd0c-8ee4-4c24-bbae-c40a956658c3" id="6937bd0c-8ee4-4c24-bbae-c40a956658c3-link">33</a></sup> would say the student is using an &#8220;authoritarian proof scheme&#8221;: a type of <em>external proof scheme</em> in which the student accepts something as mathematically correct because an external authority figure declared it as such. If mathematics were merely <em>prescribed</em> in this way, students would have little opportunity to develop personal mathematical meanings for themselves<sup data-fn="9285a289-ddb0-4fbe-8a5c-19747a0c7c04" class="fn"><a href="#9285a289-ddb0-4fbe-8a5c-19747a0c7c04" id="9285a289-ddb0-4fbe-8a5c-19747a0c7c04-link">34</a></sup>. Math educators strive to foster curious and intellectually independent students who can question mathematical claims, develop their own arguments, and contribute to mathematical knowledge. In both scenarios, a Lean proof telling us Navier-Stokes is correct and a professor telling her student a theorem is correct, it is inarguably valuable to know that a theorem statement is true, but we should aspire to go beyond authoritative guarantees. <strong>What role do these formalizations have outside of solely establishing correctness?</strong></p>
-
-
-
-<p class="wp-block-paragraph">For the past few months, I have been questioning how the epistemic role of a Lean proof will evolve in mathematics practice. So far, that role seems mostly confined to verification of theorems and catching mistakes in published math papers<sup data-fn="2149c58e-30b0-4d5f-acd2-246262c1fd6a" class="fn"><a href="#2149c58e-30b0-4d5f-acd2-246262c1fd6a" id="2149c58e-30b0-4d5f-acd2-246262c1fd6a-link">35</a></sup>. However, mathematicians have pointed out that if the theorem was already accepted by the math community, then &#8220;the value of a formalization comes from our ability to use and interact with the data&#8221;<sup data-fn="92a7ffa9-0eb3-4d5c-b5ef-ae799063bccc" class="fn"><a href="#92a7ffa9-0eb3-4d5c-b5ef-ae799063bccc" id="92a7ffa9-0eb3-4d5c-b5ef-ae799063bccc-link">36</a></sup>. In 2021, Peter Scholze described how the formalization process of the Liquid Tensor Experiment, particularly interacting with the small team of Lean experts working on the formalization, helped him clarify parts of his own proof he was not sure of<sup data-fn="7350f7b0-257d-4522-a961-c4b909353aab" class="fn"><a href="#7350f7b0-257d-4522-a961-c4b909353aab" id="7350f7b0-257d-4522-a961-c4b909353aab-link">37</a></sup>. Lean proofs can provide so much more to math practice than just verification or error-catching—I believe they can help with understanding and clarifying steps in proofs. To this end, Harel and Sowder&#8217;s<sup data-fn="498025f2-b568-489c-93ac-9eada21f5171" class="fn"><a href="#498025f2-b568-489c-93ac-9eada21f5171" id="498025f2-b568-489c-93ac-9eada21f5171-link">38</a></sup> taxonomy of proof schemes is a useful map delineating the different ways in which people develop conviction in a proof.</p>
-
-
-
-<h3 class="wp-block-heading">Harel &amp; Sowder&#8217;s Proof Schemes</h3>
-
-
-
-<p class="wp-block-paragraph">Guershon Harel and Larry Sowder are two prominent proof educators who introduced the highly influential notion of proof schemes to help classify how students gain conviction in correct (and incorrect) proofs<sup data-fn="739e9faf-7c7d-4c4f-aa51-e2769e452543" class="fn"><a href="#739e9faf-7c7d-4c4f-aa51-e2769e452543" id="739e9faf-7c7d-4c4f-aa51-e2769e452543-link">39</a></sup>. They say,</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“A person&#8217;s proof scheme consists of what constitutes ascertaining and persuading for that person.”</p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">Harel and Sowder<sup data-fn="c28464ab-4776-4ab8-8566-7581bbd8f478" class="fn"><a href="#c28464ab-4776-4ab8-8566-7581bbd8f478" id="c28464ab-4776-4ab8-8566-7581bbd8f478-link">40</a></sup> define <em>ascertaining</em> as convincing oneself of a proof and <em>persuading</em> as convincing others of a proof, and consider these the two subprocesses of proving. Through observing 128 teaching experiments with mostly undergraduate students, Harel and Sowder develop 16 empirically grounded subcategories of proof schemes.</p>
-
-
-
-<p class="wp-block-paragraph">They propose three categories of proof schemes: external conviction, empirical, and analytical. While these categories are not hierarchical, instructors value them differently. They do not want students to rely solely on external conviction proof schemes; they see empirical proof schemes as developmentally helpful but not always sufficient; and they aim to help students develop analytical proof schemes to support their mathematical development. These schemes are also not mutually exclusive and a student will likely engage with a proof using many schemes simultaneously.</p>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" decoding="async" width="1024" height="411" data-attachment-id="4543" data-permalink="https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/image1/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?fit=1296%2C520&amp;ssl=1" data-orig-size="1296,520" data-comments-opened="1" data-image-title="image(1)" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?fit=1024%2C411&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?resize=1024%2C411&#038;ssl=1" alt="" class="wp-image-4543" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?resize=1024%2C411&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?resize=300%2C120&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?resize=768%2C308&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image1.png?w=1296&amp;ssl=1 1296w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 3. </strong>External conviction proof schemes (Harel &amp; Sowder, 1998).</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">When students maintain an <strong>external proof scheme</strong> (Figure 3) to gain conviction in a proof, they believe a proof is true because: 1) the appearance of the argument is ritualistic (e.g., a math proof usually will have symbols in it, so a proof with no symbols is not a real proof), 2) an authority claimed it was true (e.g., a theorem appears in a textbook), or 3) the symbolic form of the argument (e.g., manipulating symbols without understanding the problem). Accepting a theorem as true because a compiling Lean proof exists could use an authoritarian proof scheme. Harel and Sowder<sup data-fn="fbc9b9ca-4a23-4b58-b09c-9365725224a4" class="fn"><a href="#fbc9b9ca-4a23-4b58-b09c-9365725224a4" id="fbc9b9ca-4a23-4b58-b09c-9365725224a4-link">41</a></sup> note that sometimes, an <em>authoritarian proof scheme</em> is necessary when a student is introduced to completely new content. However, generally when students use external proof schemes, they &#8220;are unlikely to gain confidence in their ability to create mathematics&#8221;<sup data-fn="56bb9d1d-6cd2-4fb1-9baf-2da42d9f026e" class="fn"><a href="#56bb9d1d-6cd2-4fb1-9baf-2da42d9f026e" id="56bb9d1d-6cd2-4fb1-9baf-2da42d9f026e-link">42</a></sup>.</p>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="411" data-attachment-id="4544" data-permalink="https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/image3/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?fit=1296%2C520&amp;ssl=1" data-orig-size="1296,520" data-comments-opened="1" data-image-title="image(3)" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?fit=1024%2C411&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?resize=1024%2C411&#038;ssl=1" alt="" class="wp-image-4544" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?resize=1024%2C411&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?resize=300%2C120&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?resize=768%2C308&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image3.png?w=1296&amp;ssl=1 1296w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 4. </strong>Empirical proof schemes (Harel &amp; Sowder, 1998).</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph"><strong>Empirical proof schemes</strong> (Figure 4) emerge when students are convinced by a proof through “appeals to physical facts or sensory experiences”<sup data-fn="7f741248-0453-4088-b64f-53602c77e0d2" class="fn"><a href="#7f741248-0453-4088-b64f-53602c77e0d2" id="7f741248-0453-4088-b64f-53602c77e0d2-link">43</a></sup>. Students possess an <em>inductive proof scheme</em> when they use one or more specific examples to convince themselves of a theorem. When using a <em>perceptual proof scheme</em>, a student will perceive the objects, but not the mathematical relationships between them. For example, a student may believe a triangle has two equal sides because it looks like that in the figure, rather than deductively establishing that the triangle is isosceles from its angle measurements.</p>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="420" data-attachment-id="4545" data-permalink="https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/image2/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?fit=1288%2C528&amp;ssl=1" data-orig-size="1288,528" data-comments-opened="1" data-image-title="image(2)" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?fit=1024%2C420&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?resize=1024%2C420&#038;ssl=1" alt="" class="wp-image-4545" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?resize=1024%2C420&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?resize=300%2C123&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?resize=768%2C315&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/image2.png?w=1288&amp;ssl=1 1288w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 5. </strong>Analytical proof schemes (Harel &amp; Sowder, 1998).</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph"><strong>Analytical proof schemes</strong> (Figure 5) encompass the spirit of mathematical proof, applying logical deductions to reach a conclusion. Harel and Sowder<sup data-fn="4e633b0d-d45b-45a7-8a18-93e86e3174bb" class="fn"><a href="#4e633b0d-d45b-45a7-8a18-93e86e3174bb" id="4e633b0d-d45b-45a7-8a18-93e86e3174bb-link">44</a></sup> identify two high-level subcategories: <em>transformational</em> and <em>axiomatic</em> proof schemes. When students perform goal-oriented transformations to objects in a proof and anticipate their consequences, they are engaging in the proof via a <em>transformational proof scheme</em>. For example, a student reasoning about the rank of a matrix may transform it into reduced row-echelon form, recognizing that this transformation preserves rank and this form may be more conducive to accomplishing the proof&#8217;s goal. On the other hand, an <em>axiomatic proof scheme</em> involves understanding that mathematical statements are derived from a set of basic axioms and undefined terms.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>I believe Lean proofs can be engaged with in a way that provides conviction of a theorem&#8217;s correctness not only through the external authoritarian proof scheme, but through the analytical proof schemes.</strong> This would shift a Lean proof&#8217;s role beyond verification to helping mathematicians (and students) develop personal meanings and further their understanding of the proof. Scholze&#8217;s account is an exemplar of how Lean can assist someone in better understanding their own mathematical argument<sup data-fn="4b69ed51-0b76-4671-b7cf-701b58ab1de4" class="fn"><a href="#4b69ed51-0b76-4671-b7cf-701b58ab1de4" id="4b69ed51-0b76-4671-b7cf-701b58ab1de4-link">45</a></sup>.</p>
-
-
-
-<p class="wp-block-paragraph">I observed this when talking to Nick, another student who participated in a LeanTutor interview. For Nick, LeanTutor&#8217;s repeated assessments that a step he doubted in his proof was indeed correct were insufficient for him to gain conviction in the step. I highlight Nick&#8217;s experience below because I found him to be particularly earnest in his efforts to ascertain the proof step for himself, when he could have just accepted the Lean verification signal authoritatively.</p>
-
-
-
-<p class="wp-block-paragraph">I report the first half of Nick&#8217;s interview below.</p>
-
-
-
-<p class="wp-block-paragraph"><strong>Transcript Summary</strong>: As he writes his initial proof on the whiteboard, he expresses doubts about the validity of bounding all the <math data-latex="x_i^2"><semantics><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">x_i^2</annotation></semantics></math> terms by the max <math data-latex="x_1^2"><semantics><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">x_1^2</annotation></semantics></math> term and whether the <math data-latex="1/n"><semantics><mrow><mn>1</mn><mo>/</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math> factor belongs inside or outside of the square root. This step is boxed in green in his proof (Figure 6). He concretizes his doubt by telling the interviewers his confidence that his proof is correct is “probably a three or four&#8221; out of five because he thinks he &#8220;lost a factor of square root of somewhere.&#8221; After the first submission, LeanTutor flags an error in the proof that is different from the step he is unsure of. Nick fixes the proof and continues to think through the unsure step: “So I think that&#8217;s why I&#8217;m correct here because the maximum is just some kind of inequality and then you&#8217;re doing the same thing but with the positive side”. LeanTutor assesses his step as completely correct after the second verification attempt. Once Nick submits the proof for credit, the interviewers direct him to look at the step in doubt in the Lean code. As Nick has never interacted with Lean before, the interviewers spend a few minutes explaining what theorem statements and tactics are and how to interact with the Lean Infoview. Nick reads the in-line comments in the Lean code and as he does, his changing tone of voice demonstrates his growing conviction that he is indeed correct.</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">“So I was right that you need the absolute values because otherwise you&#8217;re working in the whole <math data-latex="x^2"><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> domain which is the parabolic but parab- parabolas by themselves aren&#8217;t monotonic.”</p>
-</blockquote>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1500" height="2000" data-attachment-id="4354" data-permalink="https://proofsandprompts.com/patel-fig6-whiteboard-proof/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?fit=1500%2C2000&amp;ssl=1" data-orig-size="1500,2000" data-comments-opened="1" data-image-title="Patel Figure 6 Student proof sketch on a whiteboard" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?fit=768%2C1024&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?resize=1500%2C2000&#038;ssl=1" alt="Photo of a whiteboard with a handwritten proof that one over n times the 2-norm of x is at most the infinity norm of x, working through the sum of the squared coordinates and the maximum of x_i squared. The final step, bounding one over n times the square root of x_1 squared plus up to x_n squared by a square root involving n times the maximum of x_i squared, is boxed in green." class="wp-image-4354" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?w=1500&amp;ssl=1 1500w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?resize=225%2C300&amp;ssl=1 225w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?resize=768%2C1024&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig6-whiteboard-proof.jpg?resize=1152%2C1536&amp;ssl=1 1152w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 6. </strong>Nick&#8217;s initial proof sketch on the whiteboard. The step he was unsure of is boxed in green.</figcaption></figure>
-
-
-
-<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" loading="lazy" decoding="async" width="2238" height="1114" data-attachment-id="4355" data-permalink="https://proofsandprompts.com/patel-fig7-lean-code/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?fit=2238%2C1114&amp;ssl=1" data-orig-size="2238,1114" data-comments-opened="1" data-image-title="Patel Figure 7 Lean code for the doubted proof step" data-image-description="" data-image-caption="" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?fit=1024%2C510&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?resize=2238%2C1114&#038;ssl=1" alt="Screenshot of the Lean 4 web editor showing the lemma step_3_claim_3, with in-line comments that relate (x i)^2 to |x i|^2 and use the axiom that (max |x_i|)^2 equals max |x_i|^2, and the tactic state panel on the right." class="wp-image-4355" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?w=2238&amp;ssl=1 2238w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?resize=300%2C149&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?resize=1024%2C510&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?resize=768%2C382&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?resize=1536%2C765&amp;ssl=1 1536w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/patel-fig7-lean-code.png?resize=2048%2C1019&amp;ssl=1 2048w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption"><strong>Figure 7. </strong>The Lean code for the step Nick was unsure of, which the interviewers directed him to read. The in-line comments relate <math data-latex="x_i^2"><semantics><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">x_i^2</annotation></semantics></math> to <math data-latex="|x_i|^2"><semantics><msup><mrow><mo stretchy="false">|</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">|</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">|x_i|^2</annotation></semantics></math>.</figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">Interestingly, viewing the Lean code appeared to support Nick&#8217;s confidence in the proof step, but the justification he settled on is one he had been developing through the interview about monotonic functions—not one the Lean code provided. There are two noteworthy things about the role the Lean code plays for Nick. Firstly, despite the step in doubt never being marked incorrect by LeanTutor, Nick repeatedly questions its accuracy. We cannot conclude for sure whether this is because Nick did not have trust in the LeanTutor system to be accurate or whether using an authoritarian proof scheme (of a Lean correctness signal) was insufficient for him. However, his repeated ponderings about the correctness of his move throughout the interview make me believe it is the latter. Secondly, the Lean code seemed to convince Nick that his step was correct, but he did not adopt Lean&#8217;s justification as to why. From the transcripts, Nick appears to have had some mental image of a parabola with only non-negative values that was a monotonic function, and he used the Lean code as a stepping-stone to reinforce this personal argument. The use of the Lean code supplemented his path to ascertaining, but did not replace him developing a personal meaning for himself.</p>
-
-
-
-<p class="wp-block-paragraph">Nick&#8217;s interactions with LeanTutor and Scholze&#8217;s<sup data-fn="855b058c-5794-4099-adfe-047ab83546af" class="fn"><a href="#855b058c-5794-4099-adfe-047ab83546af" id="855b058c-5794-4099-adfe-047ab83546af-link">46</a></sup> involvement in the formalization of his proof showcase how intentional engagement with Lean code, even if you are not the one who wrote the Lean code, can still help in gaining personal conviction about your own mathematical arguments. Their experiences display that a Lean proof is not something that can only be interacted with through an authoritarian proof scheme, but perhaps also through <em>transformational</em> and <em>axiomatic</em> schemes. Engaging with proofs using these schemes contributes positively to personal mathematical development and helps the student, or even the Fields Medal winner, become an even better mathematician. In both Nick&#8217;s and Scholze&#8217;s cases, their interaction with the Lean code was scaffolded by talking to folks who understood the code. My co-interviewer, Nora Guo, and I mediated Nick&#8217;s interaction with the Lean code, and Johan Commelin (the primary Lean formalizer, alongside a larger team) mediated Scholze&#8217;s, helping them resolve their confusions or develop their arguments. Unfortunately, not all Lean code can come with a human translator, so <strong>can we operationalize this scaffolding in Lean code to help users use the Lean code to ascertain their own arguments</strong>? I believe the time is now to build interfaces that do this (though Peter Scholze also said this in 2021!) and this was one of our primary aims when building LeanTutor. Such interfaces could support people in navigating the Lean code of their own mathematical arguments, even when they haven&#8217;t generated the code themselves, especially considering how easy it has become to autoformalize arguments with LLMs. Who knows what mathematical insights people might uncover by interacting with formalizations of their own arguments!</p>
-
-
-
-<h3 class="wp-block-heading">Summary</h3>
-
-
-
-<p class="wp-block-paragraph">Proof education researchers have spent decades developing frameworks and definitions explaining how students construct, understand, and verify proofs. These same frameworks and definitions can also help make sense of the mathematical community&#8217;s reactions to AI-generated proofs. Criticisms of OpenAI&#8217;s proofs reveal that correctness alone is not enough: for more mathematicians to embrace AI-generated proofs, these proofs must adhere to the community&#8217;s sociomathematical norms, norms that humans like Vincent actively negotiate rather than passively accept. And while Lean is currently primarily used as a <em>sledgehammer</em> to demonstrate correctness, Nick&#8217;s and Scholze&#8217;s experiences show that engaging with Lean code can go past that and help someone gain conviction in, and understanding of, their own mathematical arguments.</p>
-
-
-
-<p class="wp-block-paragraph">I would like to thank my advisors Gireeja Ranade and Dor Abrahamson for our many conversations that helped me develop this post. Much of the inspiration for this post was shaped by preparing for my Qualifying Exam and attending the Renaissance Philanthropy AI for Math convening, for which I would like to thank my other committee members, Michelle Wilkerson and Zachary Pardos, and Ralph Abboud and the RenPhil team, respectively. Thank you also to Swapneel Chalageri and Nora Guo for sharing their perspectives, which helped me refine my own. Finally, I would also like to thank the research groups I am fortunate to be a part of: the LeanTutor team and the Embodied Design Research Lab.</p>
-
-
-
-<p class="wp-block-paragraph"><em>I&#8217;d love to hear any thoughts or comments on this post! Please email me at </em>manooshreepatel@berkeley.edu<em>.</em></p>
-
-
-
-<h2 class="wp-block-heading">Notes</h2>
-
-
-<ol class="wp-block-footnotes"><li id="136caa14-6cb5-4aca-bd93-db62f09b8711">De Toffoli &amp; Duede (2026), <a href="https://terrytao.wordpress.com/2026/09/12/after-math/"><em>After math</em></a>; de Villiers (1990), <a href="https://dynamicmathematicslearning.com/proofa.pdf">The role and function of proof in mathematics</a>. <a href="#136caa14-6cb5-4aca-bd93-db62f09b8711-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="b0e392c4-c787-4594-8493-abb224940441">Koberda &amp; Kontorovich (2026), <a href="https://doi.org/10.48550/arXiv.2610.14362"><em>The dialectical theorem: The future of universities, mathematics departments, and training of human mathematicians</em></a>; Mejia-Ramos et al. (2012), <a href="https://doi.org/10.1007/s10649-011-9349-7">An assessment model for proof comprehension in undergraduate mathematics</a>. <a href="#b0e392c4-c787-4594-8493-abb224940441-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="d0d09d3a-231d-450d-8be5-d9782d8d31e4">Anthropic (2026), <a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem"><em>Formalizing Fermat&#8217;s Last Theorem</em></a>. <a href="#d0d09d3a-231d-450d-8be5-d9782d8d31e4-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="b44ac09f-462c-4e46-bc80-e330c2933b5e">OpenAI (2026a), <a href="https://openai.com/index/navier-stokes-solution/"><em>On the Navier–Stokes Millennium Prize Problem</em></a>; see also Buckmaster (2026), <a href="https://cims.nyu.edu/~tristanb/statement.pdf">[Statement]</a>. <a href="#b44ac09f-462c-4e46-bc80-e330c2933b5e-link" aria-label="Jump to footnote reference 4"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="84ef4b50-4570-490f-880a-5557c4ae6212">Axiom (2026), <a href="https://axiommath.ai/research/the-enormous-theorem-formalized/"><em>Formalizing the Enormous Theorem</em></a>. <a href="#84ef4b50-4570-490f-880a-5557c4ae6212-link" aria-label="Jump to footnote reference 5"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="6b1b07ee-5cae-4df4-9056-49e91054b543">Alpöge (2026), <a href="https://alpo.ge/remark.pdf">[Announcement of a proof of the Riemann Hypothesis and the Generalized Riemann Hypothesis]</a>. <a href="#6b1b07ee-5cae-4df4-9056-49e91054b543-link" aria-label="Jump to footnote reference 6"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="47f9dd46-c51b-4a49-bc27-c25778ac6033">OpenAI (2026b), <a href="https://openai.com/index/sharing-ai-progress-in-mathematics/"><em>Sharing AI progress in mathematics</em></a>. <a href="#47f9dd46-c51b-4a49-bc27-c25778ac6033-link" aria-label="Jump to footnote reference 7"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="abee7bfa-34b6-46d2-b652-12f9a80fc1dc">Avigad et al. (2026), <a href="https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/"><em>How to formalize all of mathematics</em></a>. <a href="#abee7bfa-34b6-46d2-b652-12f9a80fc1dc-link" aria-label="Jump to footnote reference 8"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="109a4489-714a-40b9-ac60-a4b38a3134f3">Proofs and Prompts (2026), <a href="https://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/"><em>100+ reactions to 100+ solutions</em></a>. <a href="#109a4489-714a-40b9-ac60-a4b38a3134f3-link" aria-label="Jump to footnote reference 9"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="a3a2f2f0-49b2-423a-b1f7-e3e2f6b18313">Proofs and Prompts (2026), <a href="https://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/"><em>100+ reactions to 100+ solutions</em></a>. <a href="#a3a2f2f0-49b2-423a-b1f7-e3e2f6b18313-link" aria-label="Jump to footnote reference 10"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="772cc5d4-ac61-4f53-9792-d9be6b4d7e4b">Iannone (2025), <a href="https://www.youtube.com/watch?v=lTka1O209W4"><em>Lean for teaching university mathematics: Current work and future research</em></a>. <a href="#772cc5d4-ac61-4f53-9792-d9be6b4d7e4b-link" aria-label="Jump to footnote reference 11"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="ee394539-f374-4ef5-b6c8-348a7e60aefc">Duong (2026), <a href="https://www.simonsfoundation.org/news/from-trust-to-verification-leans-impact-on-mathematics/"><em>From trust to verification: Lean&#8217;s impact on mathematics</em></a>. <a href="#ee394539-f374-4ef5-b6c8-348a7e60aefc-link" aria-label="Jump to footnote reference 12"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="acb98a92-3c10-49de-8971-402a589fa54f">Patel et al. (2026), <a href="https://arxiv.org/pdf/2506.08321">LeanTutor: Towards a verified AI mathematical proof tutor</a>. <a href="#acb98a92-3c10-49de-8971-402a589fa54f-link" aria-label="Jump to footnote reference 13"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="fedd120d-2e55-4e65-b4ff-184a33ed8472">Yackel &amp; Cobb (1996), <a href="https://doi.org/10.5951/jresematheduc.27.4.0458">Sociomathematical norms, argumentation, and autonomy in mathematics</a>. <a href="#fedd120d-2e55-4e65-b4ff-184a33ed8472-link" aria-label="Jump to footnote reference 14"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="b912e717-bfd4-4cd9-9b10-7b2f28c4cc31">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#b912e717-bfd4-4cd9-9b10-7b2f28c4cc31-link" aria-label="Jump to footnote reference 15"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="ef347e47-07bd-4130-b2da-8fe24652f543">Dawkins &amp; Weber (2017), <a href="https://doi.org/10.1007/s10649-016-9740-5">Values and norms of proof for mathematicians and students</a>. <a href="#ef347e47-07bd-4130-b2da-8fe24652f543-link" aria-label="Jump to footnote reference 16"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="cc8e6ec8-e998-4436-ae32-4b4403723c9d">Yackel &amp; Cobb (1996), <a href="https://doi.org/10.5951/jresematheduc.27.4.0458">Sociomathematical norms, argumentation, and autonomy in mathematics</a>. <a href="#cc8e6ec8-e998-4436-ae32-4b4403723c9d-link" aria-label="Jump to footnote reference 17"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="1329ce03-d03d-4cec-8df9-7ca11733e805">Yackel &amp; Cobb (1996), <a href="https://doi.org/10.5951/jresematheduc.27.4.0458">Sociomathematical norms, argumentation, and autonomy in mathematics</a>. <a href="#1329ce03-d03d-4cec-8df9-7ca11733e805-link" aria-label="Jump to footnote reference 18"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="9cf0349e-6695-4040-ab87-966d0ae604bb">Carl (2024), <a href="https://doi.org/10.5642/jhummath.GVWG5301">Sociomathematical norms and automated proof checking in mathematical education: Reflections and experiences</a>; Dawkins &amp; Weber (2017), <a href="https://doi.org/10.1007/s10649-016-9740-5">Values and norms of proof for mathematicians and students</a>; Fukawa-Connelly (2012), <a href="https://doi.org/10.1016/j.jmathb.2012.04.002">Classroom sociomathematical norms for proof presentation in undergraduate in abstract algebra</a>; Güven &amp; Dede (2017), <a href="https://doi.org/10.12738/estp.2017.1.0383">Examining social and sociomathematical norms in different classroom microcultures: Mathematics teacher education perspective</a>; Stylianides (2007), <a href="https://pubs.nctm.org/view/journals/jrme/38/3/article-p289.xml">Proof and proving in school mathematics</a>. <a href="#9cf0349e-6695-4040-ab87-966d0ae604bb-link" aria-label="Jump to footnote reference 19"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="264637f1-3412-46ff-b778-32f1e0d57901">Stylianides (2007), <a href="https://pubs.nctm.org/view/journals/jrme/38/3/article-p289.xml">Proof and proving in school mathematics</a>. <a href="#264637f1-3412-46ff-b778-32f1e0d57901-link" aria-label="Jump to footnote reference 20"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="38e2593b-1759-4b8f-8e11-840e523d0363">Thurston (1994), <a href="https://doi.org/10.1090/S0273-0979-1994-00502-6">On proof and progress in mathematics</a>. <a href="#38e2593b-1759-4b8f-8e11-840e523d0363-link" aria-label="Jump to footnote reference 21"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="ec237c9a-fdbd-4985-b698-9a00191b1fb8">Carl (2024), <a href="https://doi.org/10.5642/jhummath.GVWG5301">Sociomathematical norms and automated proof checking in mathematical education: Reflections and experiences</a>. <a href="#ec237c9a-fdbd-4985-b698-9a00191b1fb8-link" aria-label="Jump to footnote reference 22"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="4cdc15f8-e4d3-419d-9bdd-3c1ec03787cd">Tao (2026b), <a href="https://doi.org/10.48550/arXiv.2608.16753"><em>Mathematics in the age of AI</em></a>. <a href="#4cdc15f8-e4d3-419d-9bdd-3c1ec03787cd-link" aria-label="Jump to footnote reference 23"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="a0a22e16-0ed3-4fe4-858a-3f835e63f388">Guo et al. (2026), <a href="https://doi.org/10.48550/arXiv.2610.00760"><em>LeanSide: A formally verified co-reasoning system for natural-language proofs</em></a>. <a href="#a0a22e16-0ed3-4fe4-858a-3f835e63f388-link" aria-label="Jump to footnote reference 24"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="63540608-5032-402e-9a12-118cb1c34532">Favaro &amp; Clark (2026), <a href="https://www.anthropic.com/institute/recursive-self-improvement"><em>When AI builds itself</em></a>. <a href="#63540608-5032-402e-9a12-118cb1c34532-link" aria-label="Jump to footnote reference 25"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="76cdef43-ffbe-440d-8205-d676918cb5ac">Tao (2026a), <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf"><em>Math 2.0</em></a>. <a href="#76cdef43-ffbe-440d-8205-d676918cb5ac-link" aria-label="Jump to footnote reference 26"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="f52213ff-e769-499d-9523-4a859527d998">Boldt (2026), <a href="https://doi.org/10.48550/arXiv.2608.29401"><em>Explanations, prompts, and formalizations: Arguments for new norms in LLM-enabled mathematical research</em></a>. <a href="#f52213ff-e769-499d-9523-4a859527d998-link" aria-label="Jump to footnote reference 27"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="c30231c7-4c8c-464a-89d0-b3509d467352">Buzzard (2026), <a href="https://xenaproject.wordpress.com/2026/02/09/accelerating-mathematics/"><em>Accelerating mathematics</em></a>. <a href="#c30231c7-4c8c-464a-89d0-b3509d467352-link" aria-label="Jump to footnote reference 28"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="774c1bc2-e85d-4be9-a72c-22a04c94e47e">Avigad et al. (2026), <a href="https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/"><em>How to formalize all of mathematics</em></a>. <a href="#774c1bc2-e85d-4be9-a72c-22a04c94e47e-link" aria-label="Jump to footnote reference 29"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="6f9c47fa-18d0-4baa-ab75-de4dffa3fb46">Howlett (2026), <a href="https://www.scientificamerican.com/article/mathematicians-marvel-and-grumble-at-openais-trove-of-new-results/"><em>Mathematicians marvel, and grumble, at OpenAI’s trove of new results</em></a>. <a href="#6f9c47fa-18d0-4baa-ab75-de4dffa3fb46-link" aria-label="Jump to footnote reference 30"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="ce62bb25-1591-41d4-9f30-1f3aedc85133">Anthropic (2026), <a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem"><em>Formalizing Fermat&#8217;s Last Theorem</em></a>. <a href="#ce62bb25-1591-41d4-9f30-1f3aedc85133-link" aria-label="Jump to footnote reference 31"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="1e4af930-d4a5-4f3d-9394-598f28a779fc">Axiom (2026), <a href="https://axiommath.ai/research/the-enormous-theorem-formalized/"><em>Formalizing the Enormous Theorem</em></a>. <a href="#1e4af930-d4a5-4f3d-9394-598f28a779fc-link" aria-label="Jump to footnote reference 32"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="6937bd0c-8ee4-4c24-bbae-c40a956658c3">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#6937bd0c-8ee4-4c24-bbae-c40a956658c3-link" aria-label="Jump to footnote reference 33"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="9285a289-ddb0-4fbe-8a5c-19747a0c7c04">Thompson (2013), <a href="https://doi.org/10.1007/978-1-4614-6977-3_4">In the absence of meaning…</a> <a href="#9285a289-ddb0-4fbe-8a5c-19747a0c7c04-link" aria-label="Jump to footnote reference 34"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="2149c58e-30b0-4d5f-acd2-246262c1fd6a">Ilin (2026), <a href="https://x.com/IlinVasily29521/status/2117337286421725688"><em>As part of CFSG formalization we found 96 errors in 47 published papers. These papers were peer reviewed and published</em></a>. <a href="#2149c58e-30b0-4d5f-acd2-246262c1fd6a-link" aria-label="Jump to footnote reference 35"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="92a7ffa9-0eb3-4d5c-b5ef-ae799063bccc">Avigad et al. (2026), <a href="https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/"><em>How to formalize all of mathematics</em></a>. <a href="#92a7ffa9-0eb3-4d5c-b5ef-ae799063bccc-link" aria-label="Jump to footnote reference 36"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="7350f7b0-257d-4522-a961-c4b909353aab">Scholze (2021), <a href="https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/"><em>Half a year of the Liquid Tensor Experiment: Amazing developments</em></a>. <a href="#7350f7b0-257d-4522-a961-c4b909353aab-link" aria-label="Jump to footnote reference 37"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="498025f2-b568-489c-93ac-9eada21f5171">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#498025f2-b568-489c-93ac-9eada21f5171-link" aria-label="Jump to footnote reference 38"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="739e9faf-7c7d-4c4f-aa51-e2769e452543">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#739e9faf-7c7d-4c4f-aa51-e2769e452543-link" aria-label="Jump to footnote reference 39"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="c28464ab-4776-4ab8-8566-7581bbd8f478">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#c28464ab-4776-4ab8-8566-7581bbd8f478-link" aria-label="Jump to footnote reference 40"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="fbc9b9ca-4a23-4b58-b09c-9365725224a4">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#fbc9b9ca-4a23-4b58-b09c-9365725224a4-link" aria-label="Jump to footnote reference 41"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="56bb9d1d-6cd2-4fb1-9baf-2da42d9f026e">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#56bb9d1d-6cd2-4fb1-9baf-2da42d9f026e-link" aria-label="Jump to footnote reference 42"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="7f741248-0453-4088-b64f-53602c77e0d2">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#7f741248-0453-4088-b64f-53602c77e0d2-link" aria-label="Jump to footnote reference 43"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="4e633b0d-d45b-45a7-8a18-93e86e3174bb">Harel &amp; Sowder (1998), <a href="https://doi.org/10.1090/cbmath/007/07">Students&#8217; proof schemes: Results from exploratory studies</a>. <a href="#4e633b0d-d45b-45a7-8a18-93e86e3174bb-link" aria-label="Jump to footnote reference 44"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="4b69ed51-0b76-4671-b7cf-701b58ab1de4">Scholze (2021), <a href="https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/"><em>Half a year of the Liquid Tensor Experiment: Amazing developments</em></a>. <a href="#4b69ed51-0b76-4671-b7cf-701b58ab1de4-link" aria-label="Jump to footnote reference 45"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="855b058c-5794-4099-adfe-047ab83546af">Scholze (2021), <a href="https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/"><em>Half a year of the Liquid Tensor Experiment: Amazing developments</em></a>. <a href="#855b058c-5794-4099-adfe-047ab83546af-link" aria-label="Jump to footnote reference 46"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
-
-
-<h2 class="wp-block-heading">References</h2>
-
-
-
-<p class="wp-block-paragraph">Alpöge, L. (2026, November 20). [Announcement of a proof of the Riemann Hypothesis and the Generalized Riemann Hypothesis]. <a href="https://alpo.ge/remark.pdf">https://alpo.ge/remark.pdf</a></p>
-
-
-
-<p class="wp-block-paragraph">Anthropic. (2026, September 4). <em>Formalizing Fermat&#8217;s Last Theorem</em>. <a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem">https://www.anthropic.com/research/formalizing-fermats-last-theorem</a></p>
-
-
-
-<p class="wp-block-paragraph">Avigad, J., Buzzard, K., Commelin, J., Degenne, R., Morrison, K., Nash, O., &amp; Topaz, A. (2026, October 16). <em>How to formalize all of mathematics</em>. Xena. <a href="https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/">https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/</a></p>
-
-
-
-<p class="wp-block-paragraph">Axiom. (2026, October 26). <em>Formalizing the Enormous Theorem</em>. <a href="https://axiommath.ai/research/the-enormous-theorem-formalized/">https://axiommath.ai/research/the-enormous-theorem-formalized/</a></p>
-
-
-
-<p class="wp-block-paragraph">Boldt, A. (2026). <em>Explanations, prompts, and formalizations: Arguments for new norms in LLM-enabled mathematical research</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2608.29401">https://doi.org/10.48550/arXiv.2608.29401</a></p>
-
-
-
-<p class="wp-block-paragraph">Buckmaster, T. (2026, September 8). [Statement]. <a href="https://cims.nyu.edu/~tristanb/statement.pdf">https://cims.nyu.edu/~tristanb/statement.pdf</a></p>
-
-
-
-<p class="wp-block-paragraph">Buzzard, K. (2026, February 9). <em>Accelerating mathematics</em>. Xena. <a href="https://xenaproject.wordpress.com/2026/02/09/accelerating-mathematics/">https://xenaproject.wordpress.com/2026/02/09/accelerating-mathematics/</a></p>
-
-
-
-<p class="wp-block-paragraph">Carl, M. (2024). Sociomathematical norms and automated proof checking in mathematical education: Reflections and experiences. <em>Journal of Humanistic Mathematics, 14</em>(2), 27–59. <a href="https://doi.org/10.5642/jhummath.GVWG5301">https://doi.org/10.5642/jhummath.GVWG5301</a></p>
-
-
-
-<p class="wp-block-paragraph">Dawkins, P. C., &amp; Weber, K. (2017). Values and norms of proof for mathematicians and students. <em>Educational Studies in Mathematics, 95</em>(2), 123–142. <a href="https://doi.org/10.1007/s10649-016-9740-5">https://doi.org/10.1007/s10649-016-9740-5</a></p>
-
-
-
-<p class="wp-block-paragraph">De Toffoli, S., &amp; Duede, E. (2026, September 12). <em>After math</em> [Guest post]. What&#8217;s New. <a href="https://terrytao.wordpress.com/2026/09/12/after-math/">https://terrytao.wordpress.com/2026/09/12/after-math/</a></p>
-
-
-
-<p class="wp-block-paragraph">De Villiers, M. (1990). The role and function of proof in mathematics. <em>Pythagoras, 24</em>, 17–24. <a href="https://dynamicmathematicslearning.com/proofa.pdf">https://dynamicmathematicslearning.com/proofa.pdf</a></p>
-
-
-
-<p class="wp-block-paragraph">Duong, Y. (2026, June 23). <em>From trust to verification: Lean&#8217;s impact on mathematics</em>. Simons Foundation. <a href="https://www.simonsfoundation.org/news/from-trust-to-verification-leans-impact-on-mathematics/">https://www.simonsfoundation.org/news/from-trust-to-verification-leans-impact-on-mathematics/</a></p>
-
-
-
-<p class="wp-block-paragraph">Favaro, M., &amp; Clark, J. (2026). <em>When AI builds itself</em>. Anthropic. <a href="https://www.anthropic.com/institute/recursive-self-improvement">https://www.anthropic.com/institute/recursive-self-improvement</a></p>
-
-
-
-<p class="wp-block-paragraph">Fukawa-Connelly, T. (2012). Classroom sociomathematical norms for proof presentation in undergraduate in abstract algebra. <em>The Journal of Mathematical Behavior, 31</em>(3), 401–416. <a href="https://doi.org/10.1016/j.jmathb.2012.04.002">https://doi.org/10.1016/j.jmathb.2012.04.002</a></p>
-
-
-
-<p class="wp-block-paragraph">Guo, C., Patel, M., Mehta, A., Kothari, K., Lu, T., Voss, N., Bhattacharyya, R., Donovan, P., Hartmann, B., &amp; Ranade, G. (2026). <em>LeanSide: A formally verified co-reasoning system for natural-language proofs</em> (Version 2). arXiv. <a href="https://doi.org/10.48550/arXiv.2610.00760">https://doi.org/10.48550/arXiv.2610.00760</a></p>
-
-
-
-<p class="wp-block-paragraph">Güven, N. D., &amp; Dede, Y. (2017). Examining social and sociomathematical norms in different classroom microcultures: Mathematics teacher education perspective. <em>Educational Sciences: Theory &amp; Practice, 17</em>(1), 265–292. <a href="https://doi.org/10.12738/estp.2017.1.0383">https://doi.org/10.12738/estp.2017.1.0383</a></p>
-
-
-
-<p class="wp-block-paragraph">Harel, G., &amp; Sowder, L. (1998). Students&#8217; proof schemes: Results from exploratory studies. In A. H. Schoenfeld, J. Kaput, &amp; E. Dubinsky (Eds.), <em>Research in collegiate mathematics education III</em> (Vol. 7, pp. 234–283). American Mathematical Society. <a href="https://doi.org/10.1090/cbmath/007/07">https://doi.org/10.1090/cbmath/007/07</a></p>
-
-
-
-<p class="wp-block-paragraph">Howlett, J. (2026, October 8). <em>Mathematicians marvel, and grumble, at OpenAI’s trove of new results</em>. Scientific American. <a href="https://www.scientificamerican.com/article/mathematicians-marvel-and-grumble-at-openais-trove-of-new-results/">https://www.scientificamerican.com/article/mathematicians-marvel-and-grumble-at-openais-trove-of-new-results/</a></p>
-
-
-
-<p class="wp-block-paragraph">Iannone, P. (2025, June 11). <em>Lean for teaching university mathematics: Current work and future research</em> [Seminar presentation]. Isaac Newton Institute for Mathematical Sciences. <a href="https://www.youtube.com/watch?v=lTka1O209W4">https://www.youtube.com/watch?v=lTka1O209W4</a></p>
-
-
-
-<p class="wp-block-paragraph">Ilin, V. [@IlinVasily29521]. (2026, November 2). <em>As part of CFSG formalization we found 96 errors in 47 published papers. These papers were peer reviewed and published</em> [Post]. X. <a href="https://x.com/IlinVasily29521/status/2117337286421725688">https://x.com/IlinVasily29521/status/2117337286421725688</a></p>
-
-
-
-<p class="wp-block-paragraph">Koberda, T., &amp; Kontorovich, A. (2026). <em>The dialectical theorem: The future of universities, mathematics departments, and training of human mathematicians</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2610.14362">https://doi.org/10.48550/arXiv.2610.14362</a></p>
-
-
-
-<p class="wp-block-paragraph">Mejia-Ramos, J. P., Fuller, E., Weber, K., Rhoads, K., &amp; Samkoff, A. (2012). An assessment model for proof comprehension in undergraduate mathematics. <em>Educational Studies in Mathematics, 79</em>(1), 3–18. <a href="https://doi.org/10.1007/s10649-011-9349-7">https://doi.org/10.1007/s10649-011-9349-7</a></p>
-
-
-
-<p class="wp-block-paragraph">OpenAI. (2026a, September 8). <em>On the Navier–Stokes Millennium Prize Problem</em>. <a href="https://openai.com/index/navier-stokes-solution/">https://openai.com/index/navier-stokes-solution/</a></p>
-
-
-
-<p class="wp-block-paragraph">OpenAI. (2026b, October 6). <em>Sharing AI progress in mathematics</em>. <a href="https://openai.com/index/sharing-ai-progress-in-mathematics/">https://openai.com/index/sharing-ai-progress-in-mathematics/</a></p>
-
-
-
-<p class="wp-block-paragraph">Patel, M., Bhattacharyya, R., Lu, T., Mehta, A., Voss, N., Norouzi, N., &amp; Ranade, G. (2026). LeanTutor: Towards a verified AI mathematical proof tutor. <em>Proceedings of the AAAI Conference on Artificial Intelligence, 40</em>(47), 40670–40678. <a href="https://arxiv.org/pdf/2506.08321">https://arxiv.org/pdf/2506.08321</a></p>
-
-
-
-<p class="wp-block-paragraph">Proofs and Prompts. (2026, October 8). <em>100+ reactions to 100+ solutions</em>. <a href="https://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/">https://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/</a></p>
-
-
-
-<p class="wp-block-paragraph">Scholze, P. (2021, June 5). <em>Half a year of the Liquid Tensor Experiment: Amazing developments</em>. Xena. <a href="https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/">https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/</a></p>
-
-
-
-<p class="wp-block-paragraph">Stylianides, A. J. (2007). Proof and proving in school mathematics. <em>Journal for Research in Mathematics Education, 38</em>(3), 289–321. <a href="https://pubs.nctm.org/view/journals/jrme/38/3/article-p289.xml">https://pubs.nctm.org/view/journals/jrme/38/3/article-p289.xml</a></p>
-
-
-
-<p class="wp-block-paragraph">Tao, T. (2026a, October). <em>Math 2.0</em> [Lecture slides]. <a href="https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf">https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf</a></p>
-
-
-
-<p class="wp-block-paragraph">Tao, T. (2026b). <em>Mathematics in the age of AI</em>. arXiv. <a href="https://doi.org/10.48550/arXiv.2608.16753">https://doi.org/10.48550/arXiv.2608.16753</a></p>
-
-
-
-<p class="wp-block-paragraph">Thompson, P. W. (2013). In the absence of meaning… In K. R. Leatham (Ed.), <em>Vital directions for mathematics education research</em> (pp. 57–93). Springer. <a href="https://doi.org/10.1007/978-1-4614-6977-3_4">https://doi.org/10.1007/978-1-4614-6977-3_4</a></p>
-
-
-
-<p class="wp-block-paragraph">Thurston, W. P. (1994). On proof and progress in mathematics. <em>Bulletin of the American Mathematical Society, 30</em>(2), 161–177. <a href="https://doi.org/10.1090/S0273-0979-1994-00502-6">https://doi.org/10.1090/S0273-0979-1994-00502-6</a></p>
-
-
-
-<p class="wp-block-paragraph">Yackel, E., &amp; Cobb, P. (1996). Sociomathematical norms, argumentation, and autonomy in mathematics. <em>Journal for Research in Mathematics Education, 27</em>(4), 458–477. <a href="https://doi.org/10.5951/jresematheduc.27.4.0458">https://doi.org/10.5951/jresematheduc.27.4.0458</a></p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 3 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4356</post-id>	</item>
 	</channel>
 </rss>

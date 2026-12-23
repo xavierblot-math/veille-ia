@@ -6,7 +6,38 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:42:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:42:55 +0000</lastBuildDate>
+<item>
+<title>Digest — 23 December 2026 (3 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-23</link>
+<guid isPermaLink="false">veille-ia-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
+<h3>Kevin Buzzard (Xena) — <a href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/">The Langlands Lab</a></h3>
+<ul>
+<li>Buzzard announces his answer to how the maths PhD must change: from October 2027 he will run a "Langlands Lab" at Imperial with five new 4-year PhD students and three 4-year post-docs (post-doc deadline 11 January; he starts reviewing applications mid-January).</li>
+<li>His premise: proving frontier theorems is becoming easy, and the Langlands reciprocity conjectures (as in Buzzard–Gee) might even be theorems by the time the lab opens, so the PhD cannot be organised around producing new results.</li>
+<li>Instead he aims to keep the outcomes employers value (deep expertise, clear exposition, persistence on hard problems) by changing the methods: students teach each other and humans, write or direct Lean formalisation, experiment with formats beyond the PDF, and rescue poorly documented parts of the field whose experts are disappearing.</li>
+<li>The focus is training humans, not maximising AI-proved theorems; AI should deepen learning rather than lead to "cognitive surrender". Outputs will be open access, and students will be tested regularly.</li>
+<li>👉 Very relevant for PhD supervision: a concrete, large-scale model of what an AI-era doctoral programme in pure maths could look like. Worth reading in full.</li>
+</ul>
+<h3>Proofs and Prompts (Andrei Jaikin-Zapirain &amp; Ilya Kazachkov) — <a href="https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/">A proposal for collaborative mathematics</a></h3>
+<ul>
+<li>Starting point: on 14 December 2026 Kazachkov asked ChatGPT for a proof of Remeslennikov's conjecture (free groups are determined by their finite quotients among finitely generated residually finite groups) and got what appears to be a proof; related results such as the Strong Parafree Conjecture and profinite rigidity of Fuchsian groups now look within reach.</li>
+<li>Their worry: beyond credit, AI removes the small questions that used to start collaborations, which risks isolating PhD students whose problems get settled overnight in someone's preprint.</li>
+<li>Proposal: treat AI output as shared data (post the raw output, how it was obtained, what was checked, any Lean), with tenured people posting first; announce plans and form working groups by area, as in their Profinite Properties of Groups project, which is writing a book with a public, signed table of contents.</li>
+<li>On credit, merely obtaining a proof from an AI is worth zero; authorship means real contribution and being able to give a seminar on the work. The thesis should make the student the person to read on a topic, and hiring committees should value transformed understanding over being first.</li>
+<li>👉 Relevant to PhD supervision and to the debate on organising research communities; it echoes Mathieu Lewin's "AI output as experimental data" idea.</li>
+</ul>
+<h3>Proofs and Prompts (John E. McCarthy) — <a href="https://proofsandprompts.com/2026/12/22/one-thousand-hours/">One Thousand Hours</a></h3>
+<ul>
+<li>McCarthy (WashU) proposes a publication and refereeing standard: a paper is worth publishing if it represents about one thousand hours of human effort, whatever the technology makes achievable in that time.</li>
+<li>The figure comes from a back-of-the-envelope estimate: about 1000 research hours a year over 37 years, roughly 100 papers with about 2.4 authors each, which gives about 920 hours per paper.</li>
+<li>The underlying principle is to keep working at the edge of one's abilities. His updated motto warns that more than four papers a year makes you "a bore".</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 22 December 2026 (3 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-22</link>
@@ -768,31 +799,6 @@
 <li>Conclusion: if mathematics is done this way there is nothing to fear from AI assistance, and it may open mathematics up to a wider public.</li>
 <li>👉 A light read, with a section on the French school.</li>
 </ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 23 November 2026 (2 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-23</link>
-<guid isPermaLink="false">veille-ia-2026-11-23</guid>
-<pubDate>Mon, 23 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new on: Xena (Kevin Buzzard), Gowers's Weblog, Terence Tao (Mastodon).</em></p>
-<h3>Proofs and Prompts (Kimball Martin) — <a href="https://proofsandprompts.com/2026/11/22/a-call-for-greater-collaboration/">A call for greater collaboration</a></h3>
-<ul>
-<li>Part of the series on publishing and credit. Martin learned that two groups were using AI to move fast on problems he was working on, one of them a PhD student's ongoing thesis topic. His worry is not their use of AI but finding out too late that both sides had duplicated the work privately.</li>
-<li>Rather than more secrecy, he argues for collaborations of 5–50 people (bigger than the usual 2–4 authors, smaller than Polymath-style open projects). They would reduce racing and duplication, and PhD students could get credit for group contributions.</li>
-<li>Practical advice: if AI gives you fast progress, contact interested people instead of rushing out a paper; organise workshops; use Zulip spaces to coordinate; have 1–3 organisers chosen for their people skills rather than seniority; set staged subgoals and agree upfront on how AI will be used. Also: don't do another group's tasks with AI without asking, and plan for members who drop out.</li>
-<li>His own case: he emailed the competing group, they met on Zoom and found that neither work subsumed the other, so they split the remaining parts and may merge later.</li>
-<li>👉 Directly relevant to PhD supervision: how to protect a student's thesis topic when AI-assisted groups can overtake it.</li>
-</ul>
-<h3>Proofs and Prompts (Jean-Michel Kantor) — <a href="https://proofsandprompts.com/2026/11/22/a-mathematical-community/">A mathematical community?</a></h3>
-<ul>
-<li>A short reply to Isabelle Gallagher's (SMF president) "Slow Maths" post, questioning two of its assumptions.</li>
-<li>First, he doubts there is a single world mathematical community. He reads Klainerman's proposals (<a href="https://arxiv.org/pdf/2610.29713">arXiv:2610.29713</a>) and well-funded US AI labs as the local practice of a Silicon Valley/Princeton milieu.</li>
-<li>Second, he says mathematicians face a debate imposed by a technology, not a scientific one. He cites Gabor's law (whatever can be done technically will be done, also put forward by Ellul) and the US economic and political weight behind AI, which he says American colleagues never mention.</li>
-<li>👉 Part of the French side of the debate (SMF, IMJ).</li>
-</ul>
-<p><em>Also: Tao's blog posted a UCLA tenure-track job advert in pure mathematics (PhD required by June 2027) (<a href="https://terrytao.wordpress.com/2026/11/22/tenure-track-position-in-pure-mathematics-at-ucla/">link</a>).</em></p>
 ]]></description>
 </item>
 </channel>

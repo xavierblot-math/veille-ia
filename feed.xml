@@ -6,7 +6,31 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:42:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:42:55 +0000</lastBuildDate>
+<item>
+<title>Digest — 24 December 2026 (2 new posts)</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-24</link>
+<guid isPermaLink="false">veille-ia-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p><em>Nothing new from: Gowers, Kevin Buzzard (Xena), Terence Tao (blog), Terence Tao (Mastodon).</em></p>
+<h3>Proofs and Prompts (Gil Kalai) — <a href="https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/">“Be a Grothendieck!”—On AI and Mathematics</a></h3>
+<ul>
+<li>An updated sequel to Kalai's September blog post: he now considers it clear that AI tools hold a substantial advantage over humans at proving theorems, and changes his answer on whether AI threatens the mathematical community from "I don't know" to "yes", while still opposing any attempt to slow AI-assisted mathematics.</li>
+<li>Recent landmarks he cites: OpenAI settled two former Polymath targets on one day (polynomial Hirsch conjecture false, Erdős–Rado sunflower conjecture true); an AI-based, simpler proof of the sharp thin-shell inequality (Chen–Klartag) that avoids stochastic localization; a claimed AUSO lower bound posted on anonymath.ai.</li>
+<li>Personal side: at 71 AI has made him "busy"; with Mokatren and Peled, AI-assisted work produced a weighted enumeration of Laman graphs giving C(n,2)^(n−3), a 1985 problem of his; an overnight-iteration experiment asking AI to build a theory of "generalized functions" yielded reports he finds largely beyond him.</li>
+<li>Following Eva Miranda's call to listen to young researchers, he profiles 16-year-old Caius Folkerts (27 Lean-formalized papers on polytopes and commutative algebra, including Jockusch's cubical lower bound conjecture), and revisits Sarnak's worry about Grothendieck-level work.</li>
+<li>👉 Worth reading in full: a senior combinatorialist's candid shift in position, with many concrete pointers; also relevant to PhD supervision.</li>
+</ul>
+<h3>Proofs and Prompts (Simon Machado) — <a href="https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/">Who turned mathematics into a benchmark?</a></h3>
+<ul>
+<li>Thesis: the community itself turned mathematics into a benchmark by rewarding "solving a conjecture of X", so AI labs using conjectures as targets should surprise no one.</li>
+<li>Data (OpenAlex): in the top-five journals, the share of titles containing "conjecture" grew from 0.8% (1950s) to 11.8% (2020–25); abstracts mentioning one rose from 21% to 38% since the 2000s, with the Annals leading and Publ. IHÉS ending roughly where it started.</li>
+<li>Proposals: explore structures and theories rather than peaks, reward that exploration (including instructive failures) in hiring, and take up the role of independent experts and outreach for society; he lists three open "problems" about automating a profession and training juniors.</li>
+<li>👉 By a CNRS researcher at Paris-Saclay; directly relevant to hiring and PhD supervision in the French community.</li>
+</ul>
+]]></description>
+</item>
 <item>
 <title>Digest — 23 December 2026 (3 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-23</link>
@@ -773,31 +797,6 @@
 <li>A rhyming allegorical poem (drafted with an LLM, idea and edits by the author, a Master's student at Kyushu) about mathematicians as miners whose trusted "wand" (proof verification) certifies real gold.</li>
 <li>Drilling companies (AI) start weak, grow powerful, then dump huge loads of unsorted output in the miners' yard: there is gold inside, but extracting it costs time, effort and some dignity.</li>
 <li>A pointed image of the refereeing/verification burden that mass AI-generated mathematics shifts onto humans; inspired by a remark of David Fisher.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 24 November 2026 (2 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-24</link>
-<guid isPermaLink="false">veille-ia-2026-11-24</guid>
-<pubDate>Tue, 24 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new on: Xena (Kevin Buzzard), Gowers's Weblog, Terence Tao (Mastodon).</em></p>
-<h3>Terence Tao (guest post by Matei P. Coiculescu) — <a href="https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/">Finite-Time Singularity Formation for the Three-Dimensional Euler Equations</a></h3>
-<ul>
-<li>Announces a theorem with Levent Alpöge and Tristan Buckmaster (<a href="https://arxiv.org/abs/2611.26772">arXiv:2611.26772</a>): there is smooth, odd, divergence-free initial data on the periodic 3-torus whose incompressible Euler solution blows up in finite time. This answers the Ebin–Marsden question of whether Arnold's geodesics on volume-preserving diffeomorphisms extend forever; earlier results (Elgindi 2021, Córdoba–Martínez-Zoroa–Zheng 2025) needed limited regularity or a singular point.</li>
-<li>Method: a multiscale construction stacking ever-finer Craik–Criminale waves (oscillatory perturbations of affine flows). Each new wave is amplified by the shear of the coarser ones and comes out in the right orientation to amplify the next one, so the velocity gradient at the origin keeps growing.</li>
-<li>To turn the approximate solution into an exact, unforced one, they choose the initial data by solving a boundary value problem for the particle displacement, a Jacobi field along an "approximate geodesic". Coercivity comes from a uniform bound on the pressure Hessian, which depends on a careful choice of wave profile. Errors are then removed by a WKB-type hierarchy of correctors.</li>
-<li>The post ties this to recent multiscale results on blow-up and non-uniqueness, says LLM tools have sped up these highly technical proofs, and notes that the text was written without AI (Codex made the figures).</li>
-<li>👉 Worth reading if you follow the Arnold-geometric view of fluids, and as a data point on AI-assisted progress in PDE.</li>
-</ul>
-<h3>Proofs and Prompts (Christoph Mark) — <a href="https://proofsandprompts.com/2026/11/23/describing-structures-and-beyond-why-writing-mathematics-still-matters-in-the-age-of-ai/">Describing Structures and Beyond: Why Writing Mathematics Still Matters in the Age of AI</a></h3>
-<ul>
-<li>An essay by an independent researcher: mathematical writing carries a "message" (worldview, convictions, a period's Zeitgeist) beyond definitions and proofs, and this may become the main reason to write mathematics now that AI exists.</li>
-<li>That message comes through in the choice of subject and method, which places an author in a school or tradition. He disputes a professor's claim that mathematics cannot have schools, and argues against Manin's "who reads Newton?" in favour of students reading primary sources.</li>
-<li>Examples: Bourbaki and Grothendieck as an expression of postwar French structuralism (set beside Le Corbusier and abstract art), Euler's playful, open style, and Gauss's "Pauca sed matura".</li>
-<li>Conclusion: if mathematics is done this way there is nothing to fear from AI assistance, and it may open mathematics up to a wider public.</li>
-<li>👉 A light read, with a section on the French school.</li>
 </ul>
 ]]></description>
 </item>

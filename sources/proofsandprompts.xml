@@ -12,7 +12,7 @@
 	<atom:link href="https://proofsandprompts.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://proofsandprompts.com</link>
 	<description>Notes from the common room</description>
-	<lastBuildDate>Mon, 21 Dec 2026 16:43:23 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 18:52:18 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,419 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">256573286</site>	<item>
+		<title>“Be a Grothendieck!”—On AI and Mathematics</title>
+		<link>https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/</link>
+					<comments>https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Future]]></category>
+		<category><![CDATA[Personal experience]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4669</guid>
+
+					<description><![CDATA[“This is a sequel to my blog post with the same title that was published on my blog Combinatorics and More in September 2026. A few of the original sections are included with updates, and there are a few new ones. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="http://www.ma.huji.ac.il/~kalai/">Gil Kalai</a>, Professor of Computer Science at Reichman University and Professor Emeritus of Mathematics at the Hebrew University of Jerusalem</p>
+
+
+
+<p class="wp-block-paragraph"><em>This is a sequel to my <a href="https://gilkalai.wordpress.com/2026/09/22/be-a-grothendieck-on-ai-and-mathematics/">blog post</a> with the same title that was published on my blog</em> Combinatorics and More <em>in September 2026. A few of the original sections are included with updates, and there are a few new ones. Of course, a lot has happened in the past three months, and I also had an opportunity to reflect on my views. At the center of the September post, I had a list of 18 tasks for AI (or expectations of AI) in mathematics. A short version of the original 18 expectations, with a few additions, is given at the end of the present post.</em></p>
+
+
+
+<h2 class="wp-block-heading">AI and mathematics</h2>
+
+
+
+<p class="wp-block-paragraph">The increasing role of AI in mathematics is a major event in our lives, perhaps a crisis, perhaps an opportunity, and probably both. Faced with such a major event, the traditional way to deal with the matter is to study it, and the traditional way to study something is to teach it. So, next spring I will be teaching a course at Reichman University about mathematics and AI (here is the <a href="https://gilkalai.wordpress.com/ai-for-mathematics-spring-2027/">course page with the syllabus</a>).</p>
+
+
+
+<p class="wp-block-paragraph">Overall, I find myself somewhat on the side of the enthusiasts when it comes to using AI in mathematics. The concerns regarding the future of math and the mathematical community are serious, and my optimism regarding the future of mathematics with AI could be wishful thinking.</p>
+
+
+
+<p class="wp-block-paragraph">I don’t have a clear opinion on what to do, but I don’t recommend any attempt to “slow down” or stop progress in <em>AI-assisted mathematics</em>, and certainly not to cut connections with academic and commercial organizations that promote it. In my view, as always, tolerance of different views and courses of action is crucial.</p>
+
+
+
+<p class="wp-block-paragraph">I was interested (mainly as an observer) in “experimental mathematics” and have occasionally used computers in my own research. Last April, I launched (with Nisan Hajaj and Ido Kaminer) some “Polymath+AI” projects <a href="https://gilkalai.wordpress.com/projects/">here</a>. One project was successful and led to the solution of the problem we posed. So far, these projects have kept a rather low profile, and I am thinking about ways to boost them. I am also planning to share a few of my own experiences using AI for my mathematical research.</p>
+
+
+
+<div class="wp-block-group pp-update has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph"><strong>Update (December 2026):</strong> In the last three months, it has become clear that AI tools have a substantial advantage over human mathematicians in their ability to prove mathematical theorems and settle mathematical problems. This is an amazing scientific and technological achievement without precedent in human history. The people and institutions that made this amazing achievement possible deserve huge credit for it. Let me mention here, for example, the paper <em><a href="https://arxiv.org/abs/2303.12712">Sparks of Artificial General Intelligence: Early experiments with GPT-4</a></em> by Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, Johannes Gehrke, Eric Horvitz, Ece Kamar, Peter Lee, Yin Tat Lee, Yuanzhi Li, Scott Lundberg, Harsha Nori, Hamid Palangi, Marco Tulio Ribeiro, and Yi Zhang.</p>
+
+
+
+<p class="wp-block-paragraph">People who promoted and advanced the computer revolution in mathematics also deserve huge credit. Doron Zeilberger has long advocated a revolution in mathematics, with computers taking a central role in discovery and proof. Doron implemented his vision for notable fragments of mathematics. His work with Herbert Wilf on the WZ method provided a striking example: computers could automatically find rigorous proofs of a broad class of mathematical identities (and even write the paper). Zeilberger’s vision went further, and in his 1993 article, “<em><a href="https://arxiv.org/abs/math/9301202">Theorems for a Price: Tomorrow’s Semi-Rigorous Mathematical Culture,</a>”</em> he argued that computation would eventually change our standards of mathematical knowledge, with compelling experimental evidence sometimes taking the place of a complete proof.</p>
+
+
+
+<p class="wp-block-paragraph">Let me mention that until a few years ago, I was quite skeptical about the view of Zeilberger (and others) that computers would take over mathematics in the foreseeable future. However, I saw no reason to believe that this would not eventually happen. I have been very surprised by the events of the last few years and by the role of large language models (LLMs), and, I have been surprised again and again by the speed of events in the last three months, and by the role of Lean verification.</p>
+
+
+
+<p class="wp-block-paragraph">Since September, two additional proposed Polymath+AI projects were settled on the same day by OpenAI (with no relation to our initiative). Both of them were the targets of earlier polymath projects. The polynomial Hirsch conjecture that we tried to prove or disprove in <a href="https://gilkalai.wordpress.com/category/polymath3/">Polymath3</a> (2010) <a href="https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/">is false</a>! The Erdős–Rado sunflower conjecture that we tried to solve in <a href="https://gilkalai.wordpress.com/category/polymath10/">Polymath10</a> (2015/16) <a href="https://gilkalai.wordpress.com/2026/12/09/the-sunflower-conjecture-matrix-multiplication-factoring-large-girth-graphs-and-a-million-other-things/">is correct</a>! Very recently, a <a href="https://anonymath.ai/papers/ZX6QGP01MZ68">solution</a> to the problem of another <a href="https://gilkalai.wordpress.com/projects/acyclic-unique-sink-orientations/">project</a> about algorithms for finding the sink in an acyclic unique-sink orientation (AUSO) of the discrete <em>n-</em>dimensional hypercube was uploaded to <a href="http://anonymath.ai">anonymath.ai</a>. It claims that no polynomial-time algorithm exists!</p>
+</div>
+
+
+
+<h2 class="wp-block-heading">The Threat of AI to Mathematics</h2>
+
+
+
+<p class="wp-block-paragraph">Does the rapid development of AI and mathematics represent a grave concern for the discipline, its culture, and the mathematical community? The short answer is: I do not know. While this post (and its author) has an optimistic disposition, I share the deep concerns of many colleagues (as expressed by <a href="https://gilkalai.wordpress.com/2026/09/15/alefs-corner-ai-and-percolation/">Alef</a>). The potential for AI to harm the field is real, and I have no desire to downplay that danger. It breaks my heart to hear people say things like, “It’s just like chess—people still enjoy playing it,” or, “You simply have to get used to the fact that you won’t contribute anything new anymore.” Not only are these remarks disheartening, but they are also premature and likely incorrect.</p>
+
+
+
+<div class="wp-block-group pp-update has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph"><strong>Update (December 2026):</strong> Given the clear emerging advantage of AI agents over humans in solving mathematical problems and proving mathematical theorems, the clear advantage of internal models over those publicly available, and many conversations with friends and colleagues, I can modify my answer to an even shorter one: “yes.” AI represents a serious concern for the culture of mathematics and for the community of mathematicians, and possibly also for the science of mathematics itself (especially for pure mathematics). We are going to live in a reality of both hope for unprecedented progress in mathematics and a real existential threat to mathematics and mathematicians.</p>
+
+
+
+<p class="wp-block-paragraph">Erdős used to say something like “It is early in the morning, I conjecture and prove” (and sometimes he said “My job is to conjecture and prove”). In my original post I tried to emphasize the wealth of answers to the question “What is mathematics?” However, theorems, proofs, definitions, and conjectures were at the center of the mathematical activity in most areas of mathematics, and once these tasks are taken over by AI, what will be left to us mathematicians?</p>
+</div>
+
+
+
+<h2 class="wp-block-heading">Wonderful simplifications</h2>
+
+
+
+<p class="wp-block-paragraph">Simplifications are close to my heart and a principal objective for the use of AI is to simplify. Here is a nice mathematical story about simplification using AI. The paper <a href="https://arxiv.org/abs/2607.23307">Digesting the proof of the sharp thin-shell inequality</a> by Yuansi Chen and Boaz Klartag presents an AI-based proof of a sharp version of the thin-shell conjecture (which implies Bourgain’s slicing conjecture). As far as I know, the proof of this stronger result is simpler than earlier proofs of weaker results (that I mentioned <a href="https://gilkalai.wordpress.com/2020/12/21/to-cheer-you-up-in-difficult-times-15-yuansi-chen-achieved-a-major-breakthrough-on-bourgains-slicing-problem-and-the-kannan-lovasz-and-simonovits-conjecture/">here</a> and <a href="https://gilkalai.wordpress.com/2024/12/20/qingyang-guan-joseph-lehec-and-boaz-klartag-solved-the-slice-conjecture/">here</a>), and, for example, the new proof does not rely on Ronen Eldan’s stochastic localization.</p>
+
+
+
+<p class="wp-block-paragraph">Here is (from MathOverflow) a list of <a href="https://mathoverflow.net/questions/152405/examples-of-major-theorems-with-very-hard-proofs-that-have-not-dramatically-impr">mathematical proofs that beg for simplification</a>! And, as another challenge to AI tools, here is a list of <a href="https://mathoverflow.net/questions/259844/the-most-outrageous-or-ridiculous-conjectures-in-mathematics">“ridiculous” conjectures that beg for counterexamples</a>.</p>
+
+
+
+<div class="wp-block-group pp-update has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph"><strong>Update (December 2026):</strong> I am now aware of other cases of major simplifications by AI tools. (More and more simplifications are <strong>most welcome</strong>.) In some cases those required the following simple and not very intellectually demanding prompt: “simplify X”. In other cases they required prolonged interaction with AI.</p>
+</div>
+
+
+
+<h2 class="wp-block-heading">What AI in Mathematics means for me</h2>
+
+
+
+<p class="pp-new-label wp-block-paragraph">New, December 2026</p>
+
+
+
+<p class="wp-block-paragraph">For the first time in my life, at the age of seventy-one, I have become what one might call a busy person, and what keeps me busy is not the traditional slow-going projects that occupied me over the past decades, but rather the amazing involvement of AI in mathematics. This means that I experiment myself with various projects of using AI for mathematics, revisit old projects, and try ambitious projects. I follow the vast amount of progress by AI in mathematics and sometimes on problems that I posed over the years, and I am involved in the meta discussions in our community regarding the future (or unfuture) of mathematics.</p>
+
+
+
+<p class="wp-block-paragraph">Working with AI is similar to my life experience in mathematics. Many attempts that go nowhere, much uncertainty, and a few successes. (It is just that the overall volume is larger.) Let me tell you about one success. In 1985, I raised the following problem: find a (weighted) enumeration of Laman graphs with n labeled vertices that gives <math data-latex="\displaystyle {{n} \choose {2}}^{n-3}"><semantics><mstyle displaystyle="true"><msup><mrow><mo>(</mo><mfrac linethickness="0"><mi>n</mi><mn>2</mn></mfrac><mo>)</mo></mrow><mrow><mi>n</mi><mo>−</mo><mn>3</mn></mrow></msup></mstyle><annotation encoding="application/x-tex">\displaystyle {{n} \choose {2}}^{n-3}</annotation></semantics></math>. Recently with Motaz Mokatren and Yuval Peled we managed to present such a formula with very mysterious weights. (<a href="https://en.wikipedia.org/wiki/Laman_graph">Laman graphs</a>, also called Geiringer–Laman graphs, are minimally rigid graphs in the plane. They have <em>2n-3</em> edges. Peled and Motty Gruda <a href="https://arxiv.org/abs/2611.39673">found</a> an asymptotic formula for their unweighted enumeration.) Mokatren started this project before the AI era, with heavy use of computation, and, in the past year or so, the interactions between the three of us, as well as the interaction of each of us with an AI tool, gradually led to our results.</p>
+
+
+
+<h2 class="wp-block-heading">The AI Challenge for My Applied Mathematics Career</h2>
+
+
+
+<p class="pp-new-label wp-block-paragraph">New, December 2026</p>
+
+
+
+<p class="wp-block-paragraph">I was educated as a pure mathematician, but over the years I got interested in applied mathematics and especially in the way theory and practice are related in mathematics and theoretical computer science. This is an important part of mathematics where AI can be useful, but it is not (yet) dominant. For example, my ICM2018 Proceedings <a href="https://gilkalai.wordpress.com/wp-content/uploads/2019/09/main-pr.pdf">paper</a> is devoted to studying this connection in three areas: linear programming, game theory, and quantum computing. AI has recently made a big difference in concrete mathematical problems discussed in my paper, but there is a lot yet to be discussed and understood regarding open-ended questions of the form: What makes the simplex algorithm so good? Are mathematical insights of social choice theory relevant to real-life elections? Are quantum computers possible?</p>
+
+
+
+<p class="wp-block-paragraph">In my view, using AI for understanding real-life applications and interpretations of mathematical results and connections with other areas of science, academia, and engineering is a major challenge. In my own applied research I have found AI useful: these tools are good partners for formulating relevant mathematical problems and for discussing interpretations and further research directions. Of course, they are very useful for solving purely mathematical problems that arise on the way.</p>
+
+
+
+<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" fetchpriority="high" decoding="async" width="1024" height="695" data-attachment-id="4668" data-permalink="https://proofsandprompts.com/kalai-github-and-concert/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?fit=1436%2C974&amp;ssl=1" data-orig-size="1436,974" data-comments-opened="1" data-image-title="Kalai post &amp;#8211; GitHub profile and rock concert" data-image-description="" data-image-caption="&lt;p&gt;Right… I have a GitHub account! Left… An Israeli rock musician is gloating over the troubles AI is causing mathematicians.&lt;/p&gt;
+" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?fit=1024%2C695&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?resize=1024%2C695&#038;ssl=1" alt="A collage. On the right, a screenshot of Gil Kalai&#x27;s new GitHub profile page, showing his photo and the note that he joined 52 minutes ago. On the lower left, a photo of a rock band playing on a brightly lit stage in front of a crowd." class="wp-image-4668" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?resize=1024%2C695&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?resize=300%2C203&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?resize=768%2C521&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-github-and-concert.png?w=1436&amp;ssl=1 1436w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption">Right… I have a GitHub account! Left… An Israeli rock musician is gloating over the troubles AI is causing mathematicians.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">So what about young people?</h2>
+
+
+
+<p class="pp-new-label wp-block-paragraph">New, December 2026</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Today I spoke with my PhD students about maths and AI. I came away impressed by their maturity and with plenty to think about. No matter how old you are or how long you’ve been teaching, your students can teach you something new. Today, mine certainly did. Amazing!”</p>
+
+
+
+<p class="wp-block-paragraph">“AI is changing mathematics. Why are we handing the microphone to the same senior voices? A lifetime of experience doesn’t mean a monopoly on insight. Your PhD students may see what you’re missing. Give them the microphone. Be brave enough to learn from them.”</p>
+<cite>Tweets by <a href="https://en.wikipedia.org/wiki/Eva_Miranda">Eva Miranda</a>, November ’26</cite></blockquote>
+
+
+
+<p class="wp-block-paragraph">Following the spirit of Eva Miranda’s quotes, I am looking for advice from young mathematicians rather than trying to give them my advice.</p>
+
+
+
+<p class="wp-block-paragraph">I had a nice conversation with 16-year-old Caius Folkerts from London who wrote to me: “I’ve been using AI to develop tools and use them to solve problems in the areas of mathematics that I’m interested in, mostly commutative algebra and polytope theory … I’ve also been working on generalising the methods I develop and applying those general methods (often in combination with methods that came from different problems) to other problems. I’m also a strong believer in proof formalisation, and I’ve formalised all of this work in Lean… So far this process has led to 27 papers… I’m increasingly less interested in solving lots of problems, and instead in developing the most widely applicable methods and theories.”</p>
+
+
+
+<p class="wp-block-paragraph">You can find Caius’s impressive body of work on <a href="https://caiusfolkerts.com/research/">his website</a>. For example, you will find there a <a href="https://caiusfolkerts.com/research/papers/fifteen-vertex-nonrational-polytope/">construction</a> of non-rational 4-polytopes with 15 vertices and a proof of Jockusch’s 1993 cubical lower bound conjecture.</p>
+
+
+
+<p class="wp-block-paragraph">I was quite pleased to see a young man being interested in mathematics and especially happy about Caius’s interest in areas that are close to my heart. We had a very nice Zoom conversation. Caius’s interest in mathematics was influenced by his father, grandfather (and even great-grandfather), and also by his school teacher who gave him a copy of Ziegler’s book on polytopes. When he was young, Caius told me, he mainly liked geometry and algebra, but at age 12 he learned and was fascinated by calculus. At a very young age (4–5), he was drawn to Gödel’s <a href="https://en.wikipedia.org/wiki/G%C3%B6del%27s_ontological_proof">mathematical proof</a> for the existence of God. One of the problems that motivated Caius, Pak’s 600-vertex problem, is still open: Igor Pak <a href="https://gilkalai.wordpress.com/2011/02/17/an-extremal-property-of-the-600-cell-poincare-dodecahedral-sphere-polytopes-with-icosahedral-faces-and-cat-people/">conjectured</a> that a 4-polytope with no triangular and quadrangular 2-faces must have at least 600 vertices. (I proved that, in dimension five, no such polytopes exist at all.) Caius, for one, is optimistic about the future of mathematics in the AI age.</p>
+
+
+
+<figure class="wp-block-image size-large wp-duotone-default"><img data-recalc-dims="1" decoding="async" width="1024" height="298" data-attachment-id="4699" data-permalink="https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/kalai-zoom-with-caius-folkerts/" data-orig-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?fit=1863%2C543&amp;ssl=1" data-orig-size="1863,543" data-comments-opened="1" data-image-title="Kalai post &amp;#8211; Zoom call with Caius Folkerts" data-image-description="" data-image-caption="&lt;p&gt;Caius and me on Zoom.&lt;/p&gt;
+" data-large-file="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?fit=1024%2C298&amp;ssl=1" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?resize=1024%2C298&#038;ssl=1" alt="Screenshot of a Zoom call. On the left, Caius Folkerts, a teenager in a striped shirt, sits in front of a bookshelf. On the right, Gil Kalai sits in his office." class="wp-image-4699" srcset="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?resize=1024%2C298&amp;ssl=1 1024w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?resize=300%2C87&amp;ssl=1 300w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?resize=768%2C224&amp;ssl=1 768w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?resize=1536%2C448&amp;ssl=1 1536w, https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/kalai-zoom-with-caius-folkerts.png?w=1863&amp;ssl=1 1863w" sizes="(max-width: 1000px) 100vw, 1000px" /><figcaption class="wp-element-caption">Caius and me on Zoom.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">Be a Grothendieck!</h2>
+
+
+
+<p class="wp-block-paragraph">The concern that new ways of doing mathematics will block the chance for Grothendieck-level contributions was raised by Peter Sarnak in a <a href="https://polymathprojects.org/2011/03/09/polymath-discussion-at-ias/">2012 discussion</a> about polymath projects, and it is highly relevant to AI in mathematics.</p>
+
+
+
+<p class="wp-block-paragraph">In my September post, I described an attempt to prompt an AI tool to “Spend the next 26 hours reflecting on the contributions of Grothendieck and develop a mathematical theory required for the development of some major area of mathematics.” The outcomes were rather modest.</p>
+
+
+
+<div class="wp-block-group pp-update has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph"><strong>Update (December 2026):</strong> One of the areas I have been involved in for the past four decades is “analysis of Boolean functions,” which started (for me) with a joint paper with Jeff Kahn and Nati Linial. Among Boolean functions, “dictators” have a special role, and the philosophy of expressing general functions in terms of dictators has had wider appearances and applications in combinatorics, probability, theoretical CS, and even groups and representations. This led me to the following vague idea: Consider a generalized notion of functions, where ordinary functions are simply “dictators” in a wide space of objects. (This fantasy also motivated this <a href="https://mathoverflow.net/questions/41395/generalized-notions-of-solutions-in-various-areas-of-mathematics">MO question</a>.) I asked AI (in November 2026) to develop this idea, and after its initial response, I asked it to further develop the theory once every night and give me a progress report every morning. The very last report is titled “From generalized functions to generalized differential equations—a mathematical investigation with proofs and examples.” It is largely over my head.</p>
+</div>
+
+
+
+<h2 class="wp-block-heading">Living for the ages?</h2>
+
+
+
+<p class="wp-block-paragraph">Let me conclude with a more general thought. Even before AI, identifying human relevance with “living for the ages” may have been illusory, in a world where “struggling to live” better reflects the human experience than “leaving a lasting impact.” AI’s remarkable progress may simply reinforce the view that human relevance should not be identified with, or measured by, intellectual achievements, or indeed by lasting achievements of any kind.</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="pp-postscript-label wp-block-paragraph">Postscript</p>
+
+
+
+<h2 class="wp-block-heading">The Promise of AI in Mathematics: List of Tasks for AI</h2>
+
+
+
+<p class="wp-block-paragraph">It is an immensely interesting and important scientific and technological question to understand the potential and limitations of AI in mathematics (and beyond mathematics). At the center of my September post I presented a list of tasks for AI (or expectations of AI) in mathematics and asked if we can expect AI tools to succeed at all these tasks. Here is an expanded mostly self-explanatory list: <strong>a) Explain; b)</strong> <strong>Discuss; c)</strong> <strong>Compute; d)</strong> <strong>Solve and prove; e)</strong> <strong>Simplify; f)</strong> <strong>Verify; g)</strong> <strong>Formalize; h)</strong> <strong>Canonize; i)</strong> <strong>Refute; j) Raise</strong> <strong>Problems; k) Invent</strong> <strong>Concepts; l) Create</strong> <strong>Examples; m) Develop Theories; n)</strong> <strong>Heuristics; o)</strong> <strong>Algorithms, numerics, and statistics;</strong> <strong>p) Apply; q) Teach &amp; Educate;</strong> <strong>r)</strong> <strong>Express opinions &amp; prioritize;</strong> <strong>s) Beautify;</strong> <strong>t)</strong> <strong>Juggle;</strong> <strong>u) Conceptualize;</strong> <strong>v)</strong> <strong>Philosophize; w) Mathematics from scratch (or Math-zero)</strong>; <strong>x)</strong> <strong>Semi-rigorous.</strong></p>
+
+
+
+<div class="wp-block-group pp-update has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph">One new item, “juggle,” refers to the ability to juggle effectively and quickly between formalized proofs and human-readable proofs. It was already motivated by rather unexpected progress of the last few weeks by Armstrong and Hairer (and many others). Item x) refers to the ability to develop heuristic, semi-rigorous, and pseudo-probabilistic mathematical methods in pure mathematics (as proposed by Doron Zeilberger).</p>
+
+
+
+<p class="wp-block-paragraph">In the last few weeks it appears that in the solutions by Anthropic and OpenAI of several major conjectures in number theory some new mathematical theories have emerged. (This may also be the case in other AI advances.)</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">Feel free to add to the list in the comments.</p>
+
+
+
+<p class="has-text-align-center wp-block-paragraph"><strong>Happy New Year, everybody!</strong></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 23 October 2026, revised 20 December 2026.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4669</post-id>	</item>
+		<item>
+		<title>Who turned mathematics into a benchmark?</title>
+		<link>https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/</link>
+					<comments>https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/#comments</comments>
+		
+		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Essays]]></category>
+		<category><![CDATA[Conjecture]]></category>
+		<category><![CDATA[Incentive]]></category>
+		<category><![CDATA[Reflection]]></category>
+		<guid isPermaLink="false">https://proofsandprompts.com/?p=4763</guid>
+
+					<description><![CDATA[“Conjectures, conjectures, conjectures. For the past few months, we’ve kept hearing this word — conjecture. And every new ‘conjecture’ solved by AI comes with a lot of fanfare. To the point where, in a bizarre turn of events, people have been scraping the internet for conjectures, from famous papers to MathOverflow posts, and then throwing a bunch of agents and compute at them in the hope of cracking one. […]”]]></description>
+										<content:encoded><![CDATA[
+<p class="author-line wp-block-paragraph"><a href="https://sites.google.com/view/simonmachado/home">Simon Machado</a>, CNRS Assistant professor at Université Paris-Saclay.</p>
+
+
+
+<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
+
+
+
+<p class="wp-block-paragraph">AI was used for light copy-editing and to help collect the data. It was also used to challenge the thesis of this post.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">Conjectures, conjectures, conjectures.<sup data-fn="c7e1a9d4-3f52-4b08-a6d1-92e4b0f7c358" class="fn"><a href="#c7e1a9d4-3f52-4b08-a6d1-92e4b0f7c358" id="c7e1a9d4-3f52-4b08-a6d1-92e4b0f7c358-link">1</a></sup> For the past few months, we’ve kept hearing this word — <em>conjecture</em>. And every new “conjecture” solved by AI comes with a lot of fanfare.</p>
+
+
+
+<p class="wp-block-paragraph">To the point where, in a bizarre turn of events, people have been scraping the internet for conjectures, from famous papers to MathOverflow posts, and then throwing a bunch of agents and compute at them in the hope of cracking one. Or, as one such website puts it, to be the first to “solve” it.</p>
+
+
+
+<p class="wp-block-paragraph">Some of the people <a href="https://x.com/alexwg/status/2117440693660463238">declaring maths dead</a> are even willing to pay in tokens for a little of its prestige, much like those who bought <a href="https://www.highlandtitles.com/">a square foot of land in Scotland</a> to call themselves “lords”. And I’d like to understand how we got here. What is so mythical about solving a conjecture?</p>
+
+
+
+<p class="wp-block-paragraph">My personal mathematical journey didn’t really start with the aim of solving big conjectures. For most of my PhD, and in most of my first papers, I was more than happy building a theory in the hope that it would uncover a key phenomenon that might prove useful in other parts of mathematics (simple Lie groups and quasicrystals).</p>
+
+
+
+<p class="wp-block-paragraph">In the years after my PhD, as I was trying to get my papers published, I realised an ugly truth. Repackage existing research as solving a conjecture of *** or answering a question of *** (preferably with a fancy name attached) and your paper would get a lot more visibility. My colleagues and I joked about it (and complained about it), but ultimately many of us played the game.</p>
+
+
+
+<p class="wp-block-paragraph">Twice I’ve made an observation that I didn’t think was worth writing up. On both occasions, it became worth writing up the moment I realised it gave a rather simple proof of a conjecture of ***.</p>
+
+
+
+<p class="wp-block-paragraph">At one of the many Maths × AI panels, I heard an emeritus professor say something that I wasn’t expecting. As he remembered it, this obsession with conjectures was new. It hadn’t existed 20 or 30 years earlier. I was ready to dismiss it as another “it was all about human understanding” way of moving the goalposts.</p>
+
+
+
+<p class="wp-block-paragraph">But I decided to count.</p>
+
+
+
+<p class="wp-block-paragraph">I started with the journals that are commonly known as <em>the top five</em> (Annals, Inventiones, Acta, Publications de l’IHÉS and JAMS). The proportion of papers featuring “conjecture” in the title rose from 0.8% in the 1950s to 11.8% in 2020–25. I also threw in the <em>Proceedings of the AMS</em> for good measures. Rather interestingly, since the 1980s the proportion has roughly tripled there too.</p>
+
+
+
+<figure class="wp-block-image size-full pp-figure wp-duotone-default"><img data-recalc-dims="1" decoding="async" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/chart-conjecture-titles.png?ssl=1" alt="OpenAlex title searches, with the Proceedings of the AMS for comparison. Each period includes the journals then in existence."/><figcaption class="wp-element-caption">OpenAlex title searches, with the Proceedings of the AMS for comparison. Each period includes the journals then in existence.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">I then looked at abstracts. Across the four journals for which I had enough data, the proportion mentioning a conjecture rose from 21% in the 2000s to 38% in 2020–25.</p>
+
+
+
+<figure class="wp-block-image size-full pp-figure wp-duotone-default"><img data-recalc-dims="1" decoding="async" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/chart-conjecture-abstracts.png?ssl=1" alt="Available OpenAlex abstracts containing “conjecture” or “conjectures”. I left out Inventiones because too few of its earlier abstracts were available."/><figcaption class="wp-element-caption">Available OpenAlex abstracts containing “conjecture” or “conjectures”. I left out Inventiones because too few of its earlier abstracts were available.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">The increase was, however, far from homogeneous. The biggest offender in recent years was the <em>Annals</em>. And, perhaps unsurprisingly to our French colleagues, the <em>Publications de l’IHÉS</em> ended up almost exactly where they started (after a rather spectacular detour in the 2010s).</p>
+
+
+
+<p class="wp-block-paragraph">Now, one might object that abstracts have become longer and so, naturally, they’re more likely to mention a conjecture. So I restricted my search to the first 50 words.</p>
+
+
+
+<figure class="wp-block-image size-full pp-figure wp-duotone-default"><img data-recalc-dims="1" decoding="async" src="https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/chart-conjecture-first-50-words.png?ssl=1" alt="The same four journals, restricted to abstracts at least 50 words long."/><figcaption class="wp-element-caption">The same four journals, restricted to abstracts at least 50 words long.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Still there. I then looked at how often conjectures were mentioned in the citations for the Fields Medal, the EMS Prize and the Shaw Prize. Then in textbooks. Then in the titles of talks&#8230; I’ll leave you to guess what I found.</p>
+
+
+
+<p class="wp-block-paragraph">Has mathematics changed, or have we simply changed the way we market it? I would bet that it’s both. And I’m not entirely sure that the two can be disentangled.</p>
+
+
+
+<p class="wp-block-paragraph">We’ve all felt both the appeal of discovering these wide empty kingdoms of ideas and the rush of finally climbing up a “big” problem. But if one of these two activities is considerably more likely to land you a job, which one do you think you’ll spend most of your time doing? And when LLMs became good enough to start settling some of these conjectures, we were told that, actually, both activities had been equally valuable all along.</p>
+
+
+
+<p class="wp-block-paragraph">So where am I going with all this? Well, we’ve spent the past few decades turning our field into a giant benchmark. Senior researchers ask tough questions and junior researchers are expected to answer them. We’ve offered money (sometimes millions) and fame to whoever got there first.</p>
+
+
+
+<p class="wp-block-paragraph">And now we’re surprised that the big AI labs are using it as such.</p>
+
+
+
+<h2 class="wp-block-heading">Where do we go from here?</h2>
+
+
+
+<p class="wp-block-paragraph">I think it’s undeniable that something has changed. And that something has to change. And I’d be slightly disappointed if the answer is only “solve harder conjectures”. But there are many paths (and we don’t need to all choose the same one).</p>
+
+
+
+<p class="wp-block-paragraph">First, explore. The mathematical landscape can go from a collection of peaks to be climbed to vast lands to be explored. Search for the structures and the heuristics. Look for the abstractions. LLMs won’t <em>care</em> to do it on their own. And while we’re out there, how many <a href="https://arxiv.org/abs/1906.00931">questions of considerable practical importance</a> have we happily ignored because solving them wouldn’t get us a paper in the Annals? With our increased ability to prove things, perhaps it’s time to have another look.</p>
+
+
+
+<p class="wp-block-paragraph">Then, reward it. How often does one get to list, on a job application, the conjectures one has spectacularly failed to prove, and <a href="https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/">the mathematics that came out of it</a>? For that matter, how often do we ask?</p>
+
+
+
+<p class="wp-block-paragraph">Finally, share it. When I read that an AI has solved a famous conjecture in number theory and that modern cryptography won’t survive the weekend, I usually know if I have to worry. Or at worst, I’m a couple of emails away from finding out. When the very same people announce a breakthrough in medicine, I’m considerably less well equipped.</p>
+
+
+
+<p class="wp-block-paragraph">There is going to be a tremendous need for <em>independent</em> scientific expertise in the coming years. And I would very much like mathematicians to take that responsibility seriously. That also means teaching and outreach. One shouldn’t need to be friends with a mathematician to be able to fend for oneself. This is a matter of equality.</p>
+
+
+
+<p class="wp-block-paragraph">Now, it’s all very well for me to insist that we’ll need independent experts. The PhD student whose problem we’ve just fed to an LLM was supposed to become one.</p>
+
+
+
+<p class="wp-block-paragraph">And one thing we might usefully share with the rest of society is our experience as guinea pigs. What happens to a profession when you automate a good part of its intellectual labour? What becomes of the hierarchies we’ve built around that work? And how on earth do you train your junior colleagues if you’ve just automated the very tasks you learnt your trade on?</p>
+
+
+
+<p class="wp-block-paragraph">There you have it. Three open problems and I can even attach a fancy name to them if that helps.</p>
+
+
+
+<p class="wp-block-paragraph">These aren’t the kind of problems that someone solves first though. So let’s compare notes.<sup data-fn="5b3f2c1e-8a47-4d6b-9e02-7c1a4f6d3b85" class="fn"><a href="#5b3f2c1e-8a47-4d6b-9e02-7c1a4f6d3b85" id="5b3f2c1e-8a47-4d6b-9e02-7c1a4f6d3b85-link">2</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">P.S. And to my senior colleagues, it is your duty to make sure that early-career researchers can explore these opportunities. This might occasionally involve hiring someone who hasn’t solved a conjecture of ***.</p>
+
+
+<ol class="pp-notes-side-only wp-block-footnotes"><li id="c7e1a9d4-3f52-4b08-a6d1-92e4b0f7c358">For those unfamiliar with the word “conjecture” (hi Mum), it’s an educated guess that has yet to be proved. It often doubles as a challenge. “This should be true. Prove it if you can.” <a href="#c7e1a9d4-3f52-4b08-a6d1-92e4b0f7c358-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="5b3f2c1e-8a47-4d6b-9e02-7c1a4f6d3b85">A few notes from our fellow guinea pigs in <a href="https://techpolicyinstitute.org/publications/artificial-intelligence/ai-can-produce-research-who-will-produce-researchers/">economics</a>, <a href="https://charity.wtf/p/generative-ai-is-not-going-to-build-your-engineering-team-for-you">software engineering</a> and <a href="https://www.thewrap.com/could-ai-kill-off-hollywoods-talent-pipeline/">Hollywood</a>. And, if you insist on having a fancy name attached, <a href="https://www.youtube.com/watch?v=xz4Wc6aXYqM">Timothée Chalamet</a>. I’d be very happy to hear from others. <a href="#5b3f2c1e-8a47-4d6b-9e02-7c1a4f6d3b85-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<p class="wp-block-paragraph">Received 23 December 2026.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">4763</post-id>	</item>
+		<item>
 		<title>One Thousand Hours</title>
 		<link>https://proofsandprompts.com/2026/12/22/one-thousand-hours/</link>
 					<comments>https://proofsandprompts.com/2026/12/22/one-thousand-hours/#comments</comments>
@@ -78,7 +491,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/22/one-thousand-hours/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>14</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4660</post-id>	</item>
@@ -260,7 +673,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">4694</post-id>	</item>
@@ -1362,268 +1775,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2132</post-id>	</item>
-		<item>
-		<title>Organising an AI seminar in your mathematics department</title>
-		<link>https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/</link>
-					<comments>https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[In practice]]></category>
-		<category><![CDATA[Community]]></category>
-		<category><![CDATA[Discussion]]></category>
-		<category><![CDATA[Initiative]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4509</guid>
-
-					<description><![CDATA[“For the past two months, Jack Thorne and I have been organising a seminar on AI and its practical impact on our profession in the maths department at Cambridge. In this post, I will reflect on that experience and try to convince you to perhaps do the same in your department.” […]]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://jeflaga.com/">Jef Laga</a>, Research Fellow at <a href="https://www.joh.cam.ac.uk/">St John&#8217;s College, University of Cambridge</a></p>
-
-
-
-<p class="wp-block-paragraph">For the past two months, Jack Thorne and I have been organising a seminar on AI and its practical impact on our profession in the maths department at Cambridge. In this post, I will reflect on that experience and try to convince you to perhaps do the same in your department.</p>
-
-
-
-<p class="wp-block-paragraph">Mathematics is undergoing a transformation. Our norms, values and practices are up in the air, and there is a lot of uncertainty about where this is all going. Since the summer, I have been hungry for productive conversations around this, beyond the occasional throwaway comment at the coffee or lunch table. We need to make sure ideas and opinions about maths and AI don&#8217;t crystallise without a proper community conversation. After all, we are not passive observers: together we can decide what the future of the profession will look like. Many of these conversations are already happening on this blog and at large gatherings, but I thought it would be nice to think on a much smaller scale.</p>
-
-
-
-<p class="wp-block-paragraph">This led to the format of our seminar. Around twenty people attended it every week, from first-year PhD students to senior faculty members. We only advertised this in the number theory and geometry research groups, to keep numbers low enough to allow ample time for discussion and interaction. We discussed four themes: supervising and being a PhD student, the journal system, teaching and learning, and doing research. We kicked off each theme with a presentation sharing relevant studies, articles and the presenters’ own practical experiences. For example, during the publishing session, three journal editors shared some problems journals in the system are facing and their outlook on the future. The rest of the time was reserved for questions from the audience and small-group discussions. More than half of our seminar time was devoted to these interactions.</p>
-
-
-
-<p class="wp-block-paragraph">Simply grappling with these issues together gave me an increased sense of optimism that many people are thinking hard about them and are doing so in good faith. The seminar has helped me refine my thinking about the challenges we face, and I’m feeling much more equipped to tackle them than two months earlier. Other participants told me they shared these feelings, and early-career researchers mentioned they benefitted from hearing professors engaging with these topics.</p>
-
-
-
-<p class="wp-block-paragraph">If you think you and others in your department might benefit from structured conversations about maths and AI, my advice would be: don’t overthink it and go for it. The goal doesn’t need to be having perfect answers to every question we face: no one has them anyway. Figure out what works for your department, and get organised.</p>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 9 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4509</post-id>	</item>
-		<item>
-		<title>Mathematics as a longue durée activity</title>
-		<link>https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/</link>
-					<comments>https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/#comments</comments>
-		
-		<dc:creator><![CDATA[Proofs Prompts]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Essays]]></category>
-		<category><![CDATA[Personal experience]]></category>
-		<category><![CDATA[Reflection]]></category>
-		<category><![CDATA[Writing]]></category>
-		<guid isPermaLink="false">https://proofsandprompts.com/?p=4507</guid>
-
-					<description><![CDATA[“I am writing this essay in the aftermath of the open season declared by AI companies on prized open problems in mathematics. AI’s successes have persuaded some that the days of mathematics as a human-led activity are numbered. […]”]]></description>
-										<content:encoded><![CDATA[
-<p class="author-line wp-block-paragraph"><a href="https://www.math.ucla.edu/~shekhar/">Chandrashekhar Khare</a>, Professor at <a href="https://www.ucla.edu/">UCLA</a></p>
-
-
-
-<div class="wp-block-group pp-ai-disclosure has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
-<p class="pp-ai-disclosure-label wp-block-paragraph">AI disclosure</p>
-
-
-
-<p class="wp-block-paragraph">The exchanges with AI described in this essay took place in August and September 2026 using ChatGPT in an extended-reasoning mode. I have also used ChatGPT extensively in drafting and revising this essay, through the process of dictation, iteration, and resistance described below. The final wording remains my responsibility.</p>
-</div>
-
-
-
-<h2 class="wp-block-heading">Prelude</h2>
-
-
-
-<p class="wp-block-paragraph">I am writing this essay in the aftermath of the open season declared by AI companies on prized open problems in mathematics. AI’s successes have persuaded some that the days of mathematics as a human-led activity are numbered. I would like to suggest that mathematics might dry up without the subjectivity its human practitioners bring to it. LLMs have come up with some spectacular proofs within days or weeks, using methods that human beings developed over much longer periods. I feel that it is in this longue durée of mathematical thought—the slow development of ideas and points of view—that the sensibilities of mathematicians will continue to matter.</p>
-
-
-
-<p class="wp-block-paragraph">To make this point, I want to start with something more obviously subjective: the prose style of an author.</p>
-
-
-
-<p class="wp-block-paragraph">I began using AI as an aid to writing after an accident limited my ability to write by hand. I found it especially useful for emails. I could dictate in a rough, freewheeling way, with repetitions and loose ends. It would impose order and clear away obscurities. But arriving at drafts that have my voice requires resistance. I dictate something; it cleans it up and gives back generic prose. I have to push back against its formulations, often repeatedly.</p>
-
-
-
-<p class="wp-block-paragraph">This is quite different from my experience of using AI to do mathematics: it can sometimes, on its own, come up with a trick or a new idea that I had missed. Mathematical problems seem to offer it more traction. Its difficulty in coming up with a sentence that satisfies me seems tied to the particularity of my sensibility. Unless the sentence works for me, how can I hope it will appeal to my readers?<sup data-fn="d79f5661-895a-588a-b6b5-da76d821a516" class="fn"><a href="#d79f5661-895a-588a-b6b5-da76d821a516" id="d79f5661-895a-588a-b6b5-da76d821a516-link">1</a></sup></p>
-
-
-
-<p class="wp-block-paragraph">I believe that sensibility plays a vital, though less apparent, role in mathematical work as well. Its role becomes clearer in work pursued over long stretches of time on questions that seem inaccessible, when little in what is known offers any guidance. One then moves under the influence of something more elemental: intuition, gut feeling and sensibility that keep one engaged and absorbed in the question even when one seems to be drawing no closer to the answer one set out to find.</p>
-
-
-
-<p class="wp-block-paragraph">A mathematician’s most original work grows out of a point of view that takes them beyond the exercise of talent and acquired skill. Such a point of view, as vital for a mathematician as for a painter or musician, typically emerges through sustained immersion in mathematical thought—Newton’s phrase “continual thought” comes to mind—that transforms knowledge and skill into a personal way of seeing and creating. The Langlands program is a compelling example of how such a vision can shape a vast body of mathematics. Even an individual proof can bear a recognisable personal stamp. When Johann Bernoulli recognised Newton’s hand in an anonymous solution to the brachistochrone problem, he likened it to recognising the lion by its claw.</p>
-
-
-
-<p class="wp-block-paragraph">There is also the element of play in mathematics: doing the “unnecessary”. Ramanujan mused about the numbers <math data-latex="\tau(n)"><semantics><mrow><mi>τ</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow><annotation encoding="application/x-tex">\tau(n)</annotation></semantics></math> in 1916 and came up with strange-looking observations and conjectures that intrigued mathematicians for decades and led to several theoretical developments. His musings acquired meanings and depths he could not have foreseen. Such play, together with sustained thought and the friction of working through difficult mathematics, helps us develop the points of view from which discoveries emerge.</p>
-
-
-
-<p class="wp-block-paragraph">The example from my own work below illustrates how sustained exploration of a problem, guided by instinct, can lead to unexpected discoveries even while the problem itself remains impregnable.</p>
-
-
-
-<h2 class="wp-block-heading">An illustrative mathematical episode</h2>
-
-
-
-<p class="wp-block-paragraph">After Jean-Pierre Wintenberger and I finished proving Serre’s modularity conjecture around 2009, I wanted to make a fresh start. That conjecture had been my principal motivation for more than a decade. The field of modularity was full of interesting developments, but I wanted to push in another direction.</p>
-
-
-
-<p class="wp-block-paragraph">Thinking about Serre’s conjecture had itself begun as an open-ended project. In my book <em>Chasing a Conjecture</em>, which recounts my work towards its proof, I described the freedom that drew me to it:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">I wanted to try and work on something that was open-ended. […] This prompted me to start thinking, soon after I joined TIFR, about the most central question in my field: Serre’s conjecture. By its very nature this would be chancy work, almost like panning for gold.</p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">Wintenberger and I began thinking about the Leopoldt conjecture, a problem in number theory formulated in 1962. I have been thinking about it for the last fifteen years, and I am no closer to proving it now than when I began. Yet the effort has led to new mathematics in joint work with Srikanth Iyengar and Jeffrey Manning, and more recently also with Fred Diamond, that might not otherwise have arisen.</p>
-
-
-
-<p class="wp-block-paragraph">Known results on Leopoldt’s conjecture used transcendental number theory. I wondered whether automorphic forms and congruences between them could offer another approach. Wintenberger and I began with a criterion of Iwasawa’s. We found other questions equivalent to the conjecture and struggled with them for a long time, but the approach led nowhere.</p>
-
-
-
-<p class="wp-block-paragraph">In a conversation, Andrew Wiles pointed me to a method in his celebrated paper on Fermat’s Last Theorem. In earlier readings of his paper, I had overlooked this part of the argument. It had been superseded by later techniques, but for my purposes its directness seemed useful.</p>
-
-
-
-<p class="wp-block-paragraph">Two paths forked from this conversation. On one, we tried to adapt Wiles’s method, which relied on <em>congruence modules</em>, to a setting related to Leopoldt’s conjecture. On the other, we tried to understand Wiles’s argument more closely and apply it in greater generality.</p>
-
-
-
-<p class="wp-block-paragraph">On the first path, inspired by the crucial role congruence modules played in Wiles’s argument, Srikanth, Jeff and I sought to generalise their definition to our situation. We hoped that extending it to the more general notion of a <em>congruence module in higher codimension </em>would help us adapt Wiles’s method to make progress on Leopoldt’s conjecture.</p>
-
-
-
-<p class="wp-block-paragraph">The definition arose from a mathematical necessity in the approach we were pursuing. It has not helped us make progress on Leopoldt’s conjecture. But once we had defined <em>congruence modules in higher codimension</em>, we were led to ask what broader number-theoretic meaning this algebraic invariant might have. Exploring that question has led to some of our progress towards the Tamagawa number conjecture of Bloch–Kato for adjoint motives of modular forms, in joint work with Fred, Srikanth and Jeff.</p>
-
-
-
-<p class="wp-block-paragraph">Playing a part in creating a viable definition has been a very satisfying experience for me. It is a bit like creating a character and then seeing it make its way in the world. If a machine had simply been asked to make progress on the Bloch–Kato conjecture, it seems unlikely to me that it would have arrived directly at this definition: there may not have been enough signal in the literature to guide it.<sup data-fn="ea0f190c-7e27-5138-a1cc-844e72792ef7" class="fn"><a href="#ea0f190c-7e27-5138-a1cc-844e72792ef7" id="ea0f190c-7e27-5138-a1cc-844e72792ef7-link">2</a></sup></p>
-
-
-
-<p class="wp-block-paragraph">Meanwhile, I was pursuing the second path. I wanted to develop a version of Wiles’s argument that would give simpler proofs of generalisations of his results that had been established by more sophisticated methods, and also yield effective bounds that those methods had not provided. I remember J. W. S. Cassels describing his mathematical taste as “aggressively lowbrow” during a course I attended in Cambridge. I share this taste.</p>
-
-
-
-<p class="wp-block-paragraph">Stefan Patrikis joined me in this effort. We followed Wiles’s approach, but examined the interaction between the rings and modules involved more closely than was needed under the hypotheses of the original argument. This allowed us to obtain information without requiring the strong freeness properties that Wiles had invoked.</p>
-
-
-
-<p class="wp-block-paragraph">Here too, the classical congruence modules seemed to be the right tool. But to extend the argument further, we appeared to need an additional fact about them that we could not prove. Our work had led to a question in commutative algebra, which I discussed with ChatGPT over several exchanges without resolving it.</p>
-
-
-
-<p class="wp-block-paragraph">After Stefan and I had written our paper and submitted it to a journal, I gave it to ChatGPT and explained exactly why we needed an answer to this question. This time it suggested a way of bypassing the step involving congruence modules that had held us up in finding a more general result. The suggestion looks promising, though it still needs to be worked out and checked. ChatGPT zeroed in on a key structure in our situation that we had not fully exploited.</p>
-
-
-
-<p class="wp-block-paragraph">This was clearly an insight, and one we had missed. My reaction was bittersweet. I was happy to have a possible way around what had seemed the main obstruction, but I kicked myself a little for not having seen it. The congruence module had been a fruitful clue, yet perhaps my focus on it had also blinkered me.</p>
-
-
-
-<p class="wp-block-paragraph">To quote again from my book:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">Much human effort would be saved if there were a <em>yaksha</em>—a creature neither of heaven nor of the earth—who specialized in telling people when they were on the wrong track, counselling them that what they were trying could simply never work.</p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">One should beware of what one wishes for, especially now that LLMs may hover around us like ever-present <em>yakshas</em>. Had I been given the AI suggestion when I first began thinking about Wiles’s method, seeing how to bypass congruence modules on one path might have led us to think they were not relevant on the other path as well. I might then never have done the joint work on the Bloch–Kato conjecture, which grew out of the new definition of <em>congruence modules in higher codimension</em>.</p>
-
-
-
-<p class="wp-block-paragraph">In my book I described the importance of this long-term engagement:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">The French term longue durée, used in historical studies that emphasized long-term historical structures over short-term studies of cause and effect, seemed relevant and key to understanding the development of mathematical ideas. To trace the arc of an idea needed longitudinal studies. […] Most good ideas in mathematics emerged from years of thinking and fiddling around with certain themes and idées fixes.</p>
-</blockquote>
-
-
-
-<h2 class="wp-block-heading">A conclusion of sorts</h2>
-
-
-
-<p class="wp-block-paragraph">The most compelling problems in mathematics—the ones that can utterly consume a person—are often ahead of their time. The mathematics around them must first develop, and this may take decades and the work of many people. Even within one person’s work, repeated unsuccessful attempts can gradually change an approach. In my book I described this process:</p>
-
-
-
-<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">I learnt later that this was common practice amongst mathematicians, to keep trying ideas that may not have worked but which one could not let go of. Wiles has compared mathematical research to evolution: one keeps trying something that does not work, but over time there are minute changes in the way one thinks about it. One keeps coming back to it periodically and failing, but never failing in the same way twice, as each time, one unconsciously introduces a new variant of the method. This is inevitable as one cannot remember exactly what one had tried before that had not worked. An idea that ultimately works might emerge from this process, a variant of the original idea arrived at by constantly fiddling around.</p>
-</blockquote>
-
-
-
-<p class="wp-block-paragraph">This preoccupation with a problem over generations of mathematicians may work in the way that the elements weather a landscape. Such problems can inspire us in very indirect ways, leading us to develop theoretical ideas that seem to forsake the problem and then sometimes solve it almost as an afterthought.<sup data-fn="3fe188d2-69c0-578d-9a2b-47abbe4bfc11" class="fn"><a href="#3fe188d2-69c0-578d-9a2b-47abbe4bfc11" id="3fe188d2-69c0-578d-9a2b-47abbe4bfc11-link">3</a></sup> To me, this seems to arise from mathematics being a way of relating to the world, a sensibility that makes possible such long-term, open-ended thinking. We cannot help doing mathematics, just as a certain response to the world leads a person to paint, or sing, or compose music.</p>
-
-
-
-<p class="wp-block-paragraph">AI could become a powerful ally in this evolutionary process. My hope is that it will sustain and enrich this exploration without usurping it.</p>
-
-
-
-<p class="wp-block-paragraph">If instead AI companies swipe problems off our desks, we could lose the sustained exploration through which we discover what to focus on, guided by our interests, experience, expertise, and, perhaps most importantly, an emerging point of view. My hunch is that we would then become mathematically disenfranchised, and mathematics itself could slowly wither.</p>
-
-
-
-<h2 class="wp-block-heading">Note on quotations</h2>
-
-
-
-<p class="wp-block-paragraph">The extended quotations from my book <em>Chasing a Conjecture </em>(Juggernaut Books, New Delhi, 2025) are drawn, in order, from “Prospecting for Gold” (p. 177), “Escaping Pasadena” (the yaksha passage), “Breaking Through in Strasbourg” (pp. 245–246), and “Escaping Pasadena” again (p. 115).</p>
-
-
-
-<p class="wp-block-paragraph">I would like to thank Don Blasius for his generous help in improving this essay through numerous helpful comments and suggestions. I would also like to thank Anoop Prasad for encouraging me to clarify the distinction between the classical definition of congruence modules and its generalizations in our work.</p>
-
-
-
-
-
-
-<ol class="wp-block-footnotes"><li id="d79f5661-895a-588a-b6b5-da76d821a516">I remember a well-known Indian classical vocalist saying in an interview that if he was not absorbed in his own recital, how could he hope his listeners would be? <a href="#d79f5661-895a-588a-b6b5-da76d821a516-link" aria-label="Jump to footnote reference 1"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="ea0f190c-7e27-5138-a1cc-844e72792ef7">Whenever I suggest that a machine might or might not be able to do something, I am only guessing. Only time will tell what machines, on their own or in collaboration with humans, will be capable of. <a href="#ea0f190c-7e27-5138-a1cc-844e72792ef7-link" aria-label="Jump to footnote reference 2"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li><li id="3fe188d2-69c0-578d-9a2b-47abbe4bfc11">The way Fermat’s Last Theorem was proved is a striking example of this. <a href="#3fe188d2-69c0-578d-9a2b-47abbe4bfc11-link" aria-label="Jump to footnote reference 3"><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" alt="↩" class="wp-smiley" style="height: 1em; max-height: 1em;" />︎</a></li></ol>
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity"/>
-
-
-
-<p class="wp-block-paragraph">Received 7 December 2026.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">4507</post-id>	</item>
 	</channel>
 </rss>

@@ -6,7 +6,16 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 04:42:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:42:22 +0000</lastBuildDate>
+<item>
+<title>Digest — 26 December 2026: nothing new today</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-26</link>
+<guid isPermaLink="false">veille-ia-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p>Nothing new appeared in the sources (Gowers, Kevin Buzzard's Xena, Tao's blog, Tao on Mastodon, Proofs and Prompts) since the last digest.</p>
+]]></description>
+</item>
 <item>
 <title>Digest — 24 December 2026 (2 new posts)</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-24</link>
@@ -776,27 +785,6 @@
 <li>Against the certainty objection, he cites the Lean FRO's confidence in the proof and recalls that Wiles' 1993 argument had a gap, yet no one blamed him for announcing it.</li>
 <li>He concedes one fair point (dependence on AI companies for research tools) but finds it irrelevant to whether RH is proved; ends by quoting Jared Lichtman's "AHMish mathematics" jibe.</li>
 <li>👉 Useful snapshot of the community split; Romik also wrote a <a href="https://blog.danromik.com/verifying-alpoges-lean-proof-of-the-generalized-riemann-hypothesis">post on verifying the Lean proof</a>.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 25 November 2026 (2 new posts)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-25</link>
-<guid isPermaLink="false">veille-ia-2026-11-25</guid>
-<pubDate>Wed, 25 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
-<h3>Proofs and Prompts (Anonymous undergraduate) — <a href="https://proofsandprompts.com/2026/11/24/i-want-mse-not-mo/">I want MSE, not MO.</a></h3>
-<ul>
-<li>A short opinion piece arguing that mathematics should not be treated as an identity or something with outsized emotional weight; if it is, it should not be a profession.</li>
-<li>Uses Math StackExchange vs MathOverflow as a metaphor: MO is rigorous and research-level (likened to current AI), MSE is more human, social and welcoming.</li>
-<li>The author sides with MSE: the community should leave room for homework, curiosity and friendship, not only research questions — and points to MSE's larger participation as evidence of what people want.</li>
-</ul>
-<h3>Proofs and Prompts (Kei Beauduin) — <a href="https://proofsandprompts.com/2026/11/21/homage-to-gold-miners/">Homage to Gold Miners</a></h3>
-<ul>
-<li>A rhyming allegorical poem (drafted with an LLM, idea and edits by the author, a Master's student at Kyushu) about mathematicians as miners whose trusted "wand" (proof verification) certifies real gold.</li>
-<li>Drilling companies (AI) start weak, grow powerful, then dump huge loads of unsorted output in the miners' yard: there is gold inside, but extracting it costs time, effort and some dignity.</li>
-<li>A pointed image of the refereeing/verification burden that mass AI-generated mathematics shifts onto humans; inspired by a remark of David Fisher.</li>
 </ul>
 ]]></description>
 </item>

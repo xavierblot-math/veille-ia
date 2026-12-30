@@ -6,7 +6,16 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 04:42:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 04:42:34 +0000</lastBuildDate>
+<item>
+<title>Digest — 30 December 2026: nothing new today</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-30</link>
+<guid isPermaLink="false">veille-ia-2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p>Nothing new appeared in the sources today (Xena, Gowers, Tao's blog, Tao on Mastodon, Proofs and Prompts).</p>
+]]></description>
+</item>
 <item>
 <title>Digest — 29 December 2026: nothing new today</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-29</link>
@@ -730,23 +739,6 @@
 <li>Philosophical point: correctness without understanding isn't the goal; once a proof is certified, authors have less incentive to make the idea clear to readers.</li>
 <li>Reads the Voevodsky story (finding an error in his own work) as the wrong turn: handing checking to machines instead of writing more carefully and self-contained papers.</li>
 <li>👉 A sharp counterpoint to the Buzzard/Tao pro-formalisation line, and relevant to how you'd advise PhD students on Lean; quick read (received 13 November).</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 29 November 2026 (1 new post)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-29</link>
-<guid isPermaLink="false">veille-ia-2026-11-29</guid>
-<pubDate>Sun, 29 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
-<h3>Proofs and Prompts (Gleb Tsipursky) — <a href="https://proofsandprompts.com/2026/11/28/the-oral-defense-the-model-cannot-take/">The oral defense the model cannot take</a></h3>
-<ul>
-<li>A behavioral scientist (not a mathematician), replying to Trombetti's "Keeping Mathematical Conferences Human" and Gallagher's "Slow Maths": when AI can supply a proof in minutes, what does it mean for a PhD student to understand it? He discloses that generative AI helped draft the essay.</li>
-<li>Main proposal: oral defenses where examiners perturb a hypothesis, give an example just outside the theorem's scope, and ask the student to find the first step that breaks and say whether the gap is fixable or the approach is dead.</li>
-<li>He rejects blanket "deskilling" claims, citing the Brynjolfsson–Li–Raymond study (QJE) of AI help in customer support, where less experienced workers gained most. His conclusion: the effect depends on how learning is organised. He proposes three stages: use AI to widen contact with the subject, test reasoning without the tool, and keep the social licence to challenge elegant outputs, even ones endorsed by senior mathematicians.</li>
-<li>Concrete ideas for institutions: students keep a log of what the AI suggested and what they checked themselves; advisers credit well-explained failed attempts; committees ask for a live defence of one fragile step instead of counting manuscripts. He also warns that oral exams can turn into theatre that penalises anxious students.</li>
-<li>👉 Relevant to PhD supervision; light on mathematical specifics, but a quick read.</li>
 </ul>
 ]]></description>
 </item>

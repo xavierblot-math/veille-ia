@@ -6,7 +6,16 @@
 <atom:link href="https://xavierblot-math.github.io/veille-ia/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Daily summary of Xena, Proofs and Prompts, Silicon Reckoner, Tao (blog and Mastodon) and Gowers.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 04:42:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 04:42:30 +0000</lastBuildDate>
+<item>
+<title>Digest — 31 December 2026: nothing new today</title>
+<link>https://xavierblot-math.github.io/veille-ia/#2026-12-31</link>
+<guid isPermaLink="false">veille-ia-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+<description><![CDATA[
+<p>Nothing new appeared in the sources today (Xena, Gowers, Tao's blog, Tao on Mastodon, Proofs and Prompts).</p>
+]]></description>
+</item>
 <item>
 <title>Digest — 30 December 2026: nothing new today</title>
 <link>https://xavierblot-math.github.io/veille-ia/#2026-12-30</link>
@@ -722,23 +731,6 @@
 <li>The blog passed 200 posts from 180+ authors; a summary analysis of the discussion is promised before Christmas.</li>
 <li>Two new pages: a twice-weekly-updated calendar of maths-and-AI events, and a "hiring advice" page gathering tips from postdoc and tenure-track committee members for the current round.</li>
 <li>AI-use disclosures now appear in a box at the top of each post; back to two posts a day, with a pause from 24 December to 1 January. They especially want early-career contributions.</li>
-</ul>
-]]></description>
-</item>
-<item>
-<title>Digest — 30 November 2026 (1 new post)</title>
-<link>https://xavierblot-math.github.io/veille-ia/#2026-11-30</link>
-<guid isPermaLink="false">veille-ia-2026-11-30</guid>
-<pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
-<description><![CDATA[
-<p><em>Nothing new from: Xena (Kevin Buzzard), Timothy Gowers, Terence Tao (blog), Terence Tao (Mastodon).</em></p>
-<h3>Proofs and Prompts (anonymous, tenured Associate Professor, Ireland) — <a href="https://proofsandprompts.com/2026/11/29/against-formalisation/">Against Formalisation</a></h3>
-<ul>
-<li>A short, polemical opinion piece arguing that formal verification (Lean and the like) damages mathematics rather than serving it.</li>
-<li>Main charge: a machine certificate lets people publish results they don't understand, feeds the flood of AI "slop", and is what makes reinforcement learning on proofs possible, pushing mathematics beyond human grasp.</li>
-<li>Philosophical point: correctness without understanding isn't the goal; once a proof is certified, authors have less incentive to make the idea clear to readers.</li>
-<li>Reads the Voevodsky story (finding an error in his own work) as the wrong turn: handing checking to machines instead of writing more carefully and self-contained papers.</li>
-<li>👉 A sharp counterpoint to the Buzzard/Tao pro-formalisation line, and relevant to how you'd advise PhD students on Lean; quick read (received 13 November).</li>
 </ul>
 ]]></description>
 </item>
